@@ -1,0 +1,43 @@
+{
+  "format_version": 3,
+  "namespace": "bt_dc_hermit_heads",
+  "header": {
+    "name": "Hermit Heads",
+    "description": "Hermit Heads",
+    "uuid": "247405c4-2635-45e7-b71c-35340dbe1968",
+    "version": "0.1.0",
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "ce000480-11bc-4412-aaeb-99e3012a3367",
+      "version": "0.1.0"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "6935de99-371c-4f00-84fd-496678a06fe5",
+      "version": "0.1.0",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Bedrock Tweaks",
+      "DrAv0011",
+      "gyver5681",
+      "Vanilla Tweaks"
+    ],
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server"
+    },
+    {
+      "uuid": "9deac446-7764-4000-8238-562309387c3c",
+      "version": "0.1.0"
+    }
+  ]
+}

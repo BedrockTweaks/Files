@@ -1,0 +1,20 @@
+{
+  "bedrock": {
+    "repository": "https://github.com/Mojang/bedrock-samples",
+    "tag": "v1.26.50.4",
+    "commit": "46ba6ea985fb5a92d79a9419198f10dda14c199d"
+  },
+  "gyver5681": [
+    {
+      "repository": "https://github.com/gyver5681/MiniBlocks",
+      "commit": "99fdde88ce62d42be64e00e6ab5691267f8f66c8",
+      "assets": ["resource_packs/mini-blocks/models/blocks/mini_blocks_block.geo.json"],
+      "license": "MIT"
+    },
+    {
+      "repository": "https://github.com/gyver5681/MoreMobHeads",
+      "commit": "99caeb1382fd954decf553499fdbab8f9340a48b",
+      "license": "MIT"
+    }
+  ]
+}

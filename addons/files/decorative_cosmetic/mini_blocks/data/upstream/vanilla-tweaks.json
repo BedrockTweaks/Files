@@ -1,0 +1,21 @@
+{
+  "archiveSha256": "eb4d265151c4141c43999071e18b511f32ea0134976481cc754e5bcaf443e856",
+  "packs": [
+    {
+      "name": "mini blocks v1.1.8 (MC 26.3).zip",
+      "sha256": "5142c18a165f0ea066083991fcd7a61f04eaa8d379f8d003102accd7a04b790f"
+    },
+    {
+      "name": "more mob heads v2.20.1 (MC 26.3).zip",
+      "sha256": "0d393660372f81fa7a885e5e22632a8ecf0921aa26239e14ce064eb354c14e84"
+    },
+    {
+      "name": "wandering trades hermit edition v1.9.16 (MC 26.3).zip",
+      "sha256": "00ac4655d2d6e8f9f197527fe8ef8148afb111e89b5e67dfbb0371e9033ca686"
+    },
+    {
+      "name": "wandering trades v1.7.18 (MC 26.3).zip",
+      "sha256": "7c931000269ce9d7b716f8f142eed2e3e99966960141e1d236bf11a2af8533d5"
+    }
+  ]
+}

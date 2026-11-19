@@ -1,0 +1,33 @@
+{
+	"format_version": 3,
+	"namespace": "bt_dc_wanderingtrades",
+	"header": {
+		"name": "Wandering Trades",
+		"description": "Wandering traders sell mini blocks.",
+		"uuid": "8ce7be7b-f9c9-4653-8902-558a21b62181",
+		"version": "0.1.0",
+		"pack_scope": "world"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "92a8c8c7-299b-40ab-bbc7-df18095b7e28",
+			"version": "0.1.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"DrAv0011",
+			"gyver5681",
+			"Vanilla Tweaks"
+		],
+		"product_type": "addon"
+	},
+	"dependencies": [
+		{
+			"uuid": "eb3bf8bb-66b1-4826-8535-f633ad780a67",
+			"version": "0.1.0"
+		}
+	]
+}

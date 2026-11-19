@@ -1,0 +1,3012 @@
+[
+  {
+    "id": "aggressive_panda_head",
+    "kind": "mob_head",
+    "name": "Aggressive Panda Head",
+    "texture": "e546e436d166b17f0521bd8538ea13cd6ee3b5df102eb32e3e425cb285d44063",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "allay_head",
+    "kind": "mob_head",
+    "name": "Allay Head",
+    "texture": "cc0389177dbaa92f0d5ffdf848862c7f9b36df222fbfd737e2639dc3059e0cf3",
+    "source": "data/more_mob_heads/loot_table/entities/allay.json"
+  },
+  {
+    "id": "angry_ashen_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Ashen Wolf Head",
+    "texture": "7cbc3066d31c439035038fd6875d5dbeec3968c1b8006ffbfb5f674d76c89cde",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_bee_head",
+    "kind": "mob_head",
+    "name": "Angry Bee Head",
+    "texture": "e400223f1fa54741d421d7e8046409d5f3e15c7f4364b1b739940208f3b686d4",
+    "source": "data/more_mob_heads/loot_table/entities/bee.json"
+  },
+  {
+    "id": "angry_black_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Black Wolf Head",
+    "texture": "a5ed47ded2708b13d92eb50fb68e8c1e11b39a0cd45b39372eead872c49eeaeb",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_chestnut_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Chestnut Wolf Head",
+    "texture": "284b28f232b14a59b6cb7757323974ea502b1bcb984dea30093ec21ed2ade312",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_pale_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Pale Wolf Head",
+    "texture": "6887a42787900e6716fa462fbad8deb5526b94398797414f03f6013ef885a1db",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_pollinated_bee_head",
+    "kind": "mob_head",
+    "name": "Angry Pollinated Bee Head",
+    "texture": "e6b74e052b74288799ba6d9f35c5d0221cf8b04331547ec2f68d73597ae2c9b",
+    "source": "data/more_mob_heads/loot_table/entities/bee.json"
+  },
+  {
+    "id": "angry_rusty_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Rusty Wolf Head",
+    "texture": "d1f1c32e5258f3d8f8d181fb30df61e0693e55d538a13eeabdf6300f38083adc",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_snowy_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Snowy Wolf Head",
+    "texture": "52b7c286c230826b29e7fd37f2573b9015c422bc38feb14d9a317c6855ada3f6",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_spotted_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Spotted Wolf Head",
+    "texture": "1786b739348aa8502ea185dfb14bf5ab01e29e082d1feb8613b3fe93e0debd8e",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_striped_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Striped Wolf Head",
+    "texture": "8d60c25488b06727669a6915d1dadaa9a7d2831b460bee30e5da407874705001",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "angry_woods_wolf_head",
+    "kind": "mob_head",
+    "name": "Angry Woods Wolf Head",
+    "texture": "530583dba8ea614305db010babdc5bb44e9a2003311b399d8965e772dd0191fb",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "armadillo_head",
+    "kind": "mob_head",
+    "name": "Armadillo Head",
+    "texture": "6607ae7a701767336c06b0c4ffa81dff2cfd8bc070d95714a6badf0efb7263e1",
+    "source": "data/more_mob_heads/loot_table/entities/armadillo.json"
+  },
+  {
+    "id": "armorer_villager_head",
+    "kind": "mob_head",
+    "name": "Armorer Villager Head",
+    "texture": "1ef627f566ac0a7828bad93e9e4b9643d99a928a13d5f977bf441e40db1336bf",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "ashen_wolf_head",
+    "kind": "mob_head",
+    "name": "Ashen Wolf Head",
+    "texture": "72384c5cf18948b83a89548dba5a9945edeefc5e9654c5d6d38ae10a5d502e75",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "bat_head",
+    "kind": "mob_head",
+    "name": "Bat Head",
+    "texture": "3eb588dcd0bb57ce6ddab8e3afb6fd4330064eaac01b61a8e9769f0476f52f50",
+    "source": "data/more_mob_heads/loot_table/entities/bat.json"
+  },
+  {
+    "id": "bee_head",
+    "kind": "mob_head",
+    "name": "Bee Head",
+    "texture": "59ac16f296b461d05ea0785d477033e527358b4f30c266aa02f020157ffca736",
+    "source": "data/more_mob_heads/loot_table/entities/bee.json"
+  },
+  {
+    "id": "black_and_white_rabbit_head",
+    "kind": "mob_head",
+    "name": "Black and White Rabbit Head",
+    "texture": "11c3b6fc003dd6449b3c53bdc36b230bfed9bcfa1d9f80baeed8952e6e9663dd",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "black_cat_head",
+    "kind": "mob_head",
+    "name": "Black Cat Head",
+    "texture": "22c1e81ff03e82a3e71e0cd5fbec607e11361089aa47f290d46c8a2c07460d92",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "black_horse_head",
+    "kind": "mob_head",
+    "name": "Black Horse Head",
+    "texture": "6723fa5be6ac2292a72230f5fd7ab663493bd8f7e64816424dc5bf24f133890c",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "black_rabbit_head",
+    "kind": "mob_head",
+    "name": "Black Rabbit Head",
+    "texture": "ba77b0e455c1dd2532bee898298d8964a610379d56180fae344b0d266a0343c6",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "black_wolf_head",
+    "kind": "mob_head",
+    "name": "Black Wolf Head",
+    "texture": "c5a66a42b25f822a7e16a2187528d1a2e294a01d9f850671b94c95742bb4916e",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "blaze_head",
+    "kind": "mob_head",
+    "name": "Blaze Head",
+    "texture": "dee23dc7a10c6a87ef937454c0e94ed42c23aa641a91ed8470a3042d05c52c52",
+    "source": "data/more_mob_heads/loot_table/entities/blaze.json"
+  },
+  {
+    "id": "blue_axolotl_head",
+    "kind": "mob_head",
+    "name": "Blue Axolotl Head",
+    "texture": "68fd10b0fef4595960b1f64193bc8a1865a2d2ed48b2e2ce03d994563027df95",
+    "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "blue_parrot_head",
+    "kind": "mob_head",
+    "name": "Blue Parrot Head",
+    "texture": "b94bd3fcf4d46354ede8fef73126dbcab52b301a1c8c23b6cdfc12d612b61bea",
+    "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "blue_wither_projectile_head",
+    "kind": "mob_head",
+    "name": "Blue Wither Projectile Head",
+    "texture": "d3682b06203b9de4c28541071a26cdc340dd25d4c372b7023ec2f412021d62f7",
+    "source": "data/more_mob_heads/loot_table/entities/wither.json"
+  },
+  {
+    "id": "bogged_head",
+    "kind": "mob_head",
+    "name": "Bogged Head",
+    "texture": "4f807a187077f836b93820b32d8d8341d4d32cd4c8c1115cf1da6374e0fbd3ff",
+    "source": "data/more_mob_heads/loot_table/entities/bogged.json"
+  },
+  {
+    "id": "breeze_head",
+    "kind": "mob_head",
+    "name": "Breeze Head",
+    "texture": "a275728af7e6a29c88125b675a39d88ae9919bb61fdc200337fed6ab0c49d65c",
+    "source": "data/more_mob_heads/loot_table/entities/breeze.json"
+  },
+  {
+    "id": "british_shorthair_cat_head",
+    "kind": "mob_head",
+    "name": "British Shorthair Cat Head",
+    "texture": "5389e0d5d3e81f84b570e2978244b3a73e5a22bcdb6874b44ef5d0f66ca24eec",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "brown_horse_head",
+    "kind": "mob_head",
+    "name": "Brown Horse Head",
+    "texture": "6771800770cb4e814a3d91186fcd795ec82e06102ff7c1ee4e5c380102a0c70f",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "brown_llama_head",
+    "kind": "mob_head",
+    "name": "Brown Llama Head",
+    "texture": "c2b1ecff77ffe3b503c30a548eb23a1a08fa26fd67cdff389855d74921368",
+    "source": "data/more_mob_heads/loot_table/entities/llama.json"
+  },
+  {
+    "id": "brown_mooshroom_head",
+    "kind": "mob_head",
+    "name": "Brown Mooshroom Head",
+    "texture": "d16871099bb553700f466d7b8f6009a10a4fe1ff462409cde6aca5c898b2619b",
+    "source": "data/more_mob_heads/loot_table/entities/mooshroom.json"
+  },
+  {
+    "id": "brown_panda_head",
+    "kind": "mob_head",
+    "name": "Brown Panda Head",
+    "texture": "1d5f6d6126728671b44c1c775f99617424e33611b5d31ad2acff2804eb96eb06",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "brown_rabbit_head",
+    "kind": "mob_head",
+    "name": "Brown Rabbit Head",
+    "texture": "8e7d22111aae3e8846f8ec45c52483f374591ee5a36c498b4a0600c45c09e7b5",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "brown_trader_llama_head",
+    "kind": "mob_head",
+    "name": "Brown Trader Llama Head",
+    "texture": "8424780b3c5c5351cf49fb5bf41fcb289491df6c430683c84d7846188db4f84d",
+    "source": "data/more_mob_heads/loot_table/entities/trader_llama.json"
+  },
+  {
+    "id": "butcher_villager_head",
+    "kind": "mob_head",
+    "name": "Butcher Villager Head",
+    "texture": "a1bad64185e04bf1dafe3da84933d02545ea4a63221a10d0f07759179112bdc2",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "calico_cat_head",
+    "kind": "mob_head",
+    "name": "Calico Cat Head",
+    "texture": "340097271bb680fe981e859e8ba93fea28b813b1042bd277ea3329bec493eef3",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "camel_head",
+    "kind": "mob_head",
+    "name": "Camel Head",
+    "texture": "e67d4597340166e1978a668a06bf5756c17b4cb5b40ab8ff244093b6b8bc75d3",
+    "source": "data/more_mob_heads/loot_table/entities/camel.json"
+  },
+  {
+    "id": "camel_husk_head",
+    "kind": "mob_head",
+    "name": "Camel Husk Head",
+    "texture": "c7d43463d848941159430a232b4d5c17b3b842f866b54a33e748476e40874747",
+    "source": "data/more_mob_heads/loot_table/entities/camel_husk.json"
+  },
+  {
+    "id": "cartographer_villager_head",
+    "kind": "mob_head",
+    "name": "Cartographer Villager Head",
+    "texture": "e3aecfbe801cf32b5d1b0b1f6680049666158678c53f4a651fc83e0df9d3738b",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "cave_spider_head",
+    "kind": "mob_head",
+    "name": "Cave Spider Head",
+    "texture": "a6a1c2599fc91203a65a03d479c8dc87f662deac3663c16c5e04d625b3978a25",
+    "source": "data/more_mob_heads/loot_table/entities/cave_spider.json"
+  },
+  {
+    "id": "charged_creeper_head",
+    "kind": "mob_head",
+    "name": "Charged Creeper Head",
+    "texture": "3511e4a3d5add6a54499abad10d799d06ce45cba9e520afd2008608a6288b7e7",
+    "source": "data/more_mob_heads/loot_table/entities/creeper.json"
+  },
+  {
+    "id": "chestnut_horse_head",
+    "kind": "mob_head",
+    "name": "Chestnut Horse Head",
+    "texture": "6c8720d1f552693b40a9a33afa41cef06afd142833bed9fa5b887e88f05f49fa",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "chestnut_wolf_head",
+    "kind": "mob_head",
+    "name": "Chestnut Wolf Head",
+    "texture": "cb9b0d48442204ff6fd39fa074167118e9c066cde3888977d0f6036e1d8a69ee",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "cleric_villager_head",
+    "kind": "mob_head",
+    "name": "Cleric Villager Head",
+    "texture": "5b9e582e2f9b89d556e79c4697f706b1dd4929ecae3c07ee90bf1d5be319bf6f",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "cod_head",
+    "kind": "mob_head",
+    "name": "Cod Head",
+    "texture": "f246e19b32cf784549447e07b96072e1f656d78e93ccca5637485e6749734652",
+    "source": "data/more_mob_heads/loot_table/entities/cod.json"
+  },
+  {
+    "id": "cold_chicken_head",
+    "kind": "mob_head",
+    "name": "Cold Chicken Head",
+    "texture": "5077361a18fc1dc3a0c8e2cee122db6cd0e2fb08033548ae9c47e6f33fa4db38",
+    "source": "data/more_mob_heads/loot_table/entities/chicken.json"
+  },
+  {
+    "id": "cold_cow_head",
+    "kind": "mob_head",
+    "name": "Cold Cow Head",
+    "texture": "d28d40507a0ec512cd9084c6db874e403fd396120574132a68ce10cafdd7b67c",
+    "source": "data/more_mob_heads/loot_table/entities/cow.json"
+  },
+  {
+    "id": "cold_frog_head",
+    "kind": "mob_head",
+    "name": "Cold Frog Head",
+    "texture": "76877893e920ff5dfa4b5fbd14dabee2e6308a6f97c3a19b08e241a29eb9a5c3",
+    "source": "data/more_mob_heads/loot_table/entities/frog.json"
+  },
+  {
+    "id": "cold_pig_head",
+    "kind": "mob_head",
+    "name": "Cold Pig Head",
+    "texture": "ba18d4043cd6c903866788914fd534315281af9f259e34837e3e175e545c2ede",
+    "source": "data/more_mob_heads/loot_table/entities/pig.json"
+  },
+  {
+    "id": "cold_strider_head",
+    "kind": "mob_head",
+    "name": "Cold Strider Head",
+    "texture": "2713085a57527e45459c38faa7bb91cabb381df31cf2bf79d67a07156b6c2309",
+    "source": "data/more_mob_heads/loot_table/entities/strider.json"
+  },
+  {
+    "id": "copper_golem_head",
+    "kind": "mob_head",
+    "name": "Copper Golem Head",
+    "texture": "ef40c1bec122265e979e4378dc8d8b13bd926ed2ad8984f493eb46f754474717",
+    "source": "data/more_mob_heads/loot_table/entities/copper_golem.json"
+  },
+  {
+    "id": "coral_zombie_nautilus_shell",
+    "kind": "mob_head",
+    "name": "Coral Zombie Nautilus Shell",
+    "texture": "552ac2acc5e9ca23727f44879242b104fdd6e044f7fb2d29fefca4bc2f4d4c3",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_nautilus.json"
+  },
+  {
+    "id": "creaking_head",
+    "kind": "mob_head",
+    "name": "Creaking Head",
+    "texture": "fc077c975f13dbdaeda5f0d2016eb3af51e4c27d9714a123c4128901505c788c",
+    "source": "data/more_mob_heads/loot_table/entities/creaking.json"
+  },
+  {
+    "id": "creamy_horse_head",
+    "kind": "mob_head",
+    "name": "Creamy Horse Head",
+    "texture": "42a0d54cc071267d6bfd5f523f8c89dcfdc5e805fabbb76010cb3befa465aa94",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "creamy_llama_head",
+    "kind": "mob_head",
+    "name": "Creamy Llama Head",
+    "texture": "4d67fd4bff293269cb908974dca83c33485e435ed5a8e1dbd6521c61687140",
+    "source": "data/more_mob_heads/loot_table/entities/llama.json"
+  },
+  {
+    "id": "creamy_trader_llama_head",
+    "kind": "mob_head",
+    "name": "Creamy Trader Llama Head",
+    "texture": "e89a2eb17705fe7154ab041e5c76a08d41546a31ba20ea3060e3ec8edc10412c",
+    "source": "data/more_mob_heads/loot_table/entities/trader_llama.json"
+  },
+  {
+    "id": "cyan_axolotl_head",
+    "kind": "mob_head",
+    "name": "Cyan Axolotl Head",
+    "texture": "851196d43930659d717e1b6a046a08d1220fcb4e31c4856bc33e7551986ef1d",
+    "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "dark_brown_horse_head",
+    "kind": "mob_head",
+    "name": "Dark Brown Horse Head",
+    "texture": "7f2341aaa0c82c22bbc207063e319291097c539adad9aa913eb8001b11aa59da",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "dolphin_head",
+    "kind": "mob_head",
+    "name": "Dolphin Head",
+    "texture": "8e9688b950d880b55b7aa2cfcd76e5a0fa94aac6d16f78e833f7443ea29fed3",
+    "source": "data/more_mob_heads/loot_table/entities/dolphin.json"
+  },
+  {
+    "id": "donkey_head",
+    "kind": "mob_head",
+    "name": "Donkey Head",
+    "texture": "4e25ee9273ad579d44bf406f6f6295586481ea198fd572076cd0c5882da7e6cc",
+    "source": "data/more_mob_heads/loot_table/entities/donkey.json"
+  },
+  {
+    "id": "drowned_head",
+    "kind": "mob_head",
+    "name": "Drowned Head",
+    "texture": "c3f7ccf61dbc3f9fe9a6333cde0c0e14399eb2eea71d34cf223b3ace22051",
+    "source": "data/more_mob_heads/loot_table/entities/drowned.json"
+  },
+  {
+    "id": "elder_guardian_head",
+    "kind": "mob_head",
+    "name": "Elder Guardian Head",
+    "texture": "4a2d64f4a00e9c85f67262edcacb84523581ae0f37bdab22dd704524f62e169f",
+    "source": "data/more_mob_heads/loot_table/entities/elder_guardian.json"
+  },
+  {
+    "id": "enderman_head",
+    "kind": "mob_head",
+    "name": "Enderman Head",
+    "texture": "8977a94f02498cad0cfdb65ca7cb72e23111a914d8c670acccc7a65b347d7776",
+    "source": "data/more_mob_heads/loot_table/entities/enderman.json"
+  },
+  {
+    "id": "endermite_head",
+    "kind": "mob_head",
+    "name": "Endermite Head",
+    "texture": "8c6b65c22b4465ba6793b2195cd5084ce83b88dca6e55eb9484540acd7352a50",
+    "source": "data/more_mob_heads/loot_table/entities/endermite.json"
+  },
+  {
+    "id": "evoker_head",
+    "kind": "mob_head",
+    "name": "Evoker Head",
+    "texture": "390fbd88f659d3963c68cbbcb7c7121d8195a8be65bbd2bf1257d1f69bccc0c7",
+    "source": "data/more_mob_heads/loot_table/entities/evoker.json"
+  },
+  {
+    "id": "exposed_copper_golem_head",
+    "kind": "mob_head",
+    "name": "Exposed Copper Golem Head",
+    "texture": "aac2844c30097c96462d48ada064cf9aae366aa11fdc1569ece860f720d1c9e0",
+    "source": "data/more_mob_heads/loot_table/entities/copper_golem.json"
+  },
+  {
+    "id": "farmer_villager_head",
+    "kind": "mob_head",
+    "name": "Farmer Villager Head",
+    "texture": "d9272d03cda6290e4d925a7e850a745e711fe5760f6f06f93d92b8f8c739db07",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "fisherman_villager_head",
+    "kind": "mob_head",
+    "name": "Fisherman Villager Head",
+    "texture": "d189fb4acd15d73ff2a58a88df0466ad9f4c154a2008e5c6265d5c2f07d39376",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "fletcher_villager_head",
+    "kind": "mob_head",
+    "name": "Fletcher Villager Head",
+    "texture": "bf611f12e18ce44a57238eef1cae03cd9f730a7a45e0ec248f14ce84e9c48056",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "fox_head",
+    "kind": "mob_head",
+    "name": "Fox Head",
+    "texture": "d7e0043111bc57090856259155571c7906e707046df041b8b572704c451fcd82",
+    "source": "data/more_mob_heads/loot_table/entities/fox.json"
+  },
+  {
+    "id": "ghast_head",
+    "kind": "mob_head",
+    "name": "Ghast Head",
+    "texture": "c53de31a2d0041a6ef75bf7a6c8468464db1aaa6201ebb1a6013edb2245c7607",
+    "source": "data/more_mob_heads/loot_table/entities/ghast.json"
+  },
+  {
+    "id": "ginger_cat_head",
+    "kind": "mob_head",
+    "name": "Ginger Cat Head",
+    "texture": "2113dbd3c6a078a17b4edb78ce07d836c38dace5027d4b0a83fd60e7ca7a0fcb",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "glow_squid_head",
+    "kind": "mob_head",
+    "name": "Glow Squid Head",
+    "texture": "4b2e9b6581fed48a99e0323091ad5c3c326cda20073e28a902a0373f7382b59f",
+    "source": "data/more_mob_heads/loot_table/entities/glow_squid.json"
+  },
+  {
+    "id": "goat_head",
+    "kind": "mob_head",
+    "name": "Goat Head",
+    "texture": "87473e055df6e7fd98664e9fdb63675f088106305d744024a41bb358918a142b",
+    "source": "data/more_mob_heads/loot_table/entities/goat.json"
+  },
+  {
+    "id": "gold_axolotl_head",
+    "kind": "mob_head",
+    "name": "Gold Axolotl Head",
+    "texture": "e58560115faad11619b3d55de79ef2a053f478a67194bbe9247edea0bc98e834",
+    "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "gold_rabbit_head",
+    "kind": "mob_head",
+    "name": "Gold Rabbit Head",
+    "texture": "e0627440e2b092559299029b9da631f52ed6e45194bdfef07af69d79eaf16521",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "gray_horse_head",
+    "kind": "mob_head",
+    "name": "Gray Horse Head",
+    "texture": "c25986102181083fb317bc5712f7104daa5a3e889264dfebb9159f6e08bac90c",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "gray_llama_head",
+    "kind": "mob_head",
+    "name": "Gray Llama Head",
+    "texture": "cf24e56fd9ffd7133da6d1f3e2f455952b1da462686f753c597ee82299a",
+    "source": "data/more_mob_heads/loot_table/entities/llama.json"
+  },
+  {
+    "id": "gray_parrot_head",
+    "kind": "mob_head",
+    "name": "Gray Parrot Head",
+    "texture": "71be723aa17393d99daddc119c98b2c79c54b35debe05c7138edeb8d0256dc46",
+    "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "gray_trader_llama_head",
+    "kind": "mob_head",
+    "name": "Gray Trader Llama Head",
+    "texture": "be4d8a0bc15f239921efd8be3480ba77a98ee7d9ce00728c0d733f0a2d614d16",
+    "source": "data/more_mob_heads/loot_table/entities/trader_llama.json"
+  },
+  {
+    "id": "green_parrot_head",
+    "kind": "mob_head",
+    "name": "Green Parrot Head",
+    "texture": "6a1dc33115232f800825cac9e3d9ed03fc18ae553c25b8059513000c59e354fe",
+    "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "guardian_head",
+    "kind": "mob_head",
+    "name": "Guardian Head",
+    "texture": "e2ba34416670454b1a20496f80b9398529f49003fc613eb930248ea9b5d1a391",
+    "source": "data/more_mob_heads/loot_table/entities/guardian.json"
+  },
+  {
+    "id": "happy_ghast_head",
+    "kind": "mob_head",
+    "name": "Happy Ghast Head",
+    "texture": "7505b062078d9753ddb9bc0ef0f4e32313d37ba50840db87458c7f6cbcff480c",
+    "source": "data/more_mob_heads/loot_table/entities/happy_ghast.json"
+  },
+  {
+    "id": "hermit_bdoubleo100",
+    "kind": "hermit",
+    "name": "BdoubleO100",
+    "texture": "f70962a37a3df817a588619d59df091f12c841952dd1d0fd2d029b69722e5d7f",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_biffa2001",
+    "kind": "hermit",
+    "name": "Biffa2001",
+    "texture": "c9024c118e79b3950f4b16fe7cd0964db506588de1f4fc294401422fcaeefae0",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_cubfan135",
+    "kind": "hermit",
+    "name": "cubfan135",
+    "texture": "12a934cbabca85818998818940803db39b3450d3f9ca5316fe4ec3c570e792a6",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_docm77",
+    "kind": "hermit",
+    "name": "Docm77",
+    "texture": "8298f4314215bf66057555186b31fe6eecd331bcacdbba1eae3c046bdfda43b8",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_etho",
+    "kind": "hermit",
+    "name": "Etho",
+    "texture": "ff7747ea340989b98a8222948af45454bee909b9ad830b2a01dcf9117c83a33a",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_falsesymmetry",
+    "kind": "hermit",
+    "name": "falsesymmetry",
+    "texture": "7273276ae324dabc7d171d5f46bdc76b745e839a95a1d88d08e40e166d110309",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_geminitay",
+    "kind": "hermit",
+    "name": "GeminiTay",
+    "texture": "dd53944dfbf0cd13bf1bfff9558e22f790d0b72e16c5fd9a94849a5def79bd",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_goodtimeswithscar",
+    "kind": "hermit",
+    "name": "GoodTimesWithScar",
+    "texture": "81b64bae9874378acd3f9b7b64c84d5ffbe3c06270d384e2feba455eedb2a916",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_grian",
+    "kind": "hermit",
+    "name": "Grian",
+    "texture": "4b7ab6dd7318e99432f2431be0eb6b0f1c70949a4b92f453c60ea5b8d33b712c",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_hypnotizd",
+    "kind": "hermit",
+    "name": "hypnotizd",
+    "texture": "81494dc9c92754eb64f757a8e4a2c1f2adcca2115d11972d6d39dc9fdb16f564",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_ijevin",
+    "kind": "hermit",
+    "name": "iJevin",
+    "texture": "5e0419f0c80d6ad59c1c32b46c777562fdc83a00e18ba484e273e74f246dda89",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_impulsesv",
+    "kind": "hermit",
+    "name": "impulseSV",
+    "texture": "c7251c860558a56c04f60e107050b7791380a80d4ea0ab6a27b97979cb8fbc6d",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_jessassin",
+    "kind": "hermit",
+    "name": "Jessassin",
+    "texture": "13437b0f444ea43bbc477ec2127c9d66747e3e73c6a7d7e120afd1a043a8ac1d",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_joehillssays",
+    "kind": "hermit",
+    "name": "joehillssays",
+    "texture": "a88652bdc62dedeae0c651a32274b3bec7bdc49ee0c94076d38973ae86bfb1a9",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_keralis",
+    "kind": "hermit",
+    "name": "Keralis",
+    "texture": "b8787601d4e9d1a8c42f927f7f1f7b75cec1bdde342d405ec0639d8f8a962d21",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_mumbo",
+    "kind": "hermit",
+    "name": "Mumbo",
+    "texture": "34a8d879ef29731e2b448f6ee6004855b8ffafef3bfd78d65468642736a81b42",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_pearlescentmoon",
+    "kind": "hermit",
+    "name": "PearlescentMoon",
+    "texture": "f7d910db9b4f9d75e091d1b5ab7749f4a652df500196bee6b512d86d89ba6fa0",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_pythongb",
+    "kind": "hermit",
+    "name": "PythonGB",
+    "texture": "3093f077758cf5fe924f1ec5af9c6bdbb780a5ccb6f136ab1af477421e723f4d",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_renthedog",
+    "kind": "hermit",
+    "name": "Renthedog",
+    "texture": "2a05e521e6e2537bf9dcb149c5743d2d5c5f60b22c8e11fb1d19ed1fcbc220b3",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_skizzleman",
+    "kind": "hermit",
+    "name": "Skizzleman",
+    "texture": "f4a2426ec99fd62818d68dce39b0429205a9ad14f4ddf881992b3fe18b7a8f80",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_smallishbeans",
+    "kind": "hermit",
+    "name": "SmallishBeans",
+    "texture": "7abb395557947be835819ffbe80988004a8cd49381e26ea7e30517c524e1a2f8",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_tango",
+    "kind": "hermit",
+    "name": "Tango",
+    "texture": "718601259d3755d6aea322cbb333c4e369cf3b2168108f519b54b5403f6bf336",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_tinfoilchef",
+    "kind": "hermit",
+    "name": "Tinfoilchef",
+    "texture": "5a3b7070689b8d88b164908fdc6c00d035f7af462a7411144d7692d2478faffb",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_vintagebeef",
+    "kind": "hermit",
+    "name": "VintageBeef",
+    "texture": "def5fb318f855fb63ba1efdcc1202ee238cb403a21cd6bb4f324374f1e14ddd9",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_welsknight",
+    "kind": "hermit",
+    "name": "Welsknight",
+    "texture": "b255894a9696553ce97b59bfa31df8e5e8b8aead1dde3a6daa766a0cc4b1e753",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_xbcrafted",
+    "kind": "hermit",
+    "name": "xBCrafted",
+    "texture": "cf53d8b400fef028dec952130d406544adec164d1db4f0d0b1146c65a1dfc263",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_xisuma",
+    "kind": "hermit",
+    "name": "Xisuma",
+    "texture": "ee9640186a709377881009848ec7ebda819eb18c4e5967ae1d0ac7146afb4b4e",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_zedaph",
+    "kind": "hermit",
+    "name": "Zedaph",
+    "texture": "433b1da502d62a3836457bcd2b63e32436b285829cf39caa4d07f7af0fd932d0",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hermit_zombiecleo",
+    "kind": "hermit",
+    "name": "ZombieCleo",
+    "texture": "89feff838ab56e4025eef87e93c418878110d8c8d905d8fd4b493889c01a5f17",
+    "source": "data/wandering_trades/function/catalog.mcfunction"
+  },
+  {
+    "id": "hoglin_head",
+    "kind": "mob_head",
+    "name": "Hoglin Head",
+    "texture": "bc4a7f57fc03b13aa2f9d83cdd4822b936793096daf51e78025bbd241ed6f68d",
+    "source": "data/more_mob_heads/loot_table/entities/hoglin.json"
+  },
+  {
+    "id": "husk_head",
+    "kind": "mob_head",
+    "name": "Husk Head",
+    "texture": "7338318bc91a36cd5ab6aa885c9a4ee2bdacdaa5c66b2a99dfb0a560983f2480",
+    "source": "data/more_mob_heads/loot_table/entities/husk.json"
+  },
+  {
+    "id": "illusioner_head",
+    "kind": "mob_head",
+    "name": "Illusioner Head",
+    "texture": "d382701c67d6c54c907558891dc176225112518771e061c5d8bd918479e6bdd8",
+    "source": "data/more_mob_heads/loot_table/entities/illusioner.json"
+  },
+  {
+    "id": "iron_golem_head",
+    "kind": "mob_head",
+    "name": "Iron Golem Head",
+    "texture": "fe7c0719fabe116dce605199bcadc69a538860864ef15706983ff662822d9fe3",
+    "source": "data/more_mob_heads/loot_table/entities/iron_golem.json"
+  },
+  {
+    "id": "jellie_cat_head",
+    "kind": "mob_head",
+    "name": "Jellie Cat Head",
+    "texture": "a0db41376ca57df10fcb1539e86654eecfd36d3fe75e8176885e93185df280a5",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "lazy_panda_head",
+    "kind": "mob_head",
+    "name": "Lazy Panda Head",
+    "texture": "587f1f5db2e24df4daaed4685d6aee5deb7cdd029630f0079c1f8e1f9741acfd",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "leatherworker_villager_head",
+    "kind": "mob_head",
+    "name": "Leatherworker Villager Head",
+    "texture": "ae0e9591e11aaef4c2c51d9ac69514e340485defcc2c12c38cd12386c2ec6b78",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "librarian_villager_head",
+    "kind": "mob_head",
+    "name": "Librarian Villager Head",
+    "texture": "cdcaa574babb40ee0fa83f2fd5ea20cff31ffa272fe113588ceee469682128e7",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "light_blue_parrot_head",
+    "kind": "mob_head",
+    "name": "Light Blue Parrot Head",
+    "texture": "7268ce37be8507ed67e3d40b617e2d72f66f9d20b106efb08e6ba041f9b9ef10",
+    "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "lucy_axolotl_head",
+    "kind": "mob_head",
+    "name": "Lucy Axolotl Head",
+    "texture": "667e15eab73064b6680d1db98ba445ed0914ba35a799997c0da2b03ffc3a8826",
+    "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "magma_cube_head",
+    "kind": "mob_head",
+    "name": "Magma Cube Head",
+    "texture": "b81718d4984847a4ad3ec081a4ebffd183743239aecab60322138a72609812c3",
+    "source": "data/more_mob_heads/loot_table/entities/magma_cube.json"
+  },
+  {
+    "id": "mason_villager_head",
+    "kind": "mob_head",
+    "name": "Mason Villager Head",
+    "texture": "ae0e9591e11aaef4c2c51d9ac69514e340485defcc2c12c38cd12386c2ec6b78",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "mini_acacia_log",
+    "kind": "miniblock",
+    "name": "Mini Acacia Log",
+    "texture": "267e9c74ab77c009154a9c737846b525109b8c317a716caedec92702afd0de65",
+    "source": "data/mini_blocks/recipe/acacia_log.json"
+  },
+  {
+    "id": "mini_acacia_planks",
+    "kind": "miniblock",
+    "name": "Mini Acacia Planks",
+    "texture": "c016966f4f3dae6524861e6cc563174990701beae2627712718c510f333c6c83",
+    "source": "data/mini_blocks/recipe/acacia_planks.json"
+  },
+  {
+    "id": "mini_amethyst_block",
+    "kind": "miniblock",
+    "name": "Mini Amethyst Block",
+    "texture": "c13b77f5a746c1f00dd1ce7fe66976c75cecf7d89bdb02e8cf9436672af5896d",
+    "source": "data/mini_blocks/recipe/amethyst_block.json"
+  },
+  {
+    "id": "mini_ancient_debris",
+    "kind": "miniblock",
+    "name": "Mini Ancient Debris",
+    "texture": "97114f5d390188df0477cdf9aecf5bc81416ce5e5c59cfcac581a43f3902c1e",
+    "source": "data/mini_blocks/recipe/ancient_debris.json"
+  },
+  {
+    "id": "mini_andesite",
+    "kind": "miniblock",
+    "name": "Mini Andesite",
+    "texture": "bc5e16c761e0aaa2dd5289e43f52cc471567cd8f8c8a475a4b290aee8cfa4538",
+    "source": "data/mini_blocks/recipe/andesite.json"
+  },
+  {
+    "id": "mini_azalea_leaves",
+    "kind": "miniblock",
+    "name": "Mini Azalea Leaves",
+    "texture": "8da625dcfbfb87556fe946271d8ab01aaf02ba681f567372d056286b7a02bb1f",
+    "source": "data/mini_blocks/recipe/azalea_leaves.json"
+  },
+  {
+    "id": "mini_bamboo_block",
+    "kind": "miniblock",
+    "name": "Mini Bamboo Block",
+    "texture": "a1fdac8e2393c70f35d971b0ddd266fbfaf562141cf156665fe2302f21e38b69",
+    "source": "data/mini_blocks/recipe/bamboo_block.json"
+  },
+  {
+    "id": "mini_bamboo_planks",
+    "kind": "miniblock",
+    "name": "Mini Bamboo Planks",
+    "texture": "2d0ef3a7779e33bac3f5ec394b115cf227ca20582e56cf3cc0c23d78c1e27e44",
+    "source": "data/mini_blocks/recipe/bamboo_planks.json"
+  },
+  {
+    "id": "mini_barrel",
+    "kind": "miniblock",
+    "name": "Mini Barrel",
+    "texture": "decd22c4bb613bd7f69cb0231a130bb1035b6b0d46d672c07e8e2a035fe02e70",
+    "source": "data/mini_blocks/recipe/barrel.json"
+  },
+  {
+    "id": "mini_basalt",
+    "kind": "miniblock",
+    "name": "Mini Basalt",
+    "texture": "71049bfba4f7ea93051ca1095a123e23fadb4abb2bd57bef8b5378a6696b8c94",
+    "source": "data/mini_blocks/recipe/basalt.json"
+  },
+  {
+    "id": "mini_bee_nest",
+    "kind": "miniblock",
+    "name": "Mini Bee Nest",
+    "texture": "d6f20006eeb4572efe19c3f16722690f735da9fea4cfc941eb4c3ed5743f1906",
+    "source": "data/mini_blocks/recipe/bee_nest.json"
+  },
+  {
+    "id": "mini_beehive",
+    "kind": "miniblock",
+    "name": "Mini Beehive",
+    "texture": "8ce0d3ca5c1136724b78787e0a547753dc8e9969651e7c6ee3dfe42b78fb18cf",
+    "source": "data/mini_blocks/recipe/beehive.json"
+  },
+  {
+    "id": "mini_birch_log",
+    "kind": "miniblock",
+    "name": "Mini Birch Log",
+    "texture": "6c401199b783300cbd9cb1ceacfa5e293fe7575776188cd5aa6ca8bffb8e2f57",
+    "source": "data/mini_blocks/recipe/birch_log.json"
+  },
+  {
+    "id": "mini_birch_planks",
+    "kind": "miniblock",
+    "name": "Mini Birch Planks",
+    "texture": "6cc888773e9d11cc8ab14fc88e0cff94ccb16c89a58fec181e22f0fb194bb9fd",
+    "source": "data/mini_blocks/recipe/birch_planks.json"
+  },
+  {
+    "id": "mini_black_concrete",
+    "kind": "miniblock",
+    "name": "Mini Black Concrete",
+    "texture": "4fc2372b457542c65483afa1442e1c33a5ff758d362ecec4348795172824d869",
+    "source": "data/mini_blocks/recipe/black_concrete.json"
+  },
+  {
+    "id": "mini_blackstone",
+    "kind": "miniblock",
+    "name": "Mini Blackstone",
+    "texture": "59074575d07014e92897210f52795ba8ac4a55ab59ef348e11e8da03012d6747",
+    "source": "data/mini_blocks/recipe/blackstone.json"
+  },
+  {
+    "id": "mini_blast_furnace",
+    "kind": "miniblock",
+    "name": "Mini Blast Furnace",
+    "texture": "60f4d3601b24d6b371bb97a3f42779840a129487a304dab623469dca0287caf5",
+    "source": "data/mini_blocks/recipe/blast_furnace.json"
+  },
+  {
+    "id": "mini_blue_concrete",
+    "kind": "miniblock",
+    "name": "Mini Blue Concrete",
+    "texture": "57c7a297103db084af6273b879805afc8577cc82c752ac266cf8d7a6eea60",
+    "source": "data/mini_blocks/recipe/blue_concrete.json"
+  },
+  {
+    "id": "mini_bone_block",
+    "kind": "miniblock",
+    "name": "Mini Bone Block",
+    "texture": "cf4b9ed1b34fc4732f622bedec0c64ce2f2a790d7f63d592e557db602ff69b0b",
+    "source": "data/mini_blocks/recipe/bone_block.json"
+  },
+  {
+    "id": "mini_brain_coral",
+    "kind": "miniblock",
+    "name": "Mini Brain Coral",
+    "texture": "957dd43e8f1cd13726c0f99ac404715047d12eb42a28ffc6ae9bfb3b70d7640a",
+    "source": "data/mini_blocks/recipe/brain_coral.json"
+  },
+  {
+    "id": "mini_bricks",
+    "kind": "miniblock",
+    "name": "Mini Bricks",
+    "texture": "4d6abccdfdb5231f74710d778c2084f4c8e4cd6913a70e8a7213adb639192527",
+    "source": "data/mini_blocks/recipe/bricks.json"
+  },
+  {
+    "id": "mini_brown_concrete",
+    "kind": "miniblock",
+    "name": "Mini Brown Concrete",
+    "texture": "6538120f618f2ccd3bbdc18cd5782e6382ae9ee72d05f5f86276ada54ef7ed",
+    "source": "data/mini_blocks/recipe/brown_concrete.json"
+  },
+  {
+    "id": "mini_bubble_coral",
+    "kind": "miniblock",
+    "name": "Mini Bubble Coral",
+    "texture": "13f1805edcd32b97ab2f19a03baab1f8d4dc4db8ec7a004b14eb666d09fb87f2",
+    "source": "data/mini_blocks/recipe/bubble_coral.json"
+  },
+  {
+    "id": "mini_calcite",
+    "kind": "miniblock",
+    "name": "Mini Calcite",
+    "texture": "49ab6e7b0c72645cdb4a09a4296003df24c6cfa1d8d0133bc8ae211e948807c0",
+    "source": "data/mini_blocks/recipe/calcite.json"
+  },
+  {
+    "id": "mini_cartography_table",
+    "kind": "miniblock",
+    "name": "Mini Cartography Table",
+    "texture": "9cb97c68236c6352362f3eb9194ab542f18720a34e8d09daa168a05ef650130e",
+    "source": "data/mini_blocks/recipe/cartography_table.json"
+  },
+  {
+    "id": "mini_cherry_leaves",
+    "kind": "miniblock",
+    "name": "Mini Cherry Leaves",
+    "texture": "698b38aebe7c4ed5c819ee423f3b46c60684cbd3ed0fa4a9fd593aca63c0ac85",
+    "source": "data/mini_blocks/recipe/cherry_leaves.json"
+  },
+  {
+    "id": "mini_cherry_log",
+    "kind": "miniblock",
+    "name": "Mini Cherry Log",
+    "texture": "cec6f825c09124bccbb0dcd522a943ff36f47b62ec7713e07bc522850df11b45",
+    "source": "data/mini_blocks/recipe/cherry_log.json"
+  },
+  {
+    "id": "mini_cherry_planks",
+    "kind": "miniblock",
+    "name": "Mini Cherry Planks",
+    "texture": "dbb2f55fc937044538510784d6efc9e18641d4b84f5ca07f994b2c7d62124f9",
+    "source": "data/mini_blocks/recipe/cherry_planks.json"
+  },
+  {
+    "id": "mini_chest",
+    "kind": "miniblock",
+    "name": "Mini Chest",
+    "texture": "d5c6dc2bbf51c36cfc7714585a6a5683ef2b14d47d8ff714654a893f5da622",
+    "source": "data/mini_blocks/recipe/chest.json"
+  },
+  {
+    "id": "mini_chiseled_bookshelf",
+    "kind": "miniblock",
+    "name": "Mini Chiseled Bookshelf",
+    "texture": "69f7149c8ceb79c04350aac034ef724507a73faf9c6399e7976a8de5a1970dd4",
+    "source": "data/mini_blocks/recipe/chiseled_bookshelf.json"
+  },
+  {
+    "id": "mini_chiseled_nether_bricks",
+    "kind": "miniblock",
+    "name": "Mini Chiseled Nether Bricks",
+    "texture": "53180cb082d910c6208d43ac619fcb0b654ab6f70fd81c35991fca21aab908c1",
+    "source": "data/mini_blocks/recipe/chiseled_nether_bricks.json"
+  },
+  {
+    "id": "mini_chiseled_polished_blackstone",
+    "kind": "miniblock",
+    "name": "Mini Chiseled Polished Blackstone",
+    "texture": "bbe82f0fed69578d25f153ff15aa0f4dd57ad69db6dcd77aa8dfafe056b6dcb6",
+    "source": "data/mini_blocks/recipe/chiseled_polished_blackstone.json"
+  },
+  {
+    "id": "mini_chiseled_stone_bricks",
+    "kind": "miniblock",
+    "name": "Mini Chiseled Stone Bricks",
+    "texture": "50ec9406ac085cd9578deab30cd7467046efc42f58212fb828439ee885f1be13",
+    "source": "data/mini_blocks/recipe/chiseled_stone_bricks.json"
+  },
+  {
+    "id": "mini_clay",
+    "kind": "miniblock",
+    "name": "Mini Clay",
+    "texture": "5924eda72a07f56328e036f230e488817dd4d45681913d2fc9bf2d2a5f1941ae",
+    "source": "data/mini_blocks/recipe/clay.json"
+  },
+  {
+    "id": "mini_coal_block",
+    "kind": "miniblock",
+    "name": "Mini Coal Block",
+    "texture": "7682484ce6c0a81215031f96a7149bede98c9d215d16ec8df01dadff3d095db5",
+    "source": "data/mini_blocks/recipe/coal_block.json"
+  },
+  {
+    "id": "mini_coal_ore",
+    "kind": "miniblock",
+    "name": "Mini Coal Ore",
+    "texture": "a5de6da0c33d80261c78afbe2642793c6a3852d87cf65d5a2596858c0b5bca06",
+    "source": "data/mini_blocks/recipe/coal_ore.json"
+  },
+  {
+    "id": "mini_cobbled_deepslate",
+    "kind": "miniblock",
+    "name": "Mini Cobbled Deepslate",
+    "texture": "30101d01379712aa6b1a9889fa66e4d059161e2e35d95a8ea48347d687d08638",
+    "source": "data/mini_blocks/recipe/cobbled_deepslate.json"
+  },
+  {
+    "id": "mini_cobblestone",
+    "kind": "miniblock",
+    "name": "Mini Cobblestone",
+    "texture": "33d51f4d06098bb1f4ceff619c6ddca976fc70e9f8871ebee4eef6580cf76b0f",
+    "source": "data/mini_blocks/recipe/cobblestone.json"
+  },
+  {
+    "id": "mini_copper_bulb",
+    "kind": "miniblock",
+    "name": "Mini Copper Bulb",
+    "texture": "c87c3496c35b19f5a53beece8bf0109ab1bd990996902e7ce6b56250801d090e",
+    "source": "data/mini_blocks/recipe/copper_bulb.json"
+  },
+  {
+    "id": "mini_copper_bulb_lit",
+    "kind": "miniblock",
+    "name": "Mini Copper Bulb (Lit)",
+    "texture": "ac3331593ea68d001d05ba5aa39c2666e84616ba99adce532c412f3188a6ee8e",
+    "source": "data/mini_blocks/recipe/copper_bulb_lit.json"
+  },
+  {
+    "id": "mini_copper_ore",
+    "kind": "miniblock",
+    "name": "Mini Copper Ore",
+    "texture": "b5019b2c194d40dbad9f39501560c1e79f8d56b9883014548ae9976bb6d9810",
+    "source": "data/mini_blocks/recipe/copper_ore.json"
+  },
+  {
+    "id": "mini_crafter",
+    "kind": "miniblock",
+    "name": "Mini Crafter",
+    "texture": "106e21bb4becb0b8922ae8750c4a8f6f6e44f222488ac584c7e2ccf78bfd6d92",
+    "source": "data/mini_blocks/recipe/crafter.json"
+  },
+  {
+    "id": "mini_crafting_table",
+    "kind": "miniblock",
+    "name": "Mini Crafting Table",
+    "texture": "5e6ab3fdc2bcb07ae7690801ae00ac2fff542d79308961c2b579370ecf656c29",
+    "source": "data/mini_blocks/recipe/crafting_table.json"
+  },
+  {
+    "id": "mini_crimson_nylium",
+    "kind": "miniblock",
+    "name": "Mini Crimson Nylium",
+    "texture": "18f0b8846bb22c2de6849483ae518fafbbe446a735a3e8806e02f1a47fc14d70",
+    "source": "data/mini_blocks/recipe/crimson_nylium.json"
+  },
+  {
+    "id": "mini_crimson_planks",
+    "kind": "miniblock",
+    "name": "Mini Crimson Planks",
+    "texture": "f9aab2e175a7e77e3655f7692d1c6517316ba3783b5d5fc59b34954ff6ba6653",
+    "source": "data/mini_blocks/recipe/crimson_planks.json"
+  },
+  {
+    "id": "mini_crimson_stem",
+    "kind": "miniblock",
+    "name": "Mini Crimson Stem",
+    "texture": "74f9a4d8a04544cb2297be160340aee9d2151944f88a4543f7dc8be9a7b07d56",
+    "source": "data/mini_blocks/recipe/crimson_stem.json"
+  },
+  {
+    "id": "mini_crying_obsidian",
+    "kind": "miniblock",
+    "name": "Mini Crying Obsidian",
+    "texture": "bdf82bdc8a4f7d026b0c4f17d06b8bf5dc526a254389866291e7b6b44f90b0e",
+    "source": "data/mini_blocks/recipe/crying_obsidian.json"
+  },
+  {
+    "id": "mini_cut_copper",
+    "kind": "miniblock",
+    "name": "Mini Cut Copper",
+    "texture": "531c57837b8c37ecdb3ddd9f3a8dc395a712c257faf177d7fe8d3f44ef475931",
+    "source": "data/mini_blocks/recipe/cut_copper.json"
+  },
+  {
+    "id": "mini_cyan_concrete",
+    "kind": "miniblock",
+    "name": "Mini Cyan Concrete",
+    "texture": "f33b51fef1d7fdf19274bb76fcedecec7a77d010cb34fe029fb794cc59aba",
+    "source": "data/mini_blocks/recipe/cyan_concrete.json"
+  },
+  {
+    "id": "mini_dark_oak_log",
+    "kind": "miniblock",
+    "name": "Mini Dark Oak Log",
+    "texture": "8b2d536086348fdfc0811f9c6f6ec1c0a7d6050761f5921b2a7a5d3a0059ec00",
+    "source": "data/mini_blocks/recipe/dark_oak_log.json"
+  },
+  {
+    "id": "mini_dark_oak_planks",
+    "kind": "miniblock",
+    "name": "Mini Dark Oak Planks",
+    "texture": "89ca798fe3e4023971b786a64a72bd98a15ff75a7f8117b560103e234de052ac",
+    "source": "data/mini_blocks/recipe/dark_oak_planks.json"
+  },
+  {
+    "id": "mini_dark_prismarine",
+    "kind": "miniblock",
+    "name": "Mini Dark Prismarine",
+    "texture": "8215241a20edea0a64f682f38a69d1dcdfaa8d9cc668a78b3b72c088fd2291d9",
+    "source": "data/mini_blocks/recipe/dark_prismarine.json"
+  },
+  {
+    "id": "mini_deepslate",
+    "kind": "miniblock",
+    "name": "Mini Deepslate",
+    "texture": "f2d7144dcf1e784956ee12fb29c61382eea272a7621b50662397bc074515d982",
+    "source": "data/mini_blocks/recipe/deepslate.json"
+  },
+  {
+    "id": "mini_deepslate_coal_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Coal Ore",
+    "texture": "a1960d3dedbc6de1097b7cc2d837728bd943e7cfb90d11c49436796fbd9dd0ca",
+    "source": "data/mini_blocks/recipe/deepslate_coal_ore.json"
+  },
+  {
+    "id": "mini_deepslate_copper_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Copper Ore",
+    "texture": "f461ebff3efb195721c4c643f1341d2857302f0ef3ce537de07227ee93477607",
+    "source": "data/mini_blocks/recipe/deepslate_copper_ore.json"
+  },
+  {
+    "id": "mini_deepslate_diamond_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Diamond Ore",
+    "texture": "bf121e518a4ffad74940074642d6db9a48dc2aa9bec2b662544682d8e851d2a",
+    "source": "data/mini_blocks/recipe/deepslate_diamond_ore.json"
+  },
+  {
+    "id": "mini_deepslate_emerald_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Emerald Ore",
+    "texture": "a0561c7a77a2952286520dcae0765d49eda26dc9d4c40bdc6e08473275d60242",
+    "source": "data/mini_blocks/recipe/deepslate_emerald_ore.json"
+  },
+  {
+    "id": "mini_deepslate_gold_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Gold Ore",
+    "texture": "140c40734d55c225da220a30c0768c700bdfa56c17d3a5eb5fdcb758619b5e17",
+    "source": "data/mini_blocks/recipe/deepslate_gold_ore.json"
+  },
+  {
+    "id": "mini_deepslate_iron_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Iron Ore",
+    "texture": "c665ffdfb209b588f3a5ea2da6fc21f84345f47f3184189966cdd080a7da9a28",
+    "source": "data/mini_blocks/recipe/deepslate_iron_ore.json"
+  },
+  {
+    "id": "mini_deepslate_lapis_lazuli_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Lapis Lazuli Ore",
+    "texture": "a55efc9c379ac33aec9051e8999e7f483715510b374f2be2cd357821ff840633",
+    "source": "data/mini_blocks/recipe/deepslate_lapis_lazuli_ore.json"
+  },
+  {
+    "id": "mini_deepslate_redstone_ore",
+    "kind": "miniblock",
+    "name": "Mini Deepslate Redstone Ore",
+    "texture": "10cdfbe538998981ab39d3d898430d588611f476c8820909678a29a07fdf402d",
+    "source": "data/mini_blocks/recipe/deepslate_redstone_ore.json"
+  },
+  {
+    "id": "mini_diamond_block",
+    "kind": "miniblock",
+    "name": "Mini Diamond Block",
+    "texture": "7b15db493325dcce2908be93231664105adcbfa8cc0395796633815ea156fefa",
+    "source": "data/mini_blocks/recipe/diamond_block.json"
+  },
+  {
+    "id": "mini_diamond_ore",
+    "kind": "miniblock",
+    "name": "Mini Diamond Ore",
+    "texture": "2fbf0ac3141d5b632cbcd3659eb8152b29d5fa0d09e4b08dbe813ac841e4348b",
+    "source": "data/mini_blocks/recipe/diamond_ore.json"
+  },
+  {
+    "id": "mini_diorite",
+    "kind": "miniblock",
+    "name": "Mini Diorite",
+    "texture": "55c1ef2d446571506b59f929103d1956fc3152fd9d4002026bce5b028c917fef",
+    "source": "data/mini_blocks/recipe/diorite.json"
+  },
+  {
+    "id": "mini_dirt",
+    "kind": "miniblock",
+    "name": "Mini Dirt",
+    "texture": "1ab43b8c3d34f125e5a3f8b92cd43dfd14c62402c33298461d4d4d7ce2d3aea",
+    "source": "data/mini_blocks/recipe/dirt.json"
+  },
+  {
+    "id": "mini_dispenser",
+    "kind": "miniblock",
+    "name": "Mini Dispenser",
+    "texture": "49330dde4f9424b50f36d62c843efeacbccf5da3b9ce04abf14e175a9c4fdffa",
+    "source": "data/mini_blocks/recipe/dispenser.json"
+  },
+  {
+    "id": "mini_dried_kelp_block",
+    "kind": "miniblock",
+    "name": "Mini Dried Kelp Block",
+    "texture": "b805caf3d02e35e4aadc19af15e82790177f1cd7b79f4f5b88d943ac6be203a1",
+    "source": "data/mini_blocks/recipe/dried_kelp_block.json"
+  },
+  {
+    "id": "mini_dripstone_block",
+    "kind": "miniblock",
+    "name": "Mini Dripstone Block",
+    "texture": "b25b9854d2e48ede7a268f001f6a1326c97ea562ccc052d29fd91895e58dee30",
+    "source": "data/mini_blocks/recipe/dripstone_block.json"
+  },
+  {
+    "id": "mini_dropper",
+    "kind": "miniblock",
+    "name": "Mini Dropper",
+    "texture": "f3f3e03f04e6fdfc00d91ec89422e9483caa67fc020fcacc910342dbe9cc80bb",
+    "source": "data/mini_blocks/recipe/dropper.json"
+  },
+  {
+    "id": "mini_emerald_block",
+    "kind": "miniblock",
+    "name": "Mini Emerald Block",
+    "texture": "aab8fa76555515e2dcbe38336c691841a9c23d99c88f65d96f4447775bcc16eb",
+    "source": "data/mini_blocks/recipe/emerald_block.json"
+  },
+  {
+    "id": "mini_emerald_ore",
+    "kind": "miniblock",
+    "name": "Mini Emerald Ore",
+    "texture": "bb45482a8cae6946ebe511516770d1018204fdc482bf7942b417526611a1c0b5",
+    "source": "data/mini_blocks/recipe/emerald_ore.json"
+  },
+  {
+    "id": "mini_enchanting_table",
+    "kind": "miniblock",
+    "name": "Mini Enchanting Table",
+    "texture": "e5696373a187e6d2ddcdf1d67774cb11f3a52a9767a084589b23f19a7f23a71a",
+    "source": "data/mini_blocks/recipe/enchanting_table.json"
+  },
+  {
+    "id": "mini_end_stone",
+    "kind": "miniblock",
+    "name": "Mini End Stone",
+    "texture": "db6b6b32e9fe8f7cb790d42edf3df69d471dc6b9b616b1570ec8bc1bffa1432c",
+    "source": "data/mini_blocks/recipe/end_stone.json"
+  },
+  {
+    "id": "mini_end_stone_bricks",
+    "kind": "miniblock",
+    "name": "Mini End Stone Bricks",
+    "texture": "b0c74e01b8b352565c71b4fb28121008f6284017532dcd91802338821f7db48f",
+    "source": "data/mini_blocks/recipe/end_stone_bricks.json"
+  },
+  {
+    "id": "mini_ender_chest",
+    "kind": "miniblock",
+    "name": "Mini Ender Chest",
+    "texture": "a6cc486c2be1cb9dfcb2e53dd9a3e9a883bfadb27cb956f1896d602b4067",
+    "source": "data/mini_blocks/recipe/ender_chest.json"
+  },
+  {
+    "id": "mini_exposed_copper_bulb",
+    "kind": "miniblock",
+    "name": "Mini Exposed Copper Bulb",
+    "texture": "ea0eb39b0f8ea29fd9eba6b69f4ca6cd051f78b5d87ec88f9f4ba5f99cf46cf7",
+    "source": "data/mini_blocks/recipe/exposed_copper_bulb.json"
+  },
+  {
+    "id": "mini_exposed_copper_bulb_lit",
+    "kind": "miniblock",
+    "name": "Mini Exposed Copper Bulb (Lit)",
+    "texture": "b95585eb2492c8343aef84c9ddf95c15c04d4eba8e103fc41746bdce7e025299",
+    "source": "data/mini_blocks/recipe/exposed_copper_bulb_lit.json"
+  },
+  {
+    "id": "mini_exposed_cut_copper",
+    "kind": "miniblock",
+    "name": "Mini Exposed Cut Copper",
+    "texture": "164bd6e781aa1556ccdff322c196c97991ea95282848be908f1a8ddca92cbeb2",
+    "source": "data/mini_blocks/recipe/exposed_cut_copper.json"
+  },
+  {
+    "id": "mini_fire_coral",
+    "kind": "miniblock",
+    "name": "Mini Fire Coral",
+    "texture": "9fe8ded3c74eacd78412a903b904f5577850d1e20d34878fd77597ad1633bf74",
+    "source": "data/mini_blocks/recipe/fire_coral.json"
+  },
+  {
+    "id": "mini_fletching_table",
+    "kind": "miniblock",
+    "name": "Mini Fletching Table",
+    "texture": "10b78e0961236c8da77d28fa9a1c6f0398ebb28ebfd7a1783eb2b6c8c4160346",
+    "source": "data/mini_blocks/recipe/fletching_table.json"
+  },
+  {
+    "id": "mini_flowering_azalea_leaves",
+    "kind": "miniblock",
+    "name": "Mini Flowering Azalea Leaves",
+    "texture": "479d47f31094e624e9bd7e23e66d45f44d033791a5fac42a845841a386294602",
+    "source": "data/mini_blocks/recipe/flowering_azalea_leaves.json"
+  },
+  {
+    "id": "mini_furnace",
+    "kind": "miniblock",
+    "name": "Mini Furnace",
+    "texture": "129577b8f40d614d2a8094615da1068cf12cb8f78345839bd0f7eaa77b06e27e",
+    "source": "data/mini_blocks/recipe/furnace.json"
+  },
+  {
+    "id": "mini_gilded_blackstone",
+    "kind": "miniblock",
+    "name": "Mini Gilded Blackstone",
+    "texture": "bbbed2fc6321ec4108316f1862cbf2cd81f389f2587b1f53602513b7a7ca54a",
+    "source": "data/mini_blocks/recipe/gilded_blackstone.json"
+  },
+  {
+    "id": "mini_glowstone",
+    "kind": "miniblock",
+    "name": "Mini Glowstone",
+    "texture": "c46d34958f87041b5e4af641238600a277f064ff22dc13f6af9b6be5547dd790",
+    "source": "data/mini_blocks/recipe/glowstone.json"
+  },
+  {
+    "id": "mini_gold_block",
+    "kind": "miniblock",
+    "name": "Mini Gold Block",
+    "texture": "fdcf5f78bf1d9ade126b2c7f6b4980dcfe89b4e65cd532fc65ad8b7572530c5b",
+    "source": "data/mini_blocks/recipe/gold_block.json"
+  },
+  {
+    "id": "mini_gold_ore",
+    "kind": "miniblock",
+    "name": "Mini Gold Ore",
+    "texture": "3689694c979d1c4bc4433f7d334dd37376444d1fc43662ad87cd3984e9b913bc",
+    "source": "data/mini_blocks/recipe/gold_ore.json"
+  },
+  {
+    "id": "mini_granite",
+    "kind": "miniblock",
+    "name": "Mini Granite",
+    "texture": "8d838b2d04847001552e4bf2e53733ece70f555c6f4c66f174cc311f3091c329",
+    "source": "data/mini_blocks/recipe/granite.json"
+  },
+  {
+    "id": "mini_grass_block",
+    "kind": "miniblock",
+    "name": "Mini Grass Block",
+    "texture": "f78499776ff2dab77a593db6077a6f7654931e55ff55e5dad2d2807bb0e37768",
+    "source": "data/mini_blocks/recipe/grass_block.json"
+  },
+  {
+    "id": "mini_gravel",
+    "kind": "miniblock",
+    "name": "Mini Gravel",
+    "texture": "7e4a8e51e2899068e823c818db1a0db9447d2f16f4a1578e5d1461d714765e62",
+    "source": "data/mini_blocks/recipe/gravel.json"
+  },
+  {
+    "id": "mini_gray_concrete",
+    "kind": "miniblock",
+    "name": "Mini Gray Concrete",
+    "texture": "c06d7befc82f201f83e193767e63f81037215afd483a38d36965982ca6d0",
+    "source": "data/mini_blocks/recipe/gray_concrete.json"
+  },
+  {
+    "id": "mini_green_concrete",
+    "kind": "miniblock",
+    "name": "Mini Green Concrete",
+    "texture": "dfab7daeb8f333c7886a70ef30caf4dec4a8cd10493f23802f1516bdd23fcd",
+    "source": "data/mini_blocks/recipe/green_concrete.json"
+  },
+  {
+    "id": "mini_hay_bale",
+    "kind": "miniblock",
+    "name": "Mini Hay Bale",
+    "texture": "8b596b7286eef2df275c0fb3f491664c6efd30ca7d4697b99849a0a46bde3d24",
+    "source": "data/mini_blocks/recipe/hay_bale.json"
+  },
+  {
+    "id": "mini_honey_block",
+    "kind": "miniblock",
+    "name": "Mini Honey Block",
+    "texture": "58da865aa83b6004380c1eda8cce3dd12eda36d71fd8d5fec9b18f0159ddcc76",
+    "source": "data/mini_blocks/recipe/honey_block.json"
+  },
+  {
+    "id": "mini_honeycomb_block",
+    "kind": "miniblock",
+    "name": "Mini Honeycomb Block",
+    "texture": "83efcf2314aff7ff5d6dd9ac54d4277dd6098706f95f1f3480f4ec162d87057d",
+    "source": "data/mini_blocks/recipe/honeycomb_block.json"
+  },
+  {
+    "id": "mini_horn_coral",
+    "kind": "miniblock",
+    "name": "Mini Horn Coral",
+    "texture": "3491b6e6ae9451c47e09bf1ff23d50fff87ba5927a51f46ffedf926c5cbde77f",
+    "source": "data/mini_blocks/recipe/horn_coral.json"
+  },
+  {
+    "id": "mini_iron_block",
+    "kind": "miniblock",
+    "name": "Mini Iron Block",
+    "texture": "faab7d608bfddac5d8e2caf37049f62f843ffa9f076c252c1dc0a44ee46d3206",
+    "source": "data/mini_blocks/recipe/iron_block.json"
+  },
+  {
+    "id": "mini_iron_ore",
+    "kind": "miniblock",
+    "name": "Mini Iron Ore",
+    "texture": "ad0409ffb0ff10e59b720ce418a4495c9227c7e745a1b55f36c76089b03fe044",
+    "source": "data/mini_blocks/recipe/iron_ore.json"
+  },
+  {
+    "id": "mini_jukebox",
+    "kind": "miniblock",
+    "name": "Mini Jukebox",
+    "texture": "e8f567339f456cd79875c6df037425202122c8a416a4d4e98722cb01aa5f8898",
+    "source": "data/mini_blocks/recipe/jukebox.json"
+  },
+  {
+    "id": "mini_jungle_log",
+    "kind": "miniblock",
+    "name": "Mini Jungle Log",
+    "texture": "60029a52f945b3eaac72e9d3d997c1a0b50eff9544416ab2c3c4e4bb3977f5bf",
+    "source": "data/mini_blocks/recipe/jungle_log.json"
+  },
+  {
+    "id": "mini_jungle_planks",
+    "kind": "miniblock",
+    "name": "Mini Jungle Planks",
+    "texture": "63797f5aae9ee906eb5066e74167ac0b60d8576f0d4b23b412447fd0f290bc07",
+    "source": "data/mini_blocks/recipe/jungle_planks.json"
+  },
+  {
+    "id": "mini_lapis_lazuli_block",
+    "kind": "miniblock",
+    "name": "Mini Lapis Lazuli Block",
+    "texture": "80f972ae5d78f5e305dfbed56c65b4a3fbade6b3a7790c7ea50f2443626aab78",
+    "source": "data/mini_blocks/recipe/lapis_lazuli_block.json"
+  },
+  {
+    "id": "mini_lapis_lazuli_ore",
+    "kind": "miniblock",
+    "name": "Mini Lapis Lazuli Ore",
+    "texture": "fb8d913185e5a365b95a858d2e6c99419856639d035dcbf77cd4404560a25384",
+    "source": "data/mini_blocks/recipe/lapis_lazuli_ore.json"
+  },
+  {
+    "id": "mini_light_blue_concrete",
+    "kind": "miniblock",
+    "name": "Mini Light Blue Concrete",
+    "texture": "f477f44389362c4c764c847a9739bc78c32467eab4e3830ae4c8beac3442ef9",
+    "source": "data/mini_blocks/recipe/light_blue_concrete.json"
+  },
+  {
+    "id": "mini_light_gray_concrete",
+    "kind": "miniblock",
+    "name": "Mini Light Gray Concrete",
+    "texture": "6ba0c4a0fdce923a9048328d664147c5b924491f4ee5fea71f3e9ec314",
+    "source": "data/mini_blocks/recipe/light_gray_concrete.json"
+  },
+  {
+    "id": "mini_lime_concrete",
+    "kind": "miniblock",
+    "name": "Mini Lime Concrete",
+    "texture": "4b599c618e914c25a37d69f541a22bebbf751615263756f2561fab4cfa39e",
+    "source": "data/mini_blocks/recipe/lime_concrete.json"
+  },
+  {
+    "id": "mini_lit_redstone_lamp",
+    "kind": "miniblock",
+    "name": "Mini Lit Redstone Lamp",
+    "texture": "f72dc5d2cc34571ada805f9efae9f8c5cf08159f3acc08c0065269421b5cb38c",
+    "source": "data/mini_blocks/recipe/lit_redstone_lamp.json"
+  },
+  {
+    "id": "mini_lodestone",
+    "kind": "miniblock",
+    "name": "Mini Lodestone",
+    "texture": "c13951fd87c68cf8ca47d18daeca5ad3ad804b25176f2b4ef48bfc9686ab8064",
+    "source": "data/mini_blocks/recipe/lodestone.json"
+  },
+  {
+    "id": "mini_loom",
+    "kind": "miniblock",
+    "name": "Mini Loom",
+    "texture": "ffc01448d6477e1f7a3d207f2350a066dfa95090d340d451553ce05e700bb731",
+    "source": "data/mini_blocks/recipe/loom.json"
+  },
+  {
+    "id": "mini_magenta_concrete",
+    "kind": "miniblock",
+    "name": "Mini Magenta Concrete",
+    "texture": "65ef2d87f7c1def79523e956767b8284ca389b24299f5e465d457989d62df8",
+    "source": "data/mini_blocks/recipe/magenta_concrete.json"
+  },
+  {
+    "id": "mini_magma",
+    "kind": "miniblock",
+    "name": "Mini Magma",
+    "texture": "a5d71026b8589125d4b979c9721c90b77584bd7b2094282d0f2fa35306442aa5",
+    "source": "data/mini_blocks/recipe/magma.json"
+  },
+  {
+    "id": "mini_mangrove_log",
+    "kind": "miniblock",
+    "name": "Mini Mangrove Log",
+    "texture": "31faf6639ec0dc300dc634828e7cc7b1dc58832fb34276486fc54cd1a5a04dfb",
+    "source": "data/mini_blocks/recipe/mangrove_log.json"
+  },
+  {
+    "id": "mini_mangrove_planks",
+    "kind": "miniblock",
+    "name": "Mini Mangrove Planks",
+    "texture": "e63aec3b2073826b2927ae646b345f197e7e2f161f1a738768c0df4fae06b0ca",
+    "source": "data/mini_blocks/recipe/mangrove_planks.json"
+  },
+  {
+    "id": "mini_melon",
+    "kind": "miniblock",
+    "name": "Mini Melon",
+    "texture": "283f785bf0a0054470d74ae2d1285252956fee0abd284afa3715404eec66eeef",
+    "source": "data/mini_blocks/recipe/melon.json"
+  },
+  {
+    "id": "mini_moss_block",
+    "kind": "miniblock",
+    "name": "Mini Moss Block",
+    "texture": "cca1aeadad92fc8a18def1482cef3088fd7e39a20220781b6e6853fcd0d9b8ca",
+    "source": "data/mini_blocks/recipe/moss_block.json"
+  },
+  {
+    "id": "mini_mossy_cobblestone",
+    "kind": "miniblock",
+    "name": "Mini Mossy Cobblestone",
+    "texture": "e1b77291e1571fd27deca1c772ef4f917f59a9d59ef7026190f16673507f2ee7",
+    "source": "data/mini_blocks/recipe/mossy_cobblestone.json"
+  },
+  {
+    "id": "mini_mud",
+    "kind": "miniblock",
+    "name": "Mini Mud",
+    "texture": "7476c4b13db0c73cebb5c86e45c9e5282950d75396a71aeedd18cc58f79a0e90",
+    "source": "data/mini_blocks/recipe/mud.json"
+  },
+  {
+    "id": "mini_mud_bricks",
+    "kind": "miniblock",
+    "name": "Mini Mud Bricks",
+    "texture": "3b9491a000cb1b3b2fa8a9aee1ee52dc8a9defff4897ec4ce488cccd1e6b83cc",
+    "source": "data/mini_blocks/recipe/mud_bricks.json"
+  },
+  {
+    "id": "mini_mycelium",
+    "kind": "miniblock",
+    "name": "Mini Mycelium",
+    "texture": "a3c077ed6d9962230d9d8670bad876c33941fc9cfb17e6ed0a80527c69185478",
+    "source": "data/mini_blocks/recipe/mycelium.json"
+  },
+  {
+    "id": "mini_nether_bricks",
+    "kind": "miniblock",
+    "name": "Mini Nether Bricks",
+    "texture": "7ce46fe3e758260e600a89c33d13e1f627fd061d5e0dd78bab8899551e84aa08",
+    "source": "data/mini_blocks/recipe/nether_bricks.json"
+  },
+  {
+    "id": "mini_nether_gold_ore",
+    "kind": "miniblock",
+    "name": "Mini Nether Gold Ore",
+    "texture": "213279a19b65829ac74598a7647982549f7a1e10b354f395e23b0e8c30df28ee",
+    "source": "data/mini_blocks/recipe/nether_gold_ore.json"
+  },
+  {
+    "id": "mini_nether_quartz_ore",
+    "kind": "miniblock",
+    "name": "Mini Nether Quartz Ore",
+    "texture": "deac3afba67a5ba16a98313742a82b2bd84d91ac32a02ea87f15b146c790e48b",
+    "source": "data/mini_blocks/recipe/nether_quartz_ore.json"
+  },
+  {
+    "id": "mini_nether_wart_block",
+    "kind": "miniblock",
+    "name": "Mini Nether Wart Block",
+    "texture": "a00623998a28709fcf053fc569687115867e0c7e5989a94b6e4bf51d8ed79b46",
+    "source": "data/mini_blocks/recipe/nether_wart_block.json"
+  },
+  {
+    "id": "mini_netherite_block",
+    "kind": "miniblock",
+    "name": "Mini Netherite Block",
+    "texture": "3011cd2cf1e32ae131d8e542403bea03c482fa395a727a37076904762840292d",
+    "source": "data/mini_blocks/recipe/netherite_block.json"
+  },
+  {
+    "id": "mini_netherrack",
+    "kind": "miniblock",
+    "name": "Mini Netherrack",
+    "texture": "9fc44f7f76ed12472f705e99bb5d79a446534e9dc06d228bb61941c3fb84947b",
+    "source": "data/mini_blocks/recipe/netherrack.json"
+  },
+  {
+    "id": "mini_oak_log",
+    "kind": "miniblock",
+    "name": "Mini Oak Log",
+    "texture": "1a3ca177d2169313f16596439dcd60ebb4813b378b17ffb175354370d510fb0d",
+    "source": "data/mini_blocks/recipe/oak_log.json"
+  },
+  {
+    "id": "mini_oak_planks",
+    "kind": "miniblock",
+    "name": "Mini Oak Planks",
+    "texture": "78192a1add4a11124ad1e9b63fa7d975b5500bff127424e75bf29b29f6afb265",
+    "source": "data/mini_blocks/recipe/oak_planks.json"
+  },
+  {
+    "id": "mini_observer",
+    "kind": "miniblock",
+    "name": "Mini Observer",
+    "texture": "ba9c93a2a3644569084107b7b4d80261449884d9fbc34adbd88c6342045202b3",
+    "source": "data/mini_blocks/recipe/observer.json"
+  },
+  {
+    "id": "mini_obsidian",
+    "kind": "miniblock",
+    "name": "Mini Obsidian",
+    "texture": "84c30855f89b490c6ff232df3d3ec7433ab63610a9a957c88a6cd4327b06a49e",
+    "source": "data/mini_blocks/recipe/obsidian.json"
+  },
+  {
+    "id": "mini_ochre_froglight",
+    "kind": "miniblock",
+    "name": "Mini Ochre Froglight",
+    "texture": "c131e2dae692187ed3a62175ee6bf08e3b891ad20de96bee03d5483b400e2ea9",
+    "source": "data/mini_blocks/recipe/ochre_froglight.json"
+  },
+  {
+    "id": "mini_orange_concrete",
+    "kind": "miniblock",
+    "name": "Mini Orange Concrete",
+    "texture": "63f13e23ec23467ac5e6f65a83f2686ebecd9986df5f8cbcd6fafc42e662b38",
+    "source": "data/mini_blocks/recipe/orange_concrete.json"
+  },
+  {
+    "id": "mini_orange_poplar_leaves",
+    "kind": "miniblock",
+    "name": "Mini Orange Poplar Leaves",
+    "texture": "6c3673b8be9b9a24e93b337950fd81c2350a7024c8944c4c6e4597c712041b56",
+    "source": "data/mini_blocks/recipe/orange_poplar_leaves.json"
+  },
+  {
+    "id": "mini_oxidized_copper_bulb",
+    "kind": "miniblock",
+    "name": "Mini Oxidized Copper Bulb",
+    "texture": "ab04eec002795b9db851926718cf7d3052edf228be7ea8e3a68b5753a151b5ac",
+    "source": "data/mini_blocks/recipe/oxidized_copper_bulb.json"
+  },
+  {
+    "id": "mini_oxidized_copper_bulb_lit",
+    "kind": "miniblock",
+    "name": "Mini Oxidized Copper Bulb (Lit)",
+    "texture": "2e446ee31a9831e9e3755c644420c87ca21f8e1139ac181c4f2dc1c98d45e696",
+    "source": "data/mini_blocks/recipe/oxidized_copper_bulb_lit.json"
+  },
+  {
+    "id": "mini_oxidized_cut_copper",
+    "kind": "miniblock",
+    "name": "Mini Oxidized Cut Copper",
+    "texture": "b45a96e6e0bd0b1f4dd6427b55c2a60c9053fe00a68295751fdca798e0eade42",
+    "source": "data/mini_blocks/recipe/oxidized_cut_copper.json"
+  },
+  {
+    "id": "mini_packed_ice",
+    "kind": "miniblock",
+    "name": "Mini Packed Ice",
+    "texture": "31542286da03ab7eecc4e562c3f8b8a1cf781da308b079e3ac3314561b9c1d99",
+    "source": "data/mini_blocks/recipe/packed_ice.json"
+  },
+  {
+    "id": "mini_packed_mud",
+    "kind": "miniblock",
+    "name": "Mini Packed Mud",
+    "texture": "a1b814efd338d38c4ba0012b1ef651d29aa628d6ddc822d1e1da13eaeb1bf3eb",
+    "source": "data/mini_blocks/recipe/packed_mud.json"
+  },
+  {
+    "id": "mini_pale_moss_block",
+    "kind": "miniblock",
+    "name": "Mini Pale Moss Block",
+    "texture": "ba1488cfebc2a84e4d850cd8dbd574d38187d270a0bed7067bda785260872d63",
+    "source": "data/mini_blocks/recipe/pale_moss.json"
+  },
+  {
+    "id": "mini_pale_oak_log",
+    "kind": "miniblock",
+    "name": "Mini Pale Oak Log",
+    "texture": "63def897b7dad52d0c8865b80833c8f14405936cd3f9bdd9368b04bea8070522",
+    "source": "data/mini_blocks/recipe/pale_oak_log.json"
+  },
+  {
+    "id": "mini_pale_oak_planks",
+    "kind": "miniblock",
+    "name": "Mini Pale Oak Planks",
+    "texture": "8df66cbebfd80004909dbc96a682e40acaf033e4a01a463835f3725593c31673",
+    "source": "data/mini_blocks/recipe/pale_oak_planks.json"
+  },
+  {
+    "id": "mini_pearlescent_froglight",
+    "kind": "miniblock",
+    "name": "Mini Pearlescent Froglight",
+    "texture": "e5d7203e359d3cfa15955fe640204e19756a4dd0a7dba746a6a366a35c6bcee4",
+    "source": "data/mini_blocks/recipe/pearlescent_froglight.json"
+  },
+  {
+    "id": "mini_pink_concrete",
+    "kind": "miniblock",
+    "name": "Mini Pink Concrete",
+    "texture": "22749d37c3f98d457bf54022a8b613a4353ed8dd2e149426fc42db3b7d",
+    "source": "data/mini_blocks/recipe/pink_concrete.json"
+  },
+  {
+    "id": "mini_piston",
+    "kind": "miniblock",
+    "name": "Mini Piston",
+    "texture": "b6691de9f56b39e68e87fdaa128c7ce713fd0064c578687b679ee6a8437502ef",
+    "source": "data/mini_blocks/recipe/piston.json"
+  },
+  {
+    "id": "mini_podzol",
+    "kind": "miniblock",
+    "name": "Mini Podzol",
+    "texture": "9046b8c430649083f864d40dfac85be0d4ddadbdde919e3626cc7f4174f54feb",
+    "source": "data/mini_blocks/recipe/podzol.json"
+  },
+  {
+    "id": "mini_polished_andesite",
+    "kind": "miniblock",
+    "name": "Mini Polished Andesite",
+    "texture": "4c735e2893191dec0f7e1c90417bf8fdf8897e83ad033bab4d34535b7506736f",
+    "source": "data/mini_blocks/recipe/polished_andesite.json"
+  },
+  {
+    "id": "mini_polished_basalt",
+    "kind": "miniblock",
+    "name": "Mini Polished Basalt",
+    "texture": "eed56105d0678ae40b66c443117e80a81ce2c82553366adc8d4476fdc5f181c9",
+    "source": "data/mini_blocks/recipe/polished_basalt.json"
+  },
+  {
+    "id": "mini_polished_blackstone",
+    "kind": "miniblock",
+    "name": "Mini Polished Blackstone",
+    "texture": "1bbcaa4117e350452593d2092713385c0a413cb62bb9c432a979dba4eb2d3bc2",
+    "source": "data/mini_blocks/recipe/polished_blackstone.json"
+  },
+  {
+    "id": "mini_polished_blackstone_bricks",
+    "kind": "miniblock",
+    "name": "Mini Polished Blackstone Bricks",
+    "texture": "797750a284ff4038cb035f1d6db0493ff539c8a93ae3cda6186df0be6162c304",
+    "source": "data/mini_blocks/recipe/polished_blackstone_bricks.json"
+  },
+  {
+    "id": "mini_polished_deepslate",
+    "kind": "miniblock",
+    "name": "Mini Polished Deepslate",
+    "texture": "61d02256693caf081e4c5fc3049179bfd55c1e76afab9e1126bbd7643edce8da",
+    "source": "data/mini_blocks/recipe/polished_deepslate.json"
+  },
+  {
+    "id": "mini_polished_diorite",
+    "kind": "miniblock",
+    "name": "Mini Polished Diorite",
+    "texture": "5f2eca9827866ba1055f5663bf205473107c790b724eda21f5d17485f0fceeeb",
+    "source": "data/mini_blocks/recipe/polished_diorite.json"
+  },
+  {
+    "id": "mini_polished_granite",
+    "kind": "miniblock",
+    "name": "Mini Polished Granite",
+    "texture": "468151f213760eeac05fb863fe985c2c37388c905c831d805bc805890cf8e9e3",
+    "source": "data/mini_blocks/recipe/polished_granite.json"
+  },
+  {
+    "id": "mini_polished_tuff",
+    "kind": "miniblock",
+    "name": "Mini Polished Tuff",
+    "texture": "ebf9e3a3d2669bfffaf44e3a472680732cdf8e12c53d5427361d0bf8f259eaf7",
+    "source": "data/mini_blocks/recipe/polished_tuff.json"
+  },
+  {
+    "id": "mini_poplar_log",
+    "kind": "miniblock",
+    "name": "Mini Poplar Log",
+    "texture": "81e80fac09219f83440968fd2b79c1847dbed1c08de1efdc8b9c236dd94631b0",
+    "source": "data/mini_blocks/recipe/poplar_log.json"
+  },
+  {
+    "id": "mini_poplar_planks",
+    "kind": "miniblock",
+    "name": "Mini Poplar Planks",
+    "texture": "dc86f4af354c38e732c30890dc213ba86a49416aacff0d47057eb21aeccfb076",
+    "source": "data/mini_blocks/recipe/poplar_planks.json"
+  },
+  {
+    "id": "mini_prismarine",
+    "kind": "miniblock",
+    "name": "Mini Prismarine",
+    "texture": "e8622f3371558dc4c7431c32e35e74beaea66082c3e4cccf7006231f8f2383ae",
+    "source": "data/mini_blocks/recipe/prismarine.json"
+  },
+  {
+    "id": "mini_prismarine_brick",
+    "kind": "miniblock",
+    "name": "Mini Prismarine Brick",
+    "texture": "1bda3293ec6a00332e69862c72a4ff7b1d4a80ee65a4e0e515b57438b961871a",
+    "source": "data/mini_blocks/recipe/prismarine_brick.json"
+  },
+  {
+    "id": "mini_pumpkin",
+    "kind": "miniblock",
+    "name": "Mini Pumpkin",
+    "texture": "b9be550531888d6325717b753e6252e380867369de01225fa402e1aeec6faf79",
+    "source": "data/mini_blocks/recipe/pumpkin.json"
+  },
+  {
+    "id": "mini_purple_concrete",
+    "kind": "miniblock",
+    "name": "Mini Purple Concrete",
+    "texture": "f0c05d560d8e13f0cb25c15c831bc595450c5e54ce35fa54e17e0495267c",
+    "source": "data/mini_blocks/recipe/purple_concrete.json"
+  },
+  {
+    "id": "mini_purpur_block",
+    "kind": "miniblock",
+    "name": "Mini Purpur Block",
+    "texture": "5745eb537a07acbba7fab5009051c42b82b7e877eb83689131d4876118f39300",
+    "source": "data/mini_blocks/recipe/purpur_block.json"
+  },
+  {
+    "id": "mini_quartz_block",
+    "kind": "miniblock",
+    "name": "Mini Quartz Block",
+    "texture": "e2106459d2247b43c628dcf6c68f74bb7066948ada11d33a804953cb5c60f67c",
+    "source": "data/mini_blocks/recipe/quartz_block.json"
+  },
+  {
+    "id": "mini_raw_copper_block",
+    "kind": "miniblock",
+    "name": "Mini Raw Copper Block",
+    "texture": "44f5a7cca2f409938d0db92da47496b36204bb8582ced65d5fb8d3cd921c08ae",
+    "source": "data/mini_blocks/recipe/raw_copper_block.json"
+  },
+  {
+    "id": "mini_raw_gold_block",
+    "kind": "miniblock",
+    "name": "Mini Raw Gold Block",
+    "texture": "8dac74c5e95d07ebc90f1c16cd9599ebbc94aa1321d9cb9bb1434c384a7e274d",
+    "source": "data/mini_blocks/recipe/raw_gold_block.json"
+  },
+  {
+    "id": "mini_raw_iron_block",
+    "kind": "miniblock",
+    "name": "Mini Raw Iron Block",
+    "texture": "b5fc06b0dcc5db07a853afbe3d69cd7703e10d7584da799fd2819ad57abc4dff",
+    "source": "data/mini_blocks/recipe/raw_iron_block.json"
+  },
+  {
+    "id": "mini_red_concrete",
+    "kind": "miniblock",
+    "name": "Mini Red Concrete",
+    "texture": "61856c7b378d350262143843d1f9fbb21911a71983ba7b39a4d4ba5b66bedc6",
+    "source": "data/mini_blocks/recipe/red_concrete.json"
+  },
+  {
+    "id": "mini_red_mushroom_block",
+    "kind": "miniblock",
+    "name": "Mini Red Mushroom Block",
+    "texture": "3ba1a3d876a07a300dac5150eb70f4da64186c6770d409c185ba8cb0902e8fab",
+    "source": "data/mini_blocks/recipe/red_mushroom_block.json"
+  },
+  {
+    "id": "mini_red_nether_bricks",
+    "kind": "miniblock",
+    "name": "Mini Red Nether Bricks",
+    "texture": "d77699efd4b970a0d1c65aefbcbce8d3beba88f1bec29bfa8645088f6b25bc61",
+    "source": "data/mini_blocks/recipe/red_nether_bricks.json"
+  },
+  {
+    "id": "mini_red_poplar_leaves",
+    "kind": "miniblock",
+    "name": "Mini Red Poplar Leaves",
+    "texture": "bb551c0ff55de821b776e05779812716ac225be63df00793578a3d1939120f02",
+    "source": "data/mini_blocks/recipe/red_poplar_leaves.json"
+  },
+  {
+    "id": "mini_red_sand",
+    "kind": "miniblock",
+    "name": "Mini Red Sand",
+    "texture": "4393093e8ee64eae0e6cfa52f2988d0d076a425c44bfa3d43440f7931c54e56b",
+    "source": "data/mini_blocks/recipe/red_sand.json"
+  },
+  {
+    "id": "mini_red_sandstone",
+    "kind": "miniblock",
+    "name": "Mini Red Sandstone",
+    "texture": "bafe7b688fe4558c243ee95e07c2eec6060612971a39542fcf77fe32a2fdea8c",
+    "source": "data/mini_blocks/recipe/red_sandstone.json"
+  },
+  {
+    "id": "mini_redstone_block",
+    "kind": "miniblock",
+    "name": "Mini Redstone Block",
+    "texture": "e4b250c3046fdcaabeb2fc28256a0f213a9cc6048d7fc740058df33832bcf16a",
+    "source": "data/mini_blocks/recipe/redstone_block.json"
+  },
+  {
+    "id": "mini_redstone_ore",
+    "kind": "miniblock",
+    "name": "Mini Redstone Ore",
+    "texture": "7982b41ce2eb9feb3516eef7533694ad6aa6c1850901bb594939909d733bf2db",
+    "source": "data/mini_blocks/recipe/redstone_ore.json"
+  },
+  {
+    "id": "mini_respawn_anchor",
+    "kind": "miniblock",
+    "name": "Mini Respawn Anchor",
+    "texture": "1acd473496426413eebb6523dee4a2fc17c192aa301d2340672caba249c3e4f4",
+    "source": "data/mini_blocks/recipe/respawn_anchor.json"
+  },
+  {
+    "id": "mini_sand",
+    "kind": "miniblock",
+    "name": "Mini Sand",
+    "texture": "9178d81daf7e0df297bcb5bb9009fb663203f9e20736194df83aac8ea94083b1",
+    "source": "data/mini_blocks/recipe/sand.json"
+  },
+  {
+    "id": "mini_sandstone",
+    "kind": "miniblock",
+    "name": "Mini Sandstone",
+    "texture": "1bae4119857bd82c7edec034820b77d5a83600c9dadcbab85a704313515601ac",
+    "source": "data/mini_blocks/recipe/sandstone.json"
+  },
+  {
+    "id": "mini_sculk",
+    "kind": "miniblock",
+    "name": "Mini Sculk",
+    "texture": "84672db941605fa633c35480d1e996775fafca5fc84dc31e7524715be0516d19",
+    "source": "data/mini_blocks/recipe/sculk.json"
+  },
+  {
+    "id": "mini_sea_lantern",
+    "kind": "miniblock",
+    "name": "Mini Sea Lantern",
+    "texture": "4f8503ef79135e0db46167c304aec9f781407ff86b09347d7f98fa148f939b10",
+    "source": "data/mini_blocks/recipe/sea_lantern.json"
+  },
+  {
+    "id": "mini_shroomlight",
+    "kind": "miniblock",
+    "name": "Mini Shroomlight",
+    "texture": "e46997fd93b5ebe71fae01d3f3f9760c22387af60d7ed5dbd15bb6ce404c809c",
+    "source": "data/mini_blocks/recipe/shroomlight.json"
+  },
+  {
+    "id": "mini_shulker_box",
+    "kind": "miniblock",
+    "name": "Mini Shulker Box",
+    "texture": "39aa88a05fa5f33b632e55a6455c14fb0fa279e63147f9778d39df8f58a47922",
+    "source": "data/mini_blocks/recipe/shulker_box.json"
+  },
+  {
+    "id": "mini_slime_block",
+    "kind": "miniblock",
+    "name": "Mini Slime Block",
+    "texture": "63bfc4f01a82060e8087a314a9fcb5ffc1eac9ac1d304da3c8b0d66ad715c5b0",
+    "source": "data/mini_blocks/recipe/slime_block.json"
+  },
+  {
+    "id": "mini_smithing_table",
+    "kind": "miniblock",
+    "name": "Mini Smithing Table",
+    "texture": "ae279f05db836021859590a5b5f4349a60adf02bc1d309da840d9ebbef8f0e2b",
+    "source": "data/mini_blocks/recipe/smithing_table.json"
+  },
+  {
+    "id": "mini_smoker",
+    "kind": "miniblock",
+    "name": "Mini Smoker",
+    "texture": "e831ce8227bbc7b75c3689466cec4daf5da2d9c53bb83d117a9ba890daeaf406",
+    "source": "data/mini_blocks/recipe/smoker.json"
+  },
+  {
+    "id": "mini_smooth_stone",
+    "kind": "miniblock",
+    "name": "Mini Smooth Stone",
+    "texture": "a56246975be81616a59bce5b4e92bb615d0728cfe41be6cfb5ffdcde5792cb08",
+    "source": "data/mini_blocks/recipe/smooth_stone.json"
+  },
+  {
+    "id": "mini_sniffer_egg",
+    "kind": "miniblock",
+    "name": "Mini Sniffer Egg",
+    "texture": "9ac068e07bab6c813712296fea236ee703a1cf6c67ba465f9155cf5af1eda770",
+    "source": "data/mini_blocks/recipe/sniffer_egg.json"
+  },
+  {
+    "id": "mini_snow_block",
+    "kind": "miniblock",
+    "name": "Mini Snow Block",
+    "texture": "63a9e153828f5fe32c1c485aae15c0c1f516efe7f470fa8c0c3b94081b56e0a4",
+    "source": "data/mini_blocks/recipe/snow_block.json"
+  },
+  {
+    "id": "mini_soul_sand",
+    "kind": "miniblock",
+    "name": "Mini Soul Sand",
+    "texture": "fd215c0690260210f981ca9bb81e642b1882ea3c7bf81930bdafffb1dae1fc9a",
+    "source": "data/mini_blocks/recipe/soul_sand.json"
+  },
+  {
+    "id": "mini_sponge",
+    "kind": "miniblock",
+    "name": "Mini Sponge",
+    "texture": "ecd1cf1fb55d5055832455ade8fa7b0a68f445342399a27df1519e66f2a74ab0",
+    "source": "data/mini_blocks/recipe/sponge.json"
+  },
+  {
+    "id": "mini_spruce_log",
+    "kind": "miniblock",
+    "name": "Mini Spruce Log",
+    "texture": "e73137c47ee189e9fdd81eda48c1126940a0e5d6d9ca4c59dd3b80ccd927adf9",
+    "source": "data/mini_blocks/recipe/spruce_log.json"
+  },
+  {
+    "id": "mini_spruce_planks",
+    "kind": "miniblock",
+    "name": "Mini Spruce Planks",
+    "texture": "3ea3aaf194482a3975a18d1eece23c0b3ea0f258707fad75c5caa74532088db",
+    "source": "data/mini_blocks/recipe/spruce_planks.json"
+  },
+  {
+    "id": "mini_sticky_piston",
+    "kind": "miniblock",
+    "name": "Mini Sticky Piston",
+    "texture": "5a6fee5b61efc63b9b44fc322067fb620dd5ea9a7fb2f85a0aadec8038bc1374",
+    "source": "data/mini_blocks/recipe/sticky_piston.json"
+  },
+  {
+    "id": "mini_stone",
+    "kind": "miniblock",
+    "name": "Mini Stone",
+    "texture": "cc0930a1bec2487f6a6cb964d7313fb0abd04599d76ff6518d977e83d4613848",
+    "source": "data/mini_blocks/recipe/stone.json"
+  },
+  {
+    "id": "mini_stone_bricks",
+    "kind": "miniblock",
+    "name": "Mini Stone Bricks",
+    "texture": "f9a312623e1a8aa75fd73fb25ca6209642bc5a2c0ea30b3be062ec4c8c4323fe",
+    "source": "data/mini_blocks/recipe/stone_bricks.json"
+  },
+  {
+    "id": "mini_target",
+    "kind": "miniblock",
+    "name": "Mini Target",
+    "texture": "d20e17ebcb1b183786dde25045b832b238f75a374aace0c5a4f69e9425ed89e7",
+    "source": "data/mini_blocks/recipe/target.json"
+  },
+  {
+    "id": "mini_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Terracotta",
+    "texture": "fdd1bdb941bd6928fa01e3cdca637af5b61fbcbafae962d4143049153b0758a3",
+    "source": "data/mini_blocks/recipe/terracotta.json"
+  },
+  {
+    "id": "mini_tnt",
+    "kind": "miniblock",
+    "name": "Mini TNT",
+    "texture": "f089f79e1f74e370dc3e61baab26ee7935a2a381380a4f2e9de0f5b0a526e0a8",
+    "source": "data/mini_blocks/recipe/tnt.json"
+  },
+  {
+    "id": "mini_tube_coral",
+    "kind": "miniblock",
+    "name": "Mini Tube Coral",
+    "texture": "39fc3cf5508d40c14699d5bf7f252759e1956af9a66d15a6c3854378c61f6d9a",
+    "source": "data/mini_blocks/recipe/tube_coral.json"
+  },
+  {
+    "id": "mini_tuff",
+    "kind": "miniblock",
+    "name": "Mini Tuff",
+    "texture": "b6d7483d9e69b7978958869e2268e5919401c6752e3f62f1acfc3ca9dbf429eb",
+    "source": "data/mini_blocks/recipe/tuff.json"
+  },
+  {
+    "id": "mini_tuff_bricks",
+    "kind": "miniblock",
+    "name": "Mini Tuff Bricks",
+    "texture": "ced95634c1cfaafc0a46b8f5c1428c2e13baa4a5bd181d8dfd119500cefb479b",
+    "source": "data/mini_blocks/recipe/tuff_bricks.json"
+  },
+  {
+    "id": "mini_unlit_redstone_lamp",
+    "kind": "miniblock",
+    "name": "Mini Unlit Redstone Lamp",
+    "texture": "e00e85855a6595d889ef246396e1d06b2b8431e102d71bebcb5c5952371b77b3",
+    "source": "data/mini_blocks/recipe/unlit_redstone_lamp.json"
+  },
+  {
+    "id": "mini_verdant_froglight",
+    "kind": "miniblock",
+    "name": "Mini Verdant Froglight",
+    "texture": "6b20b90f79ffadcd7f3cf19a73c371fd4e8f26d6987dd26ac6cb74ac614476b3",
+    "source": "data/mini_blocks/recipe/verdant_froglight.json"
+  },
+  {
+    "id": "mini_warped_nylium",
+    "kind": "miniblock",
+    "name": "Mini Warped Nylium",
+    "texture": "be3e1bd2a1bb2dd773bcf1111c146e1004306ab995d51009e67d3a5c216f22e1",
+    "source": "data/mini_blocks/recipe/warped_nylium.json"
+  },
+  {
+    "id": "mini_warped_planks",
+    "kind": "miniblock",
+    "name": "Mini Warped Planks",
+    "texture": "9d3c3cebe06e0ddd9cc4a90ec45cacdec3d1855dafc9b85a5234270f06ff7643",
+    "source": "data/mini_blocks/recipe/warped_planks.json"
+  },
+  {
+    "id": "mini_warped_stem",
+    "kind": "miniblock",
+    "name": "Mini Warped Stem",
+    "texture": "a22817ee52b75de8103f5af27a75bbcff87a453ece59350fb4196faabfb6b2bc",
+    "source": "data/mini_blocks/recipe/warped_stem.json"
+  },
+  {
+    "id": "mini_warped_wart_block",
+    "kind": "miniblock",
+    "name": "Mini Warped Wart Block",
+    "texture": "3e7e1e0ad1ff8be3c17d61e16d94b6b2bce78022d88de2aa6c669bba5f5ec047",
+    "source": "data/mini_blocks/recipe/warped_wart_block.json"
+  },
+  {
+    "id": "mini_weathered_copper_bulb",
+    "kind": "miniblock",
+    "name": "Mini Weathered Copper Bulb",
+    "texture": "d3adf8114666606407f0edde38a492a587edd130fc10d666ba072d03bdc5a564",
+    "source": "data/mini_blocks/recipe/weathered_copper_bulb.json"
+  },
+  {
+    "id": "mini_weathered_copper_bulb_lit",
+    "kind": "miniblock",
+    "name": "Mini Weathered Copper Bulb (Lit)",
+    "texture": "118fd8f250f4301e71b25e6586fcb2d86eb43fd66876af815d9d0d81dfc9d2dc",
+    "source": "data/mini_blocks/recipe/weathered_copper_bulb_lit.json"
+  },
+  {
+    "id": "mini_weathered_cut_copper",
+    "kind": "miniblock",
+    "name": "Mini Weathered Cut Copper",
+    "texture": "5fa8fc43718ae81d583c64b2904fa5fc030b1bdbec2af6605099df2fd2f00a61",
+    "source": "data/mini_blocks/recipe/weathered_cut_copper.json"
+  },
+  {
+    "id": "mini_white_concrete",
+    "kind": "miniblock",
+    "name": "Mini White Concrete",
+    "texture": "d0925c48b05662848ec9f0685f858d889d3da11b071788eaa36ccd8f1f31de",
+    "source": "data/mini_blocks/recipe/white_concrete.json"
+  },
+  {
+    "id": "mini_wool",
+    "kind": "miniblock",
+    "name": "Mini Wool",
+    "texture": "831a8701493c04627b1f0c499f4aa70e228672982e14f135ccf2e8f63d12a61c",
+    "source": "data/mini_blocks/recipe/wool.json"
+  },
+  {
+    "id": "mini_yellow_concrete",
+    "kind": "miniblock",
+    "name": "Mini Yellow Concrete",
+    "texture": "fca5bff325ed71d97a2ddfc83acf05fe7fd9cb7cbdb15ebb4f05621907e9f2b",
+    "source": "data/mini_blocks/recipe/yellow_concrete.json"
+  },
+  {
+    "id": "mini_yellow_poplar_leaves",
+    "kind": "miniblock",
+    "name": "Mini Yellow Poplar Leaves",
+    "texture": "6d01773673ab93e139cbe2d25653c6aa6fff399be0ca24f7bc587a236ffc99a",
+    "source": "data/mini_blocks/recipe/yellow_poplar_leaves.json"
+  },
+  {
+    "id": "mule_head",
+    "kind": "mob_head",
+    "name": "Mule Head",
+    "texture": "41c224a1031be434d25ae1885bf4ff400c9894c69bfef56a49354c5625c0c09c",
+    "source": "data/more_mob_heads/loot_table/entities/mule.json"
+  },
+  {
+    "id": "nautilus_shell",
+    "kind": "mob_head",
+    "name": "Nautilus Shell",
+    "texture": "2708cf9900399060c9280c6b3b88cbe536e722c0eebc932a9c5fa0140d0362fc",
+    "source": "data/more_mob_heads/loot_table/entities/nautilus.json"
+  },
+  {
+    "id": "nitwit_villager_head",
+    "kind": "mob_head",
+    "name": "Nitwit Villager Head",
+    "texture": "ae0e9591e11aaef4c2c51d9ac69514e340485defcc2c12c38cd12386c2ec6b78",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "ocelot_head",
+    "kind": "mob_head",
+    "name": "Ocelot Head",
+    "texture": "9175cc43ea8ae20168a1f170810b4da4d9b4ebd3c9976e9fc22e9f995c3cbc3c",
+    "source": "data/more_mob_heads/loot_table/entities/ocelot.json"
+  },
+  {
+    "id": "oxidized_copper_golem_head",
+    "kind": "mob_head",
+    "name": "Oxidized Copper Golem Head",
+    "texture": "f6a4598420c3f2049962de4936317a36d250d13d6502ac7ccc62f55a137bde37",
+    "source": "data/more_mob_heads/loot_table/entities/copper_golem.json"
+  },
+  {
+    "id": "pale_wolf_head",
+    "kind": "mob_head",
+    "name": "Pale Wolf Head",
+    "texture": "1ee33c2dc07d76b4f03e66427a08cba2e8179d075ae64b9ce150aa4209c5af39",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "panda_head",
+    "kind": "mob_head",
+    "name": "Panda Head",
+    "texture": "59df47e015d5c1c68d72be11bb656380fc6db533aab38941a91b1d3d5e396497",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "parched_head",
+    "kind": "mob_head",
+    "name": "Parched Head",
+    "texture": "24aeceff5f26dd8413c5c03547c234ac03108d187af0b9cd834a8ce12598591c",
+    "source": "data/more_mob_heads/loot_table/entities/parched.json"
+  },
+  {
+    "id": "persian_cat_head",
+    "kind": "mob_head",
+    "name": "Persian Cat Head",
+    "texture": "ff40c746260ef91c96b27159795e87191ae7ce3d5f767bf8c74faad9689af25d",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "phantom_head",
+    "kind": "mob_head",
+    "name": "Phantom Head",
+    "texture": "7e95153ec23284b283f00d19d29756f244313a061b70ac03b97d236ee57bd982",
+    "source": "data/more_mob_heads/loot_table/entities/phantom.json"
+  },
+  {
+    "id": "piglin_brute_head",
+    "kind": "mob_head",
+    "name": "Piglin Brute Head",
+    "texture": "6488799c83ecb29452ceba89c3c0099219274ce5b2bfb8ad0b3ea4c65fac4630",
+    "source": "data/more_mob_heads/loot_table/entities/piglin_brute.json"
+  },
+  {
+    "id": "pillager_head",
+    "kind": "mob_head",
+    "name": "Pillager Head",
+    "texture": "c225f0b49c5295048a409c9c601cca79aa8eb52aff5e2033ebb865f4367ef43e",
+    "source": "data/more_mob_heads/loot_table/entities/pillager.json"
+  },
+  {
+    "id": "playful_panda_head",
+    "kind": "mob_head",
+    "name": "Playful Panda Head",
+    "texture": "8cadd4bf3c4cace916680e1fef90b5d16ad6643951725668ba6b4996b69ca140",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "polar_bear_head",
+    "kind": "mob_head",
+    "name": "Polar Bear Head",
+    "texture": "cd8702911e616c0d32fbe778d195f21ecce9025bcbd09151e3d97af3192aa7ec",
+    "source": "data/more_mob_heads/loot_table/entities/polar_bear.json"
+  },
+  {
+    "id": "pollinated_bee_head",
+    "kind": "mob_head",
+    "name": "Pollinated Bee Head",
+    "texture": "b727d0ab03f5cd022f8705d3f7f133ca4920eae8e1e47b5074433a137e691e4e",
+    "source": "data/more_mob_heads/loot_table/entities/bee.json"
+  },
+  {
+    "id": "pufferfish_head",
+    "kind": "mob_head",
+    "name": "Pufferfish Head",
+    "texture": "e2733d5da59c82eaf310b382aff40bd513c44354dbbabfe14b066a556810a7f9",
+    "source": "data/more_mob_heads/loot_table/entities/pufferfish.json"
+  },
+  {
+    "id": "ragdoll_cat_head",
+    "kind": "mob_head",
+    "name": "Ragdoll Cat Head",
+    "texture": "dc7a45d25889e3fdf7797cb258e26d4e94f5bc13eef00795dafef2e83e0ab511",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "ravager_head",
+    "kind": "mob_head",
+    "name": "Ravager Head",
+    "texture": "eb4db2986140e251e32e70ed08c8a081720313ce257632be1ef94a0737394db",
+    "source": "data/more_mob_heads/loot_table/entities/ravager.json"
+  },
+  {
+    "id": "red_mooshroom_head",
+    "kind": "mob_head",
+    "name": "Red Mooshroom Head",
+    "texture": "fee4288d87333fd7a1d6fef49d5e46847c737c816d19a8950350381e4757f349",
+    "source": "data/more_mob_heads/loot_table/entities/mooshroom.json"
+  },
+  {
+    "id": "red_parrot_head",
+    "kind": "mob_head",
+    "name": "Red Parrot Head",
+    "texture": "40a3d47f54e71a58bf8f57c5253fb2d213f4f55bb7934a19104bfb94edc76eaa",
+    "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "rusty_wolf_head",
+    "kind": "mob_head",
+    "name": "Rusty Wolf Head",
+    "texture": "23455f6048a68098cd27634e3146c81c8269aeefcf0aff91cc976efa0baa1146",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "salmon_head",
+    "kind": "mob_head",
+    "name": "Salmon Head",
+    "texture": "791d9e69b795da4eaacfcf7350dfe8ae367fed833556706e040339dd7fe0240a",
+    "source": "data/more_mob_heads/loot_table/entities/salmon.json"
+  },
+  {
+    "id": "salt_and_pepper_rabbit_head",
+    "kind": "mob_head",
+    "name": "Salt and Pepper Rabbit Head",
+    "texture": "66538d74a7a0f039c33574b243ddf75989ae038c7ee7de1c01747fb8813f14f",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "screaming_goat_head",
+    "kind": "mob_head",
+    "name": "Screaming Goat Head",
+    "texture": "bda485ac23512420891a5ae1e8de989f091d848d15a9068da4720d316fc4330f",
+    "source": "data/more_mob_heads/loot_table/entities/goat.json"
+  },
+  {
+    "id": "shepherd_villager_head",
+    "kind": "mob_head",
+    "name": "Shepherd Villager Head",
+    "texture": "2abf4e9154ac9271941c733eacc62dc9fc0a6dc1b5d67c78ca98afb5cb1be9b2",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "shulker_head",
+    "kind": "mob_head",
+    "name": "Shulker Head",
+    "texture": "fb9e6af6b819f3d90e67ce2e7059fbef31da2aa953d35e3454f1021fa912efde",
+    "source": "data/more_mob_heads/loot_table/entities/shulker.json"
+  },
+  {
+    "id": "siamese_cat_head",
+    "kind": "mob_head",
+    "name": "Siamese Cat Head",
+    "texture": "d5b3f8ca4b3a555ccb3d194449808b4c9d783327197800d4d65974cc685af2ea",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "silverfish_head",
+    "kind": "mob_head",
+    "name": "Silverfish Head",
+    "texture": "f25e9fae371664de1a800c84d025124abb8f15111807c8bc1ab9126aacbd4f95",
+    "source": "data/more_mob_heads/loot_table/entities/silverfish.json"
+  },
+  {
+    "id": "skeleton_horse_head",
+    "kind": "mob_head",
+    "name": "Skeleton Horse Head",
+    "texture": "6e226705bd2a9e7bb8d6b0f4daa969b9e12d4ae5c66da693bb5f4a4a1e6aa296",
+    "source": "data/more_mob_heads/loot_table/entities/skeleton_horse.json"
+  },
+  {
+    "id": "slime_head",
+    "kind": "mob_head",
+    "name": "Slime Head",
+    "texture": "c06424ec7a196b15f9ad5733a36a6d1f2e6a0d42ffce1e1508f90f312ac4caed",
+    "source": "data/more_mob_heads/loot_table/entities/slime.json"
+  },
+  {
+    "id": "sniffer_head",
+    "kind": "mob_head",
+    "name": "Sniffer Head",
+    "texture": "c84a7e7fe197b7e7419b51d46cc233551b9ec899de1afe7f653e4f8fb26a686e",
+    "source": "data/more_mob_heads/loot_table/entities/sniffer.json"
+  },
+  {
+    "id": "snow_fox_head",
+    "kind": "mob_head",
+    "name": "Snow Fox Head",
+    "texture": "41436377eb4c4b4e39fb0e1ed8899fb61ee1814a9169b8d08729ef01dc85d1ba",
+    "source": "data/more_mob_heads/loot_table/entities/fox.json"
+  },
+  {
+    "id": "snow_golem_head",
+    "kind": "mob_head",
+    "name": "Snow Golem Head",
+    "texture": "caa3e17ef1b29a4b87fa43dee1db12c41fd39aa387fa13af2a079b5b378fde8b",
+    "source": "data/more_mob_heads/loot_table/entities/snow_golem.json"
+  },
+  {
+    "id": "snowy_wolf_head",
+    "kind": "mob_head",
+    "name": "Snowy Wolf Head",
+    "texture": "4ecadab50aa8d41fa9b369a2f84f97456be7900b220ece3b95e8a00968660d5",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "spider_head",
+    "kind": "mob_head",
+    "name": "Spider Head",
+    "texture": "de28e6629b6ed1da94d4a818761612c36fb3a6813c4b63fb9fea5076415f3f0c",
+    "source": "data/more_mob_heads/loot_table/entities/spider.json"
+  },
+  {
+    "id": "spotted_wolf_head",
+    "kind": "mob_head",
+    "name": "Spotted Wolf Head",
+    "texture": "573b9a6431af26bcb31826eb6fd9f4b35b947ba5882c6e4aa93588633f7b8d9d",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "squid_head",
+    "kind": "mob_head",
+    "name": "Squid Head",
+    "texture": "8351b7d9a4f36cfe31fd59d8c900e419a135144105e7a981caa5a168dcff325b",
+    "source": "data/more_mob_heads/loot_table/entities/squid.json"
+  },
+  {
+    "id": "stray_head",
+    "kind": "mob_head",
+    "name": "Stray Head",
+    "texture": "592b5597085e35db53d9bda008cae72b2f00cd7d4cd8dc69ff174a55b689e6e",
+    "source": "data/more_mob_heads/loot_table/entities/stray.json"
+  },
+  {
+    "id": "strider_head",
+    "kind": "mob_head",
+    "name": "Strider Head",
+    "texture": "9c40fad1c11de9e6422b405426e9b97907f35bce345e3758604d3e7be7df884",
+    "source": "data/more_mob_heads/loot_table/entities/strider.json"
+  },
+  {
+    "id": "striped_wolf_head",
+    "kind": "mob_head",
+    "name": "Striped Wolf Head",
+    "texture": "7fc52fb3cdfc6aeb00e67c1b7a59d8d320df44656c7af6824b13ca60792aa7d7",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "tabby_cat_head",
+    "kind": "mob_head",
+    "name": "Tabby Cat Head",
+    "texture": "de28d30db3f8c3fe50ca4f26f3075e36f003ae8028135a8cd692f24c9a98ae1b",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "tadpole_head",
+    "kind": "mob_head",
+    "name": "Tadpole Head",
+    "texture": "3daf1653b5f59b5ec5a3f79609cb4233579fef07e693b61749e0900149edf563",
+    "source": "data/more_mob_heads/loot_table/entities/tadpole.json"
+  },
+  {
+    "id": "temperate_chicken_head",
+    "kind": "mob_head",
+    "name": "Temperate Chicken Head",
+    "texture": "42af6e5847eea099e1b0ab8c20a9e5f3c7190158bda54e28133d9b271ec0cb4b",
+    "source": "data/more_mob_heads/loot_table/entities/chicken.json"
+  },
+  {
+    "id": "temperate_cow_head",
+    "kind": "mob_head",
+    "name": "Temperate Cow Head",
+    "texture": "d8fdc65e3ba09c12bc1d68fffb33d634305c014231b3d42a888e336ae490090f",
+    "source": "data/more_mob_heads/loot_table/entities/cow.json"
+  },
+  {
+    "id": "temperate_frog_head",
+    "kind": "mob_head",
+    "name": "Temperate Frog Head",
+    "texture": "a50d1073d41f193405d95b1d941f9fe1a7ff080e38155d7bb780bbbd8e86f70d",
+    "source": "data/more_mob_heads/loot_table/entities/frog.json"
+  },
+  {
+    "id": "temperate_pig_head",
+    "kind": "mob_head",
+    "name": "Temperate Pig Head",
+    "texture": "41ee7681adf00067f04bf42611c97641075a44ae2b1c0381d5ac6b3246211bfe",
+    "source": "data/more_mob_heads/loot_table/entities/pig.json"
+  },
+  {
+    "id": "temperate_zombie_nautilus_shell",
+    "kind": "mob_head",
+    "name": "Temperate Zombie Nautilus Shell",
+    "texture": "eb6d16bcbc858320e4eecb818abf29af825bcf91fac7989aba5536ab8ba40c0f",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_nautilus.json"
+  },
+  {
+    "id": "the_killer_bunny_head",
+    "kind": "mob_head",
+    "name": "The Killer Bunny Head",
+    "texture": "3233d6a2e2a641a7c04d3f3d2356ffac411537a239f37b33d63d66b43bc1e8f5",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "toast_rabbit_head",
+    "kind": "mob_head",
+    "name": "Toast Rabbit Head",
+    "texture": "805c5fe80ba2a0e8004c9caa2723e7864acc93229df2c8e0b27b71f8153edb27",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "toolsmith_villager_head",
+    "kind": "mob_head",
+    "name": "Toolsmith Villager Head",
+    "texture": "ae0e9591e11aaef4c2c51d9ac69514e340485defcc2c12c38cd12386c2ec6b78",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "tropical_fish_head",
+    "kind": "mob_head",
+    "name": "Tropical Fish Head",
+    "texture": "34a0c84dc3c090df7bafc4367a9fc6c8520da2f73efffb80e934d1189eadac41",
+    "source": "data/more_mob_heads/loot_table/entities/tropical_fish.json"
+  },
+  {
+    "id": "turtle_head",
+    "kind": "mob_head",
+    "name": "Turtle Head",
+    "texture": "304931200ad460b650a190e8d41227c3999fbeb933b51ca49fd9e5920d1f8e7d",
+    "source": "data/more_mob_heads/loot_table/entities/turtle.json"
+  },
+  {
+    "id": "tuxedo_cat_head",
+    "kind": "mob_head",
+    "name": "Tuxedo Cat Head",
+    "texture": "4fd10c8e75f67398c47587d25fc146f311c053cc5d0aeab8790bce36ee88f5f8",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "vex_head",
+    "kind": "mob_head",
+    "name": "Vex Head",
+    "texture": "b9538f2830c4dea6996ed744785504e32e0e20d8663edab6b0222f2c022077bd",
+    "source": "data/more_mob_heads/loot_table/entities/vex.json"
+  },
+  {
+    "id": "vex_head_4a4e518e16e4",
+    "kind": "mob_head",
+    "name": "Vex Head",
+    "texture": "4a4e518e16e4b5c114acbd9c61cd18292da9ef60550a4fcae27d39ae293e477a",
+    "source": "data/more_mob_heads/loot_table/entities/vex.json"
+  },
+  {
+    "id": "villager_head",
+    "kind": "mob_head",
+    "name": "Villager Head",
+    "texture": "ae0e9591e11aaef4c2c51d9ac69514e340485defcc2c12c38cd12386c2ec6b78",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "vindicator_head",
+    "kind": "mob_head",
+    "name": "Vindicator Head",
+    "texture": "2dabafde27ee12b09865047aff6f183fdb64e04dae1c00ccbde04ad93dcc6c95",
+    "source": "data/more_mob_heads/loot_table/entities/vindicator.json"
+  },
+  {
+    "id": "wandering_trader_head",
+    "kind": "mob_head",
+    "name": "Wandering Trader Head",
+    "texture": "5f1379a82290d7abe1efaabbc70710ff2ec02dd34ade386bc00c930c461cf932",
+    "source": "data/more_mob_heads/loot_table/entities/wandering_trader.json"
+  },
+  {
+    "id": "warden_head",
+    "kind": "mob_head",
+    "name": "Warden Head",
+    "texture": "b2f3879b737127485eb35ddee748d06cf914b193d97753ae34e92230842831fb",
+    "source": "data/more_mob_heads/loot_table/entities/warden.json"
+  },
+  {
+    "id": "warm_chicken_head",
+    "kind": "mob_head",
+    "name": "Warm Chicken Head",
+    "texture": "7d66b0a355aa27f3649dff4080fe92ab5f2a1e19ba8c7f15ca67506843dea0d7",
+    "source": "data/more_mob_heads/loot_table/entities/chicken.json"
+  },
+  {
+    "id": "warm_cow_head",
+    "kind": "mob_head",
+    "name": "Warm Cow Head",
+    "texture": "ff344c9942ac35789fa6c1d602876c9f56f68f02e670de0ff81b7c831610ff5a",
+    "source": "data/more_mob_heads/loot_table/entities/cow.json"
+  },
+  {
+    "id": "warm_frog_head",
+    "kind": "mob_head",
+    "name": "Warm Frog Head",
+    "texture": "d5b0da43975b83c3322788dda317506333843aebe5512787cb2e3d769ed2b382",
+    "source": "data/more_mob_heads/loot_table/entities/frog.json"
+  },
+  {
+    "id": "warm_pig_head",
+    "kind": "mob_head",
+    "name": "Warm Pig Head",
+    "texture": "7beba1a2d56e84f8e51fed6659f2cb7c14fed43859af584737897bf70c039475",
+    "source": "data/more_mob_heads/loot_table/entities/pig.json"
+  },
+  {
+    "id": "weak_panda_head",
+    "kind": "mob_head",
+    "name": "Weak Panda Head",
+    "texture": "cc56a355fbe0e2fbd28e85c4d815ffa5d1f9d5f8798dbc259ff88c4addb202ae",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "weaponsmith_villager_head",
+    "kind": "mob_head",
+    "name": "Weaponsmith Villager Head",
+    "texture": "8476ffa410bbe7fa70909965a125f4a4e9a4fb1ce1b8b3c34bfb73aaffd4ce43",
+    "source": "data/more_mob_heads/loot_table/entities/villager.json"
+  },
+  {
+    "id": "weathered_copper_golem_head",
+    "kind": "mob_head",
+    "name": "Weathered Copper Golem Head",
+    "texture": "d51795c439f5e2c4b08d90272127f29cb4e0b1a7d4eeb687591aa58003802a1a",
+    "source": "data/more_mob_heads/loot_table/entities/copper_golem.json"
+  },
+  {
+    "id": "white_cat_head",
+    "kind": "mob_head",
+    "name": "White Cat Head",
+    "texture": "21d15ac9558e98b89aca89d3819503f1c5256c2197dd3c34df5aac4d72e7fbed",
+    "source": "data/more_mob_heads/loot_table/entities/cat.json"
+  },
+  {
+    "id": "white_horse_head",
+    "kind": "mob_head",
+    "name": "White Horse Head",
+    "texture": "c7bc61609730f2cb010268fab0821bd47352699750a150599f21c3fc4e92591a",
+    "source": "data/more_mob_heads/loot_table/entities/horse.json"
+  },
+  {
+    "id": "white_llama_head",
+    "kind": "mob_head",
+    "name": "White Llama Head",
+    "texture": "80277e6b3d9f7819efc7da4b42745f7ab9a63ba8f36d6b84a7a250c6d1a358eb",
+    "source": "data/more_mob_heads/loot_table/entities/llama.json"
+  },
+  {
+    "id": "white_rabbit_head",
+    "kind": "mob_head",
+    "name": "White Rabbit Head",
+    "texture": "ca96155bb6513bfd119194d58cf18e6ee98fe5ebe7f34f59c4ec10c0d5ea9f37",
+    "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "white_trader_llama_head",
+    "kind": "mob_head",
+    "name": "White Trader Llama Head",
+    "texture": "7087a556d4ffa95ecd2844f350dc43e254e5d535fa596f540d7e77fa67df4696",
+    "source": "data/more_mob_heads/loot_table/entities/trader_llama.json"
+  },
+  {
+    "id": "wild_axolotl_head",
+    "kind": "mob_head",
+    "name": "Wild Axolotl Head",
+    "texture": "47cf0274998bf5a7f38b37036e154f112fa2e28bad40d5a7c94765fe4f52211e",
+    "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "witch_head",
+    "kind": "mob_head",
+    "name": "Witch Head",
+    "texture": "a520f12c63c7912186c4be4e30c33c5acaec0db0b6abd836d517d74a62275d4b",
+    "source": "data/more_mob_heads/loot_table/entities/witch.json"
+  },
+  {
+    "id": "wither_head",
+    "kind": "mob_head",
+    "name": "Wither Head",
+    "texture": "eda10828f63b7ecdefd767b3245fbdaa13c3ec0c6b13774f1ee8d307c034c383",
+    "source": "data/more_mob_heads/loot_table/entities/wither.json"
+  },
+  {
+    "id": "wither_projectile_head",
+    "kind": "mob_head",
+    "name": "Wither Projectile Head",
+    "texture": "b37c5814a92f8ec0f6ae9933abe9542e165190768e760478543aebeed4027c27",
+    "source": "data/more_mob_heads/loot_table/entities/wither.json"
+  },
+  {
+    "id": "woods_wolf_head",
+    "kind": "mob_head",
+    "name": "Woods Wolf Head",
+    "texture": "8d12ab17647b69c9421769572ac674de199124c284b9ed1f65a285c38cd2a504",
+    "source": "data/more_mob_heads/loot_table/entities/wolf.json"
+  },
+  {
+    "id": "worried_panda_head",
+    "kind": "mob_head",
+    "name": "Worried Panda Head",
+    "texture": "fb86fd1bf8cbce23bc08fb90691717611addc85ab823b7714aec98a5660eff15",
+    "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "zoglin_head",
+    "kind": "mob_head",
+    "name": "Zoglin Head",
+    "texture": "2e3493a956bfd7588ed1a8ea858759667659d58100cbecd6d96ccc0ca9b36923",
+    "source": "data/more_mob_heads/loot_table/entities/zoglin.json"
+  },
+  {
+    "id": "zombie_armorer_head",
+    "kind": "mob_head",
+    "name": "Zombie Armorer Head",
+    "texture": "c8679e034767d518660d9416dc5eaf319d697682ac40c886e3c2bc8dfa1de1d",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_butcher_head",
+    "kind": "mob_head",
+    "name": "Zombie Butcher Head",
+    "texture": "9cce8d6ce4124cec3e84a852e70f50293f244ddc9ee8578f7d6d8929e16bad69",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_cartographer_head",
+    "kind": "mob_head",
+    "name": "Zombie Cartographer Head",
+    "texture": "e60800b01012e963e7c20c8ba14b70a0264d146a850deffbca7bfe512f4cb23d",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_cleric_head",
+    "kind": "mob_head",
+    "name": "Zombie Cleric Head",
+    "texture": "2958578be0e12172734a78242dab14964abc85ab9b596361f7c5daf8f14a0feb",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_farmer_head",
+    "kind": "mob_head",
+    "name": "Zombie Farmer Head",
+    "texture": "f77d415f9baa4fa4b5e058f5b81bf7f003b0a2c90a4831e53a7dbc09841c5511",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_fisherman_head",
+    "kind": "mob_head",
+    "name": "Zombie Fisherman Head",
+    "texture": "6905d53fe4faeb0b315a6878c9ab81b4be52c31cd478c027f0d7ece9f6da8914",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_fletcher_head",
+    "kind": "mob_head",
+    "name": "Zombie Fletcher Head",
+    "texture": "2ea26ac0e25498adada4ecea58bb4e76da32d5ca2de307efe5e4218fb7c5ef89",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_horse_head",
+    "kind": "mob_head",
+    "name": "Zombie Horse Head",
+    "texture": "6618ffbe1cfa2058fe80a065f70c128c225a1e0bc9deaf8b38b0395443f40909",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_horse.json"
+  },
+  {
+    "id": "zombie_leatherworker_head",
+    "kind": "mob_head",
+    "name": "Zombie Leatherworker Head",
+    "texture": "fb552c90f212e855d12255d5cd62ed38b9cd7e30e73f0ea779d1764330e69264",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_librarian_head",
+    "kind": "mob_head",
+    "name": "Zombie Librarian Head",
+    "texture": "62211a1f409cca4249c70d20ca80399fa4844ea417458be988cc21eb4797375e",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_mason_head",
+    "kind": "mob_head",
+    "name": "Zombie Mason Head",
+    "texture": "fb552c90f212e855d12255d5cd62ed38b9cd7e30e73f0ea779d1764330e69264",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_nitwit_head",
+    "kind": "mob_head",
+    "name": "Zombie Nitwit Head",
+    "texture": "fb552c90f212e855d12255d5cd62ed38b9cd7e30e73f0ea779d1764330e69264",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_shepherd_head",
+    "kind": "mob_head",
+    "name": "Zombie Shepherd Head",
+    "texture": "691391bef3a46ef267d3b7171086ba4c8d17f2a6b0f83fa2ac30efe914b7c249",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_toolsmith_head",
+    "kind": "mob_head",
+    "name": "Zombie Toolsmith Head",
+    "texture": "fb552c90f212e855d12255d5cd62ed38b9cd7e30e73f0ea779d1764330e69264",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_villager_head",
+    "kind": "mob_head",
+    "name": "Zombie Villager Head",
+    "texture": "fb552c90f212e855d12255d5cd62ed38b9cd7e30e73f0ea779d1764330e69264",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombie_weaponsmith_head",
+    "kind": "mob_head",
+    "name": "Zombie Weaponsmith Head",
+    "texture": "4370894b5cc305d87aa08c3b4b08587db68ff29e7a3ef354cad6abca50e5528b",
+    "source": "data/more_mob_heads/loot_table/entities/zombie_villager.json"
+  },
+  {
+    "id": "zombified_piglin_head",
+    "kind": "mob_head",
+    "name": "Zombified Piglin Head",
+    "texture": "2df03128b002a70708d6825ed6cf54ddf694b3766d78d5649030b1cb8b34c6fa",
+    "source": "data/more_mob_heads/loot_table/entities/zombified_piglin.json"
+  }
+]

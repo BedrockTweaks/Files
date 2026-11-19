@@ -1,0 +1,1047 @@
+[
+  {
+    "id": "mini_acacia_log",
+    "ingredient": "minecraft:acacia_log",
+    "count": 8
+  },
+  {
+    "id": "mini_acacia_planks",
+    "ingredient": "minecraft:acacia_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_amethyst_block",
+    "ingredient": "minecraft:amethyst_block",
+    "count": 8
+  },
+  {
+    "id": "mini_ancient_debris",
+    "ingredient": "minecraft:ancient_debris",
+    "count": 8
+  },
+  {
+    "id": "mini_andesite",
+    "ingredient": "minecraft:andesite",
+    "count": 8
+  },
+  {
+    "id": "mini_azalea_leaves",
+    "ingredient": "minecraft:azalea_leaves",
+    "count": 8
+  },
+  {
+    "id": "mini_bamboo_block",
+    "ingredient": "minecraft:bamboo_block",
+    "count": 8
+  },
+  {
+    "id": "mini_bamboo_planks",
+    "ingredient": "minecraft:bamboo_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_barrel",
+    "ingredient": "minecraft:barrel",
+    "count": 8
+  },
+  {
+    "id": "mini_basalt",
+    "ingredient": "minecraft:basalt",
+    "count": 8
+  },
+  {
+    "id": "mini_bee_nest",
+    "ingredient": "minecraft:bee_nest",
+    "count": 8
+  },
+  {
+    "id": "mini_beehive",
+    "ingredient": "minecraft:beehive",
+    "count": 8
+  },
+  {
+    "id": "mini_birch_log",
+    "ingredient": "minecraft:birch_log",
+    "count": 8
+  },
+  {
+    "id": "mini_birch_planks",
+    "ingredient": "minecraft:birch_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_black_concrete",
+    "ingredient": "minecraft:black_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_blackstone",
+    "ingredient": "minecraft:blackstone",
+    "count": 8
+  },
+  {
+    "id": "mini_blast_furnace",
+    "ingredient": "minecraft:blast_furnace",
+    "count": 8
+  },
+  {
+    "id": "mini_blue_concrete",
+    "ingredient": "minecraft:blue_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_bone_block",
+    "ingredient": "minecraft:bone_block",
+    "count": 8
+  },
+  {
+    "id": "mini_brain_coral",
+    "ingredient": "minecraft:brain_coral_block",
+    "count": 8
+  },
+  {
+    "id": "mini_bricks",
+    "ingredient": "minecraft:bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_brown_concrete",
+    "ingredient": "minecraft:brown_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_bubble_coral",
+    "ingredient": "minecraft:bubble_coral_block",
+    "count": 8
+  },
+  {
+    "id": "mini_calcite",
+    "ingredient": "minecraft:calcite",
+    "count": 8
+  },
+  {
+    "id": "mini_cartography_table",
+    "ingredient": "minecraft:cartography_table",
+    "count": 8
+  },
+  {
+    "id": "mini_cherry_leaves",
+    "ingredient": "minecraft:cherry_leaves",
+    "count": 8
+  },
+  {
+    "id": "mini_cherry_log",
+    "ingredient": "minecraft:cherry_log",
+    "count": 8
+  },
+  {
+    "id": "mini_cherry_planks",
+    "ingredient": "minecraft:cherry_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_chest",
+    "ingredient": "minecraft:chest",
+    "count": 8
+  },
+  {
+    "id": "mini_chiseled_bookshelf",
+    "ingredient": "minecraft:chiseled_bookshelf",
+    "count": 8
+  },
+  {
+    "id": "mini_chiseled_nether_bricks",
+    "ingredient": "minecraft:chiseled_nether_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_chiseled_polished_blackstone",
+    "ingredient": "minecraft:chiseled_polished_blackstone",
+    "count": 8
+  },
+  {
+    "id": "mini_chiseled_stone_bricks",
+    "ingredient": "minecraft:chiseled_stone_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_clay",
+    "ingredient": "minecraft:clay",
+    "count": 8
+  },
+  {
+    "id": "mini_coal_block",
+    "ingredient": "minecraft:coal_block",
+    "count": 8
+  },
+  {
+    "id": "mini_coal_ore",
+    "ingredient": "minecraft:coal_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_cobbled_deepslate",
+    "ingredient": "minecraft:cobbled_deepslate",
+    "count": 8
+  },
+  {
+    "id": "mini_cobblestone",
+    "ingredient": "minecraft:cobblestone",
+    "count": 8
+  },
+  {
+    "id": "mini_copper_bulb",
+    "ingredient": "minecraft:copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_copper_bulb_lit",
+    "ingredient": "minecraft:copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_copper_ore",
+    "ingredient": "minecraft:copper_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_crafter",
+    "ingredient": "minecraft:crafter",
+    "count": 8
+  },
+  {
+    "id": "mini_crafting_table",
+    "ingredient": "minecraft:crafting_table",
+    "count": 8
+  },
+  {
+    "id": "mini_crimson_nylium",
+    "ingredient": "minecraft:crimson_nylium",
+    "count": 8
+  },
+  {
+    "id": "mini_crimson_planks",
+    "ingredient": "minecraft:crimson_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_crimson_stem",
+    "ingredient": "minecraft:crimson_stem",
+    "count": 8
+  },
+  {
+    "id": "mini_crying_obsidian",
+    "ingredient": "minecraft:crying_obsidian",
+    "count": 8
+  },
+  {
+    "id": "mini_cut_copper",
+    "ingredient": "minecraft:cut_copper",
+    "count": 8
+  },
+  {
+    "id": "mini_cyan_concrete",
+    "ingredient": "minecraft:cyan_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_dark_oak_log",
+    "ingredient": "minecraft:dark_oak_log",
+    "count": 8
+  },
+  {
+    "id": "mini_dark_oak_planks",
+    "ingredient": "minecraft:dark_oak_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_dark_prismarine",
+    "ingredient": "minecraft:dark_prismarine",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate",
+    "ingredient": "minecraft:deepslate",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_coal_ore",
+    "ingredient": "minecraft:deepslate_coal_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_copper_ore",
+    "ingredient": "minecraft:deepslate_copper_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_diamond_ore",
+    "ingredient": "minecraft:deepslate_diamond_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_emerald_ore",
+    "ingredient": "minecraft:deepslate_emerald_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_gold_ore",
+    "ingredient": "minecraft:deepslate_gold_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_iron_ore",
+    "ingredient": "minecraft:deepslate_iron_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_lapis_lazuli_ore",
+    "ingredient": "minecraft:deepslate_lapis_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_deepslate_redstone_ore",
+    "ingredient": "minecraft:deepslate_redstone_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_diamond_block",
+    "ingredient": "minecraft:diamond_block",
+    "count": 8
+  },
+  {
+    "id": "mini_diamond_ore",
+    "ingredient": "minecraft:diamond_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_diorite",
+    "ingredient": "minecraft:diorite",
+    "count": 8
+  },
+  {
+    "id": "mini_dirt",
+    "ingredient": "minecraft:dirt",
+    "count": 8
+  },
+  {
+    "id": "mini_dispenser",
+    "ingredient": "minecraft:dispenser",
+    "count": 8
+  },
+  {
+    "id": "mini_dried_kelp_block",
+    "ingredient": "minecraft:dried_kelp_block",
+    "count": 8
+  },
+  {
+    "id": "mini_dripstone_block",
+    "ingredient": "minecraft:dripstone_block",
+    "count": 8
+  },
+  {
+    "id": "mini_dropper",
+    "ingredient": "minecraft:dropper",
+    "count": 8
+  },
+  {
+    "id": "mini_emerald_block",
+    "ingredient": "minecraft:emerald_block",
+    "count": 8
+  },
+  {
+    "id": "mini_emerald_ore",
+    "ingredient": "minecraft:emerald_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_enchanting_table",
+    "ingredient": "minecraft:enchanting_table",
+    "count": 8
+  },
+  {
+    "id": "mini_end_stone",
+    "ingredient": "minecraft:end_stone",
+    "count": 8
+  },
+  {
+    "id": "mini_end_stone_bricks",
+    "ingredient": "minecraft:end_stone_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_ender_chest",
+    "ingredient": "minecraft:ender_chest",
+    "count": 8
+  },
+  {
+    "id": "mini_exposed_copper_bulb",
+    "ingredient": "minecraft:exposed_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_exposed_copper_bulb_lit",
+    "ingredient": "minecraft:exposed_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_exposed_cut_copper",
+    "ingredient": "minecraft:exposed_cut_copper",
+    "count": 8
+  },
+  {
+    "id": "mini_fire_coral",
+    "ingredient": "minecraft:fire_coral_block",
+    "count": 8
+  },
+  {
+    "id": "mini_fletching_table",
+    "ingredient": "minecraft:fletching_table",
+    "count": 8
+  },
+  {
+    "id": "mini_flowering_azalea_leaves",
+    "ingredient": "minecraft:flowering_azalea_leaves",
+    "count": 8
+  },
+  {
+    "id": "mini_furnace",
+    "ingredient": "minecraft:furnace",
+    "count": 8
+  },
+  {
+    "id": "mini_gilded_blackstone",
+    "ingredient": "minecraft:gilded_blackstone",
+    "count": 8
+  },
+  {
+    "id": "mini_glowstone",
+    "ingredient": "minecraft:glowstone",
+    "count": 8
+  },
+  {
+    "id": "mini_gold_block",
+    "ingredient": "minecraft:gold_block",
+    "count": 8
+  },
+  {
+    "id": "mini_gold_ore",
+    "ingredient": "minecraft:gold_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_granite",
+    "ingredient": "minecraft:granite",
+    "count": 8
+  },
+  {
+    "id": "mini_grass_block",
+    "ingredient": "minecraft:grass_block",
+    "count": 8
+  },
+  {
+    "id": "mini_gravel",
+    "ingredient": "minecraft:gravel",
+    "count": 8
+  },
+  {
+    "id": "mini_gray_concrete",
+    "ingredient": "minecraft:gray_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_green_concrete",
+    "ingredient": "minecraft:green_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_hay_bale",
+    "ingredient": "minecraft:hay_block",
+    "count": 8
+  },
+  {
+    "id": "mini_honey_block",
+    "ingredient": "minecraft:honey_block",
+    "count": 8
+  },
+  {
+    "id": "mini_honeycomb_block",
+    "ingredient": "minecraft:honeycomb_block",
+    "count": 8
+  },
+  {
+    "id": "mini_horn_coral",
+    "ingredient": "minecraft:horn_coral_block",
+    "count": 8
+  },
+  {
+    "id": "mini_iron_block",
+    "ingredient": "minecraft:iron_block",
+    "count": 8
+  },
+  {
+    "id": "mini_iron_ore",
+    "ingredient": "minecraft:iron_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_jukebox",
+    "ingredient": "minecraft:jukebox",
+    "count": 8
+  },
+  {
+    "id": "mini_jungle_log",
+    "ingredient": "minecraft:jungle_log",
+    "count": 8
+  },
+  {
+    "id": "mini_jungle_planks",
+    "ingredient": "minecraft:jungle_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_lapis_lazuli_block",
+    "ingredient": "minecraft:lapis_block",
+    "count": 8
+  },
+  {
+    "id": "mini_lapis_lazuli_ore",
+    "ingredient": "minecraft:lapis_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_light_blue_concrete",
+    "ingredient": "minecraft:light_blue_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_light_gray_concrete",
+    "ingredient": "minecraft:light_gray_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_lime_concrete",
+    "ingredient": "minecraft:lime_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_lit_redstone_lamp",
+    "ingredient": "minecraft:redstone_lamp",
+    "count": 8
+  },
+  {
+    "id": "mini_lodestone",
+    "ingredient": "minecraft:lodestone",
+    "count": 8
+  },
+  {
+    "id": "mini_loom",
+    "ingredient": "minecraft:loom",
+    "count": 8
+  },
+  {
+    "id": "mini_magenta_concrete",
+    "ingredient": "minecraft:magenta_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_magma",
+    "ingredient": "minecraft:magma_block",
+    "count": 8
+  },
+  {
+    "id": "mini_mangrove_log",
+    "ingredient": "minecraft:mangrove_log",
+    "count": 8
+  },
+  {
+    "id": "mini_mangrove_planks",
+    "ingredient": "minecraft:mangrove_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_melon",
+    "ingredient": "minecraft:melon",
+    "count": 8
+  },
+  {
+    "id": "mini_moss_block",
+    "ingredient": "minecraft:moss_block",
+    "count": 8
+  },
+  {
+    "id": "mini_mossy_cobblestone",
+    "ingredient": "minecraft:mossy_cobblestone",
+    "count": 8
+  },
+  {
+    "id": "mini_mud",
+    "ingredient": "minecraft:mud",
+    "count": 8
+  },
+  {
+    "id": "mini_mud_bricks",
+    "ingredient": "minecraft:mud_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_mycelium",
+    "ingredient": "minecraft:mycelium",
+    "count": 8
+  },
+  {
+    "id": "mini_nether_bricks",
+    "ingredient": "minecraft:nether_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_nether_gold_ore",
+    "ingredient": "minecraft:nether_gold_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_nether_quartz_ore",
+    "ingredient": "minecraft:nether_quartz_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_nether_wart_block",
+    "ingredient": "minecraft:nether_wart_block",
+    "count": 8
+  },
+  {
+    "id": "mini_netherite_block",
+    "ingredient": "minecraft:netherite_block",
+    "count": 8
+  },
+  {
+    "id": "mini_netherrack",
+    "ingredient": "minecraft:netherrack",
+    "count": 8
+  },
+  {
+    "id": "mini_oak_log",
+    "ingredient": "minecraft:oak_log",
+    "count": 8
+  },
+  {
+    "id": "mini_oak_planks",
+    "ingredient": "minecraft:oak_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_observer",
+    "ingredient": "minecraft:observer",
+    "count": 8
+  },
+  {
+    "id": "mini_obsidian",
+    "ingredient": "minecraft:obsidian",
+    "count": 8
+  },
+  {
+    "id": "mini_ochre_froglight",
+    "ingredient": "minecraft:ochre_froglight",
+    "count": 8
+  },
+  {
+    "id": "mini_orange_concrete",
+    "ingredient": "minecraft:orange_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_orange_poplar_leaves",
+    "ingredient": "minecraft:orange_poplar_leaves",
+    "count": 8
+  },
+  {
+    "id": "mini_oxidized_copper_bulb",
+    "ingredient": "minecraft:oxidized_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_oxidized_copper_bulb_lit",
+    "ingredient": "minecraft:oxidized_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_oxidized_cut_copper",
+    "ingredient": "minecraft:oxidized_cut_copper",
+    "count": 8
+  },
+  {
+    "id": "mini_packed_ice",
+    "ingredient": "minecraft:packed_ice",
+    "count": 8
+  },
+  {
+    "id": "mini_packed_mud",
+    "ingredient": "minecraft:packed_mud",
+    "count": 8
+  },
+  {
+    "id": "mini_pale_moss_block",
+    "ingredient": "minecraft:pale_moss_block",
+    "count": 8
+  },
+  {
+    "id": "mini_pale_oak_log",
+    "ingredient": "minecraft:pale_oak_log",
+    "count": 8
+  },
+  {
+    "id": "mini_pale_oak_planks",
+    "ingredient": "minecraft:pale_oak_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_pearlescent_froglight",
+    "ingredient": "minecraft:pearlescent_froglight",
+    "count": 8
+  },
+  {
+    "id": "mini_pink_concrete",
+    "ingredient": "minecraft:pink_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_piston",
+    "ingredient": "minecraft:piston",
+    "count": 8
+  },
+  {
+    "id": "mini_podzol",
+    "ingredient": "minecraft:podzol",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_andesite",
+    "ingredient": "minecraft:polished_andesite",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_basalt",
+    "ingredient": "minecraft:polished_basalt",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_blackstone",
+    "ingredient": "minecraft:polished_blackstone",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_blackstone_bricks",
+    "ingredient": "minecraft:polished_blackstone_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_deepslate",
+    "ingredient": "minecraft:polished_deepslate",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_diorite",
+    "ingredient": "minecraft:polished_diorite",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_granite",
+    "ingredient": "minecraft:polished_granite",
+    "count": 8
+  },
+  {
+    "id": "mini_polished_tuff",
+    "ingredient": "minecraft:polished_tuff",
+    "count": 8
+  },
+  {
+    "id": "mini_poplar_log",
+    "ingredient": "minecraft:poplar_log",
+    "count": 8
+  },
+  {
+    "id": "mini_poplar_planks",
+    "ingredient": "minecraft:poplar_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_prismarine",
+    "ingredient": "minecraft:prismarine",
+    "count": 8
+  },
+  {
+    "id": "mini_prismarine_brick",
+    "ingredient": "minecraft:prismarine_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_pumpkin",
+    "ingredient": "minecraft:pumpkin",
+    "count": 8
+  },
+  {
+    "id": "mini_purple_concrete",
+    "ingredient": "minecraft:purple_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_purpur_block",
+    "ingredient": "minecraft:purpur_block",
+    "count": 8
+  },
+  {
+    "id": "mini_quartz_block",
+    "ingredient": "minecraft:quartz_block",
+    "count": 8
+  },
+  {
+    "id": "mini_raw_copper_block",
+    "ingredient": "minecraft:raw_copper_block",
+    "count": 8
+  },
+  {
+    "id": "mini_raw_gold_block",
+    "ingredient": "minecraft:raw_gold_block",
+    "count": 8
+  },
+  {
+    "id": "mini_raw_iron_block",
+    "ingredient": "minecraft:raw_iron_block",
+    "count": 8
+  },
+  {
+    "id": "mini_red_concrete",
+    "ingredient": "minecraft:red_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_red_mushroom_block",
+    "ingredient": "minecraft:red_mushroom_block",
+    "count": 8
+  },
+  {
+    "id": "mini_red_nether_bricks",
+    "ingredient": "minecraft:red_nether_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_red_poplar_leaves",
+    "ingredient": "minecraft:red_poplar_leaves",
+    "count": 8
+  },
+  {
+    "id": "mini_red_sand",
+    "ingredient": "minecraft:red_sand",
+    "count": 8
+  },
+  {
+    "id": "mini_red_sandstone",
+    "ingredient": "minecraft:red_sandstone",
+    "count": 8
+  },
+  {
+    "id": "mini_redstone_block",
+    "ingredient": "minecraft:redstone_block",
+    "count": 8
+  },
+  {
+    "id": "mini_redstone_ore",
+    "ingredient": "minecraft:redstone_ore",
+    "count": 8
+  },
+  {
+    "id": "mini_respawn_anchor",
+    "ingredient": "minecraft:respawn_anchor",
+    "count": 8
+  },
+  {
+    "id": "mini_sand",
+    "ingredient": "minecraft:sand",
+    "count": 8
+  },
+  {
+    "id": "mini_sandstone",
+    "ingredient": "minecraft:sandstone",
+    "count": 8
+  },
+  {
+    "id": "mini_sculk",
+    "ingredient": "minecraft:sculk",
+    "count": 8
+  },
+  {
+    "id": "mini_sea_lantern",
+    "ingredient": "minecraft:sea_lantern",
+    "count": 8
+  },
+  {
+    "id": "mini_shroomlight",
+    "ingredient": "minecraft:shroomlight",
+    "count": 8
+  },
+  {
+    "id": "mini_shulker_box",
+    "ingredient": "minecraft:shulker_box",
+    "count": 8
+  },
+  {
+    "id": "mini_slime_block",
+    "ingredient": "minecraft:slime_block",
+    "count": 8
+  },
+  {
+    "id": "mini_smithing_table",
+    "ingredient": "minecraft:smithing_table",
+    "count": 8
+  },
+  {
+    "id": "mini_smoker",
+    "ingredient": "minecraft:smoker",
+    "count": 8
+  },
+  {
+    "id": "mini_smooth_stone",
+    "ingredient": "minecraft:smooth_stone",
+    "count": 8
+  },
+  {
+    "id": "mini_sniffer_egg",
+    "ingredient": "minecraft:sniffer_egg",
+    "count": 8
+  },
+  {
+    "id": "mini_snow_block",
+    "ingredient": "minecraft:snow_block",
+    "count": 8
+  },
+  {
+    "id": "mini_soul_sand",
+    "ingredient": "minecraft:soul_sand",
+    "count": 8
+  },
+  {
+    "id": "mini_sponge",
+    "ingredient": "minecraft:sponge",
+    "count": 8
+  },
+  {
+    "id": "mini_spruce_log",
+    "ingredient": "minecraft:spruce_log",
+    "count": 8
+  },
+  {
+    "id": "mini_spruce_planks",
+    "ingredient": "minecraft:spruce_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_sticky_piston",
+    "ingredient": "minecraft:sticky_piston",
+    "count": 8
+  },
+  {
+    "id": "mini_stone",
+    "ingredient": "minecraft:stone",
+    "count": 8
+  },
+  {
+    "id": "mini_stone_bricks",
+    "ingredient": "minecraft:stone_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_target",
+    "ingredient": "minecraft:target",
+    "count": 8
+  },
+  {
+    "id": "mini_terracotta",
+    "ingredient": "minecraft:terracotta",
+    "count": 8
+  },
+  {
+    "id": "mini_tnt",
+    "ingredient": "minecraft:tnt",
+    "count": 8
+  },
+  {
+    "id": "mini_tube_coral",
+    "ingredient": "minecraft:tube_coral_block",
+    "count": 8
+  },
+  {
+    "id": "mini_tuff",
+    "ingredient": "minecraft:tuff",
+    "count": 8
+  },
+  {
+    "id": "mini_tuff_bricks",
+    "ingredient": "minecraft:tuff_bricks",
+    "count": 8
+  },
+  {
+    "id": "mini_unlit_redstone_lamp",
+    "ingredient": "minecraft:redstone_lamp",
+    "count": 8
+  },
+  {
+    "id": "mini_verdant_froglight",
+    "ingredient": "minecraft:verdant_froglight",
+    "count": 8
+  },
+  {
+    "id": "mini_warped_nylium",
+    "ingredient": "minecraft:warped_nylium",
+    "count": 8
+  },
+  {
+    "id": "mini_warped_planks",
+    "ingredient": "minecraft:warped_planks",
+    "count": 8
+  },
+  {
+    "id": "mini_warped_stem",
+    "ingredient": "minecraft:warped_stem",
+    "count": 8
+  },
+  {
+    "id": "mini_warped_wart_block",
+    "ingredient": "minecraft:warped_wart_block",
+    "count": 8
+  },
+  {
+    "id": "mini_weathered_copper_bulb",
+    "ingredient": "minecraft:weathered_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_weathered_copper_bulb_lit",
+    "ingredient": "minecraft:weathered_copper_bulb",
+    "count": 8
+  },
+  {
+    "id": "mini_weathered_cut_copper",
+    "ingredient": "minecraft:weathered_cut_copper",
+    "count": 8
+  },
+  {
+    "id": "mini_white_concrete",
+    "ingredient": "minecraft:white_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_wool",
+    "ingredient": "minecraft:white_wool",
+    "count": 8
+  },
+  {
+    "id": "mini_yellow_concrete",
+    "ingredient": "minecraft:yellow_concrete",
+    "count": 8
+  },
+  {
+    "id": "mini_yellow_poplar_leaves",
+    "ingredient": "minecraft:yellow_poplar_leaves",
+    "count": 8
+  }
+]

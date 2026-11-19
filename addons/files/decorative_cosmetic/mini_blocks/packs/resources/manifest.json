@@ -1,0 +1,27 @@
+{
+	"format_version": 3,
+	"namespace": "bt_dc_resources",
+	"header": {
+		"name": "Mini Blocks Resources",
+		"description": "Shared models and textures for decorative content.",
+		"uuid": "eb12f158-206d-4713-a5f9-9a000cb9bf82",
+		"version": "0.1.0",
+		"pack_scope": "world"
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "d83f0dcc-121b-4fe8-92a9-27214c2f360d",
+			"version": "0.1.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"DrAv0011",
+			"gyver5681",
+			"Vanilla Tweaks"
+		],
+		"product_type": "addon"
+	}
+}

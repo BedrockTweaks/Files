@@ -1,0 +1,67 @@
+{
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "stripInternal": true,
+    "strict": true,
+    "moduleResolution": "bundler",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "allowSyntheticDefaultImports": true,
+    "noImplicitAny": true,
+    "removeComments": true,
+    "preserveConstEnums": true,
+    "noImplicitReturns": true,
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "rootDir": ".",
+    "paths": {
+      "@data/*": [
+        "./data/*"
+      ],
+      "@content/*": [
+        "./packs/content/*"
+      ],
+      "@resources/*": [
+        "./packs/resources/*"
+      ],
+      "@mini_blocks/*": [
+        "./packs/mini_blocks/*"
+      ],
+      "@mob_heads/*": [
+        "./packs/mob_heads/*"
+      ],
+      "@wandering_trades/*": [
+        "./packs/wandering_trades/*"
+      ],
+      "@hermit_trades/*": [
+        "./packs/hermit_trades/*"
+      ],
+      "@mob_heads_resources/*": [
+        "./packs/mob_heads_resources/*"
+      ],
+      "@hermit_heads/*": [
+        "./packs/hermit_heads/*"
+      ],
+      "@hermit_heads_resources/*": [
+        "./packs/hermit_heads_resources/*"
+      ]
+    }
+  },
+  "files": [
+    "packs/content/scripts/main.ts"
+  ],
+  "include": [
+    "packs/**/*.ts",
+    ".bedrock-core/generated/**/*.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/__tests__/*",
+    "eslint.config.mjs"
+  ]
+}
