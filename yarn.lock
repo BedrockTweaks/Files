@@ -1577,7 +1577,10 @@ __metadata:
   dependencies:
     "@bedrock-core/bds-runner": "npm:0.3.0"
     "@bedrock-core/cli": "npm:0.13.0"
+    "@types/node": "npm:25.9.9"
+    jsonc-parser: "npm:3.3.1"
     prompts: "npm:^2.4.2"
+    typescript: "npm:^6.0.3"
   languageName: unknown
   linkType: soft
 

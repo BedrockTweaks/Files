@@ -13,12 +13,17 @@
 		"build": "yarn workspaces foreach -i -A run build",
 		"lint": "yarn workspaces foreach -i -A run lint",
 		"test": "yarn workspaces foreach -i -A --continue run test",
-		"test:tools": "node --test tools/*.test.mjs"
+		"check:incompatibilities": "node tools/check-incompatibilities/index.mts",
+		"typecheck:tools": "tsc -p tools/tsconfig.json",
+		"test:tools": "node --test \"tools/**/*.test.mjs\" \"tools/**/*.test.mts\""
 	},
 	"devDependencies": {
 		"@bedrock-core/bds-runner": "0.3.0",
 		"@bedrock-core/cli": "0.13.0",
-		"prompts": "^2.4.2"
+		"@types/node": "25.9.9",
+		"jsonc-parser": "3.3.1",
+		"prompts": "^2.4.2",
+		"typescript": "^6.0.3"
 	},
 	"engines": {
 		"node": ">=26.13.0"
