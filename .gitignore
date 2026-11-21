@@ -6,6 +6,7 @@
 node_modules/
 package-lock.json
 .yarn/install-state.gz
+/out/
 tools/vt-diff/.cache
 tools/vt-diff/out
 
