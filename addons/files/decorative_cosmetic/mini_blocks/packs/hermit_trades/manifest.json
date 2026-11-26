@@ -1,9 +1,9 @@
 {
   "format_version": 3,
-  "namespace": "bt_dc_hermittrades",
+  "namespace": "bt_dc_hermit_trades",
   "header": {
-    "name": "Wandering Trades - Hermit Edition",
-    "description": "Wandering traders sell mini blocks and Hermit heads.",
+    "name": "Hermit Trades",
+    "description": "Wandering traders sell Hermit heads.",
     "uuid": "2443b4ec-23d7-4ed7-a0be-0e3113939a51",
     "version": "0.1.0",
     "pack_scope": "world"
@@ -18,17 +18,12 @@
   "metadata": {
     "authors": [
       "Bedrock Tweaks",
-      "DrAv0011",
-      "gyver5681",
-      "Vanilla Tweaks"
+      "Vanilla Tweaks",
+      "DrAv0011"
     ],
     "product_type": "addon"
   },
   "dependencies": [
-    {
-      "uuid": "eb3bf8bb-66b1-4826-8535-f633ad780a67",
-      "version": "0.1.0"
-    },
     {
       "uuid": "247405c4-2635-45e7-b71c-35340dbe1968",
       "version": "0.1.0"

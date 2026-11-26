@@ -1,9 +1,8 @@
 Vanilla Tweaks: https://vanillatweaks.net/
 Catalogs and original skin texture references.
 
-gyver5681: https://github.com/gyver5681/MiniBlocks
-Shared head geometry, licensed under MIT. See gyver5681-MIT.txt.
-More Mob Heads reference: https://github.com/gyver5681/MoreMobHeads
+Bedrock Wiki: https://wiki.bedrock.dev/blocks/custom-heads#block-model
+Head model and item display reference.
 
 Mojang: https://github.com/Mojang/bedrock-samples
 Pinned vanilla entity and loot data. See Mojang.md.

@@ -39,5 +39,24 @@
 		"type": "git",
 		"url": "git+https://github.com/BedrockTweaks/Files.git"
 	},
-	"packageManager": "yarn@4.14.1"
+	"packageManager": "yarn@4.14.1",
+	"resolutions": {
+		"@bedrock-tweaks/mini_blocks/@bedrock-core/bedrock-types": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types",
+		"@bedrock-tweaks/mini_blocks/@bedrock-core/builder": "portal:../../Minecraft/Proyectos/@bedrock-core/builder",
+		"@bedrock-tweaks/mini_blocks/@bedrock-core/builder-generator": "file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator",
+		"@bedrock-tweaks/mini_blocks/@bedrock-core/server": "portal:../../Minecraft/Proyectos/@bedrock-core/server",
+		"@bedrock-core/builder-bundler@workspace:*": "file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bundler",
+		"@bedrock-core/builder-generator@workspace:*": "file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator",
+		"@bedrock-core/builder-guides@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/guides",
+		"@bedrock-core/builder-i18n@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/i18n",
+		"@bedrock-core/builder-manifest@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/manifest",
+		"@bedrock-core/builder-plugin@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/plugin",
+		"@bedrock-core/builder-ui@workspace:*": "file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/ui-compiler",
+		"@bedrock-core/builder-validation@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/validation",
+		"@bedrock-core/bedrock-types@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types",
+		"@bedrock-core/server-runtime@workspace:*": "portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime",
+		"@bedrock-core/i18n@workspace:^": "portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n",
+		"@bedrock-core/observable@workspace:^": "portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/observable",
+		"@bedrock-core/sync@workspace:^": "portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/sync"
+	}
 }

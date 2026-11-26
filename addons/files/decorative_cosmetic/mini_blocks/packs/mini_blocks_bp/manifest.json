@@ -1,0 +1,42 @@
+{
+	"format_version": 3,
+	"namespace": "bt_dc_mini_blocks",
+	"header": {
+		"name": "Mini Blocks Content",
+		"description": "Base decorative blocks, items, and shared placement.",
+		"uuid": "eb3bf8bb-66b1-4826-8535-f633ad780a67",
+		"version": "0.1.0",
+		"pack_scope": "world"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "ccdcc19f-b03d-4c05-baa5-a5b14b0db6d9",
+			"version": "0.1.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "6b3cc8b7-aaab-4d3a-bdac-158dcaf0b86b",
+			"entry": "scripts/main.ts",
+			"version": "0.1.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	},
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server"
+		},
+		{
+			"uuid": "eb12f158-206d-4713-a5f9-9a000cb9bf82",
+			"version": "0.1.0"
+		}
+	]
+}

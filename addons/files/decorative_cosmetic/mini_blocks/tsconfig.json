@@ -8,6 +8,8 @@
     "stripInternal": true,
     "strict": true,
     "moduleResolution": "bundler",
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
@@ -23,17 +25,17 @@
       "@data/*": [
         "./data/*"
       ],
-      "@content/*": [
-        "./packs/content/*"
+      "@mini_blocks_bp/*": [
+        "./packs/mini_blocks_bp/*"
       ],
-      "@resources/*": [
-        "./packs/resources/*"
+      "@mini_blocks_rp/*": [
+        "./packs/mini_blocks_rp/*"
       ],
-      "@mini_blocks/*": [
-        "./packs/mini_blocks/*"
+      "@mini_blocks_recipes/*": [
+        "./packs/mini_blocks_recipes/*"
       ],
-      "@mob_heads/*": [
-        "./packs/mob_heads/*"
+      "@mob_heads_bp/*": [
+        "./packs/mob_heads_bp/*"
       ],
       "@wandering_trades/*": [
         "./packs/wandering_trades/*"
@@ -41,23 +43,25 @@
       "@hermit_trades/*": [
         "./packs/hermit_trades/*"
       ],
-      "@mob_heads_resources/*": [
-        "./packs/mob_heads_resources/*"
+      "@mob_heads_rp/*": [
+        "./packs/mob_heads_rp/*"
       ],
-      "@hermit_heads/*": [
-        "./packs/hermit_heads/*"
+      "@hermit_heads_bp/*": [
+        "./packs/hermit_heads_bp/*"
       ],
-      "@hermit_heads_resources/*": [
-        "./packs/hermit_heads_resources/*"
+      "@hermit_heads_rp/*": [
+        "./packs/hermit_heads_rp/*"
+      ],
+      "@combined_trades/*": [
+        "./packs/combined_trades/*"
       ]
     }
   },
   "files": [
-    "packs/content/scripts/main.ts"
+    "packs/mini_blocks_bp/scripts/main.ts"
   ],
   "include": [
-    "packs/**/*.ts",
-    ".bedrock-core/generated/**/*.d.ts"
+    "packs/**/*.ts"
   ],
   "exclude": [
     "node_modules",

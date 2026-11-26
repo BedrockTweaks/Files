@@ -1,6 +1,6 @@
 {
   "$schema": "https://bedrock-core.drav.dev/schemas/bds-runner/beta/config.schema.json",
-  "version": "1.26.50.25",
+  "version": "1.26.70.23",
   "channel": "preview",
   "instance": "mini-blocks-base"
 }

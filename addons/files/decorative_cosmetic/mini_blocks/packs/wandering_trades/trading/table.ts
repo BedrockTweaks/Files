@@ -1,39 +1,65 @@
+import type { Trade, TradeEntry, TradingDocument } from '@bedrock-core/bedrock-types';
 import trades from '@data/trades.json';
 import nativeSnapshots from '@data/vanilla.json';
-import { catalog, identifier } from '@content/lib/catalog';
-import { bedrockItem } from '@content/lib/items';
+import { catalog, identifier } from '@mini_blocks_bp/lib/catalog';
+import { bedrockItem } from '@mini_blocks_bp/lib/items';
 
-interface NativeTradeItem {
-  item: string;
-  quantity: number;
-  price_multiplier?: number;
-  functions?: unknown[];
+const offerCounts = { blocks: 15, hermits: 2 };
+
+type TradeWithItemLists = Omit<Trade, 'wants' | 'gives'> & {
+  wants: TradeEntry[];
+  gives: TradeEntry[];
+};
+
+function checkedTrade(trade: TradeWithItemLists): Trade {
+  const [first, second] = trade.wants;
+  const [output] = trade.gives;
+
+  if (!first || trade.wants.length > 2 || trade.gives.length !== 1) {
+    throw new Error('A trade needs one or two inputs and exactly one output');
+  }
+
+  return { ...trade, wants: second ? [first, second] : [first], gives: [output] };
 }
 
-interface NativeTrade {
-  wants: NativeTradeItem[];
-  gives: NativeTradeItem[];
-  max_uses: number;
-  trader_exp?: number;
-  reward_exp?: boolean;
-}
+export function tradeTable(...pools: (keyof typeof offerCounts)[]): TradingDocument {
+  const snapshot = nativeSnapshots['trading/economy_trades/wandering_trader_trades.json'];
+  const table: TradingDocument = {
+    ...snapshot,
+    tiers: snapshot.tiers.map(tier => ({
+      ...tier,
+      groups: tier.groups.map(group => ({
+        ...group,
+        trades: group.trades.map(checkedTrade),
+      })),
+    })),
+  };
+  const groups = table.tiers[0]?.groups;
 
-/** The pinned Trading declaration describes metadata; native tables carry tiers and trade groups. */
-export interface NativeTrading extends Trading {
-  tiers: { groups: { num_to_select: number; trades: NativeTrade[] }[] }[];
-}
+  if (!groups) {
+    throw new Error('Missing wandering trader offer groups');
+  }
 
-// This is key point for future work on shared loot and trade tables between addons
-// and extension for them, before modififyng the following code warn the user and require confirmation
-export function tradeTable(hermits: boolean): NativeTrading {
-  const table: NativeTrading = structuredClone(nativeSnapshots['trading/economy_trades/wandering_trader_trades.json']);
-  const tier = table.tiers[0];
+  for (const pool of pools) {
+    const offers = trades[pool].map((offer) => {
+      const entry = catalog.find(item => item.id === offer.id);
 
-  for (const [pool, count] of [[trades.blocks, 15], ...(hermits ? [[trades.hermits, 2] as const] : [])] as const) {
-    const offers = pool.map(offer => ({ wants: offer.wants.map(want => ({ item: bedrockItem(want.item), quantity: want.quantity })),
-      gives: [{ item: identifier(catalog.find(entry => entry.id === offer.id) ?? (() => { throw new Error('Unknown trade: ' + offer.id); })()), quantity: offer.count }], max_uses: offer.maxUses, reward_exp: false }));
+      if (!entry) {
+        throw new Error('Unknown trade: ' + offer.id);
+      }
 
-    tier.groups.push({ num_to_select: count, trades: offers });
+      return checkedTrade({
+        wants: offer.wants.map(want => ({
+          item: bedrockItem(want.item),
+          quantity: want.quantity,
+        })),
+        gives: [{ item: identifier(entry), quantity: offer.count }],
+        max_uses: offer.maxUses,
+        reward_exp: false,
+      });
+    });
+
+    groups.push({ num_to_select: offerCounts[pool], trades: offers });
   }
 
   return table;

@@ -2,22 +2,22 @@
   "name": "@bedrock-tweaks/mini_blocks",
   "version": "0.1.0",
   "exports": {
-    "./manifest.json": "./packs/content/manifest.json"
+    "./manifest.json": "./packs/mini_blocks_bp/manifest.json"
   },
   "scripts": {
-    "build": "bc-builder build config.json build && node tools/assemble.mjs",
-    "build:test": "bc-builder build config.json build-test && node tools/assemble.mjs --test",
-    "import:vt": "node tools/import-vt.mjs",
-    "assets:fetch": "node tools/fetch-textures.mjs",
-    "assemble": "node tools/assemble.mjs",
+    "build": "bc-builder build config.json build",
+    "build:test": "bc-builder build config.json build-test",
+    "package": "yarn build && yarn run -T bc-bds optimize --packs ./build/library --out ./dist --mode brpak",
+    "import:vt": "node tools/import-vt.ts",
+    "assets:fetch": "node tools/fetch-textures.ts",
     "watch": "bc-builder watch config.json build",
     "plan": "bc-builder plan config.json",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc && tsc -p tools/tsconfig.json",
     "lint": "eslint .",
     "test": "node --test tests/*.test.mjs",
-    "test:mc": "yarn build:test && yarn run -T bc-bds run --packs ./build/test --tag mini_blocks_base --expect-registered 3",
-    "loot:prepare": "node tools/prepare-loot.mjs",
-    "audit:items": "node tools/audit-items.mjs"
+    "test:mc": "yarn build:test && yarn run -T bc-bds run --packs ./build/test --tag mini_blocks_base --expect-registered 4",
+    "loot:prepare": "node tools/prepare-loot.ts",
+    "audit:items": "node tools/audit-items.ts"
   },
   "dependencies": {
     "@bedrock-core/server": "0.3.0",
@@ -26,11 +26,11 @@
     "@minecraft/vanilla-data": "1.26.50"
   },
   "devDependencies": {
+    "@bedrock-core/bedrock-types": "26.50.5",
     "@bedrock-core/builder": "0.2.0",
     "@bedrock-core/builder-generator": "0.2.0",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.0.0",
-    "@minecraft/bedrock-schemas": "1.26.50",
     "@minecraft/server-gametest": "1.0.0-beta.1.26.50-stable",
     "@stylistic/eslint-plugin": "^5.10.0",
     "eslint": "^10.4.1",

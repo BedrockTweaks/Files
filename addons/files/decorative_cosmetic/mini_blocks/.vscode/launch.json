@@ -6,7 +6,7 @@
 			"request": "attach",
 			"sourceMapRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/dc_mini_blocks/scripts/",
 			"generatedSourceRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/dc_mini_blocks/scripts/",
-			"localRoot": "${workspaceFolder}/packs/content/scripts/",
+			"localRoot": "${workspaceFolder}/packs/mini_blocks_bp/scripts/",
 			"name": "Debug with Minecraft",
 			"mode": "listen",
 			"port": 19144,

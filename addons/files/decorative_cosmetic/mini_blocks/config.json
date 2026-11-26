@@ -5,18 +5,20 @@
   "description": "Shared decorative content with optional stonecutting, mob drops, and wandering trades.",
   "authors": [
     "Bedrock Tweaks",
+    "Vanilla Tweaks",
     "DrAv0011"
   ],
   "packs": {
-    "content": "./packs/content",
-    "resources": "./packs/resources",
-    "miniBlocks": "./packs/mini_blocks",
-    "mobHeads": "./packs/mob_heads",
-    "wanderingTrades": "./packs/wandering_trades",
-    "hermitTrades": "./packs/hermit_trades",
-    "mobHeadsResources": "./packs/mob_heads_resources",
-    "hermitHeads": "./packs/hermit_heads",
-    "hermitHeadsResources": "./packs/hermit_heads_resources"
+    "mini_blocks_bp": "./packs/mini_blocks_bp",
+    "mini_blocks_rp": "./packs/mini_blocks_rp",
+    "mini_blocks_recipes": "./packs/mini_blocks_recipes",
+    "mob_heads_bp": "./packs/mob_heads_bp",
+    "wandering_trades": "./packs/wandering_trades",
+    "hermit_trades": "./packs/hermit_trades",
+    "mob_heads_rp": "./packs/mob_heads_rp",
+    "hermit_heads_bp": "./packs/hermit_heads_bp",
+    "hermit_heads_rp": "./packs/hermit_heads_rp",
+    "combined_trades": "./packs/combined_trades"
   },
   "bedrockCore": {
     "formatVersion": "1.0.0",
@@ -25,23 +27,22 @@
         "debug": false,
         "pretty": false,
         "stages": {
-          "generator": {
-            "schemaVersion": "1.26.50"
-          },
+          "generator": true,
           "guides": false,
           "i18n": false,
           "ui-compiler": false
         },
         "export": {
-          "content": "./build/library/dc_mini_blocks_content_bp",
-          "resources": "./build/library/dc_mini_blocks_resources_rp",
-          "miniBlocks": "./build/library/dc_mini_blocks_mini_blocks_bp",
-          "mobHeads": "./build/library/dc_mini_blocks_mob_heads_bp",
-          "wanderingTrades": "./build/library/dc_mini_blocks_wandering_trades_bp",
-          "hermitTrades": "./build/library/dc_mini_blocks_hermit_trades_bp",
-          "mobHeadsResources": "./build/library/dc_mini_blocks_mob_heads_resources_rp",
-          "hermitHeads": "./build/library/dc_mini_blocks_hermit_heads_bp",
-          "hermitHeadsResources": "./build/library/dc_mini_blocks_hermit_heads_resources_rp"
+          "mini_blocks_bp": "./build/library/mini_blocks_bp",
+          "mini_blocks_rp": "./build/library/mini_blocks_rp",
+          "mini_blocks_recipes": "./build/library/mini_blocks_recipes_bp",
+          "mob_heads_bp": "./build/library/mob_heads_bp",
+          "wandering_trades": "./build/library/wandering_trades_bp",
+          "hermit_trades": "./build/library/hermit_trades_bp",
+          "mob_heads_rp": "./build/library/mob_heads_rp",
+          "hermit_heads_bp": "./build/library/hermit_heads_bp",
+          "hermit_heads_rp": "./build/library/hermit_heads_rp",
+          "combined_trades": "./build/library/combined_trades_bp"
         }
       },
       "build-test": {
@@ -50,29 +51,28 @@
           "indent": "tab"
         },
         "stages": {
-          "generator": {
-            "schemaVersion": "1.26.50"
-          },
+          "generator": true,
           "guides": false,
           "i18n": false,
           "ui-compiler": false,
           "manifest": {
-            "manifestPath": "./packs/content/manifest.test.json"
+            "manifestPath": "./packs/mini_blocks_bp/manifest.test.json"
           },
           "bundler": {
             "tsconfig": "tsconfig.test.json"
           }
         },
         "export": {
-          "content": "./build/test-library/dc_mini_blocks_content_bp",
-          "resources": "./build/test-library/dc_mini_blocks_resources_rp",
-          "miniBlocks": "./build/test-library/dc_mini_blocks_mini_blocks_bp",
-          "mobHeads": "./build/test-library/dc_mini_blocks_mob_heads_bp",
-          "wanderingTrades": "./build/test-library/dc_mini_blocks_wandering_trades_bp",
-          "hermitTrades": "./build/test-library/dc_mini_blocks_hermit_trades_bp",
-          "mobHeadsResources": "./build/test-library/dc_mini_blocks_mob_heads_resources_rp",
-          "hermitHeads": "./build/test-library/dc_mini_blocks_hermit_heads_bp",
-          "hermitHeadsResources": "./build/test-library/dc_mini_blocks_hermit_heads_resources_rp"
+          "mini_blocks_bp": "./build/test/mini_blocks_bp",
+          "mini_blocks_rp": "./build/test/mini_blocks_rp",
+          "mini_blocks_recipes": "./build/test/mini_blocks_recipes_bp",
+          "mob_heads_bp": "./build/test/mob_heads_bp",
+          "wandering_trades": "./build/test-variants/wandering_trades_bp",
+          "hermit_trades": "./build/test-variants/hermit_trades_bp",
+          "mob_heads_rp": "./build/test/mob_heads_rp",
+          "hermit_heads_bp": "./build/test/hermit_heads_bp",
+          "hermit_heads_rp": "./build/test/hermit_heads_rp",
+          "combined_trades": "./build/test/combined_trades_bp"
         }
       }
     },

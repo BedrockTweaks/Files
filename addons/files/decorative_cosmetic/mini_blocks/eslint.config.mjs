@@ -44,10 +44,11 @@ export default defineConfig([
     }),
   },
 
-  // Global padding rules (only for JS/TS files)
+  // JS/TS layout rules
   {
     files: ['**/*.js', '**/*.jsx', '**/*.ts', '**/*.tsx'],
     rules: {
+      '@stylistic/max-len': ['error', { code: 90, tabWidth: 2 }],
       '@stylistic/padding-line-between-statements': [
         'error',
         { blankLine: 'always', prev: ['const', 'let', 'var'], next: '*' },

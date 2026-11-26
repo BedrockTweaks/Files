@@ -1,7 +1,7 @@
 {
 	"extends": "./tsconfig.json",
 	"files": [
-		"packs/content/scripts/gametest.ts"
+		"packs/mini_blocks_bp/scripts/gametest.ts"
 	],
 	"exclude": [
 		"node_modules",

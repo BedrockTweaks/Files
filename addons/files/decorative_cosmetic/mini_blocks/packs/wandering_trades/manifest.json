@@ -1,6 +1,6 @@
 {
 	"format_version": 3,
-	"namespace": "bt_dc_wanderingtrades",
+	"namespace": "bt_dc_wandering_trades",
 	"header": {
 		"name": "Wandering Trades",
 		"description": "Wandering traders sell mini blocks.",
@@ -18,9 +18,8 @@
 	"metadata": {
 		"authors": [
 			"Bedrock Tweaks",
-			"DrAv0011",
-			"gyver5681",
-			"Vanilla Tweaks"
+			"Vanilla Tweaks",
+			"DrAv0011"
 		],
 		"product_type": "addon"
 	},

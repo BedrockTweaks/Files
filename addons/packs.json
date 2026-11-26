@@ -1,8 +1,33 @@
 {
 	"$schema": "../schemas/packs.schema.json",
 	"section": "addons",
-	"version": [1, 21, 0],
+	"version": [
+		1,
+		21,
+		0
+	],
 	"categories": [
+		{
+			"id": "decorative_cosmetic",
+			"name": "Decorative & Cosmetic",
+			"packs": [
+				{
+					"id": "mini_blocks",
+					"name": "Mini Blocks",
+					"description": "Craft decorative mini blocks with a stonecutter."
+				},
+				{
+					"id": "more_mob_heads",
+					"name": "More Mob Heads",
+					"description": "Collect decorative heads from mobs."
+				},
+				{
+					"id": "wandering_trades",
+					"name": "Wandering Trades",
+					"description": "Buy decorative mini blocks from wandering traders."
+				}
+			]
+		},
 		{
 			"id": "gameplay_changes",
 			"name": "Gameplay Changes",
@@ -17,6 +42,15 @@
 						"severity": "warn"
 					}
 				}
+			]
+		}
+	],
+	"combinations": [
+		{
+			"id": "decorative_cosmetic/combined_trades_bp",
+			"combines": [
+				"decorative_cosmetic/wandering_trades",
+				"decorative_cosmetic/hermit_trades"
 			]
 		}
 	]

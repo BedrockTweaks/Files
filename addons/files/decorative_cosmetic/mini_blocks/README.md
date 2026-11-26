@@ -1,17 +1,18 @@
 # Mini Blocks
 
-One Bedrock Core workspace generates miniblock, mob-head, and Hermit-head packs. The website catalog is independent of this project.
+One Bedrock Core workspace builds the Mini Blocks, More Mob Heads, Wandering Trades, and Hermit Trades packs.
 
 | Pack | Content |
 | --- | --- |
-| `content` + `resources` | Miniblock definitions, placement, models, and textures |
-| `mini_blocks` | Miniblock stonecutter recipes |
-| `mob_heads` + `mob_heads_resources` | Mob-head definitions, resources, and native loot overrides |
-| `hermit_heads` + `hermit_heads_resources` | Hermit-head definitions and resources |
+| `mini_blocks_bp` + `mini_blocks_rp` | Miniblock definitions, placement, models, and textures |
+| `mini_blocks_recipes` | Miniblock stonecutter recipes |
+| `mob_heads_bp` + `mob_heads_rp` | Mob-head definitions, resources, and native loot overrides |
+| `hermit_heads_bp` + `hermit_heads_rp` | Hermit-head definitions and resources |
 | `wandering_trades` | Miniblock trader offers |
-| `hermit_trades` | Miniblock and Hermit-head trader offers |
+| `hermit_trades` | Hermit-head trader offers |
+| `combined_trades` | Both offer pools in one trader table |
 
-Generators live beside their outputs inside `packs/`. Shared generation functions are imported from the pack that owns that responsibility. Batch templates use `Many` and Minecraft document types. The schema package is pinned to `1.26.50`; shapeless recipes use its specific recipe type, and the model type corrects its numeric-vector declarations.
+Generators live beside their outputs inside `packs/`. Shared generation functions are imported from the pack that owns that responsibility. Generators import document types from `@bedrock-core/bedrock-types`. Batch exports use `ManyTemplate` from the Builder generator.
 
 `data/` holds the normalized catalog, recipes, trade pools, texture checksums, pinned vanilla snapshots, and source metadata. Textures are stored only in their owning resource packs. Head item IDs have separate namespaces from miniblocks.
 
@@ -23,15 +24,18 @@ Run from the repository root:
 
 ```powershell
 yarn workspace @bedrock-tweaks/mini_blocks build
+yarn workspace @bedrock-tweaks/mini_blocks package
 yarn workspace @bedrock-tweaks/mini_blocks typecheck
 yarn workspace @bedrock-tweaks/mini_blocks lint
 yarn workspace @bedrock-tweaks/mini_blocks test
 yarn workspace @bedrock-tweaks/mini_blocks test:mc
 ```
 
-The build writes individual packs to `build/library/`, dependency-complete presets to `build/bundles/`, and `.mcaddon` archives to `dist/`. The presets are `mini_blocks`, `more_mob_heads`, `wandering_trades`, `wandering_trades_hermit`, and `all`. Hermit trades supersede ordinary wandering trades when both are requested. More Mob Heads does not install the miniblock base.
+The build writes individual packs to `build/library/`. The package command runs the BDS Runner optimizer and writes one directory per pack to `dist/` with its manifest at the root.
 
-`yarn assemble --preset=miniBlocks,mobHeads` assembles a custom combination from the built library. `yarn watch` refreshes the library; run `yarn assemble` to update archives. GameTest builds use a separate manifest and entry point in an isolated `mini-blocks-base` server instance.
+Each pack declares its dependencies in `manifest.json`. Mini Blocks starts at the recipes pack, More Mob Heads starts at its behavior pack, and each trader pack depends on the content it offers. The add-on catalog declares `combined_trades_bp` as the combination for Wandering Trades and Hermit Trades.
+
+GameTest builds write to `build/test/` and use a separate manifest and entry point.
 
 ## Source data
 
@@ -51,8 +55,10 @@ The catalog contains 209 miniblocks, 192 mob heads, and 29 Hermit heads. It supp
 
 37 mob loot definitions have native conversions. Each uses an entity override pointing to a separate loot table containing the original vanilla pools and the added head pool. This avoids collisions where multiple mobs share a vanilla table. `data/drop-coverage.json` lists the 46 remaining conversions, including variant-dependent heads and missing native mappings. Java predicates are retained in `data/upstream/mob-loot.java.json`.
 
-The native trader presets select 15 miniblock offers and 2 Hermit offers. Variable offer counts, wearable head items, additional placement backends, and complete variant-drop parity are not implemented. Client rendering and interaction require in-game checks.
+Mini Blocks, Mob Heads, and Hermit Heads can be placed as blocks or equipped in the head slot. Texture filenames use their catalog IDs.
+
+The native trader presets select 15 miniblock offers and 2 Hermit offers. Variable offer counts, additional placement backends, and complete variant-drop parity are not implemented. Client rendering and interaction require in-game checks.
 
 ## Attribution
 
-Vanilla Tweaks supplies the catalogs and texture references. The shared head geometry is adapted from [gyver5681/MiniBlocks](https://github.com/gyver5681/MiniBlocks); [gyver5681/MoreMobHeads](https://github.com/gyver5681/MoreMobHeads) is also a source reference. Vanilla entity and loot snapshots come from [Mojang/bedrock-samples](https://github.com/Mojang/bedrock-samples). Notices are in `licenses/`.
+Vanilla Tweaks supplies the catalogs and texture references. The head model follows the [Bedrock Wiki Custom Heads guide](https://wiki.bedrock.dev/blocks/custom-heads#block-model) and maps each face to its rectangle in the skin atlas. Vanilla entity and loot snapshots come from [Mojang/bedrock-samples](https://github.com/Mojang/bedrock-samples). Notices are in `licenses/`.
