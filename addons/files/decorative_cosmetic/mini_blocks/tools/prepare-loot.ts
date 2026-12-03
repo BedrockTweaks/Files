@@ -3,34 +3,51 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { argv } from 'node:process';
 import { fileURLToPath } from 'node:url';
+import { isDeepStrictEqual } from 'node:util';
+import type {
+  ScriptLootCondition,
+  ScriptLootFunction,
+} from '@bedrock-core/server-runtime/loot/types';
+import {
+  MinecraftEntityTypes,
+  MinecraftItemTypes,
+} from '@minecraft/vanilla-data';
 import { type ParseError, parse, printParseErrorCode } from 'jsonc-parser';
-
-interface JavaCondition {
-  type: string;
-  terms?: JavaCondition[];
-  enchantment?: string;
-  enchanted_chance?: { type: string; base: number; per_level_above_first: number };
-  unenchanted_chance?: number;
-}
+import type { HeadDrop, HeadEntry } from '../data/mob-drop-types.ts';
+import manifest from '../packs/mob_heads_bp/manifest.json' with { type: 'json' };
+import {
+  conditions,
+  type JavaCondition,
+  UnmappedDrop,
+} from './head-conditions.ts';
 
 interface JavaModifier {
   type: string;
+  condition?: JavaCondition;
+  entity?: string;
+  name?: { selector: string };
   components?: {
-    'minecraft:item_name': string;
-    'minecraft:profile': { properties: { name: string; value: string }[] };
+    'minecraft:item_name'?: string;
+    'minecraft:profile'?: { properties: { name: string; value: string }[] };
   };
+}
+
+interface JavaEntry {
+  type: string;
+  name?: string;
+  value?: string;
+  weight?: number;
+  condition?: JavaCondition;
+  modifier?: JavaModifier[];
+  children?: JavaEntry[];
 }
 
 interface JavaLootTable {
   pools: {
     rolls: unknown;
-    entries: {
-      type: string;
-      name?: string;
-      condition?: JavaCondition;
-      modifier: JavaModifier[];
-    }[];
+    entries: JavaEntry[];
     condition?: JavaCondition;
+    modifier?: JavaModifier[];
   }[];
 }
 
@@ -41,147 +58,241 @@ interface Decoration {
   texture: string;
 }
 
-type BedrockCondition = { condition: 'killed_by_player' }
-  | {
-    condition: 'random_chance_with_looting';
-    chance: number;
-    looting_multiplier: number;
-  };
-
-interface HeadDrop {
-  id: string;
-  pool: {
-    rolls: number;
-    entries: { type: 'item'; name: string; weight: number }[];
-    conditions: BedrockCondition[];
-  };
-}
-
-interface DropOverride extends HeadDrop {
-  entity: string;
-  path: string;
-  entityFile: string;
-  basePath?: string;
-}
-
-interface NativeEntity {
-  'minecraft:entity': {
-    component_groups?: Record<string, { 'minecraft:loot'?: unknown }>;
-    components: { 'minecraft:loot'?: { table: string } };
-  };
-}
-
 const root = fileURLToPath(new URL('../', import.meta.url));
+const bedrockEntities = new Set<string>(Object.values(MinecraftEntityTypes));
+const entityAliases: Record<string, string | undefined> = {
+  evoker: MinecraftEntityTypes.EvocationIllager,
+  tropical_fish: MinecraftEntityTypes.Tropicalfish,
+  villager: MinecraftEntityTypes.VillagerV2,
+  zombie_villager: MinecraftEntityTypes.ZombieVillagerV2,
+  zombified_piglin: MinecraftEntityTypes.ZombiePigman,
+};
 
 async function readJson<Value>(file: string): Promise<Value> {
   return JSON.parse(await readFile(file, 'utf8'));
 }
 
-function errorMessage(error: unknown): string {
-  return error instanceof Error ? error.message : String(error);
-}
-
-export function translateConditions(condition?: JavaCondition): BedrockCondition[] {
-  if (!condition) {
-    return [];
-  }
-
-  const type = condition.type.replace('minecraft:', '');
-
-  if (type === 'all_of') {
-    if (!condition.terms) {
-      throw new Error('Missing source conditions');
-    }
-
-    return condition.terms.flatMap(translateConditions);
-  }
-
-  if (type === 'killed_by_player') {
-    return [{ condition: 'killed_by_player' }];
-  }
+function headId(
+  entity: string,
+  modifier: JavaModifier,
+  catalog: Decoration[],
+): string {
+  const components = modifier.components;
+  const encoded = components?.['minecraft:profile']?.properties.find(
+    value => value.name === 'textures',
+  )?.value;
 
   if (
-    type === 'random_chance_with_enchanted_bonus'
-    && condition.enchantment === 'minecraft:looting'
+    modifier.type.replace(/^minecraft:/, '') !== 'set_components'
+    || !encoded
   ) {
-    const linear = condition.enchanted_chance;
-    const chance = condition.unenchanted_chance;
-
-    // Bedrock's Looting condition needs the same base chance and per-level increase.
-    if (
-      linear?.type !== 'minecraft:linear'
-      || chance === undefined
-      || Math.abs(linear.base - linear.per_level_above_first - chance) > 1e-9
-    ) {
-      throw new Error('Nonlinear Looting chance');
-    }
-
-    return [{
-      condition: 'random_chance_with_looting',
-      chance,
-      looting_multiplier: linear.per_level_above_first,
-    }];
-  }
-
-  throw new Error(`Java condition requires Bedrock mapping: ${type}`);
-}
-
-export function translateDrop(table: JavaLootTable, catalog: Decoration[]): HeadDrop {
-  if (table.pools.length !== 1) {
-    throw new Error('Multiple source loot pools');
-  }
-
-  const pool = table.pools[0];
-
-  if (pool.rolls !== 1 || pool.entries.length !== 1) {
-    throw new Error('Weighted or multiple source entries');
-  }
-
-  const entry = pool.entries[0];
-
-  if (entry.type !== 'item' || entry.name !== 'minecraft:player_head') {
-    throw new Error('Variant-dependent head selection');
-  }
-
-  if (entry.condition) {
-    throw new Error('Conditional source entry');
-  }
-
-  const modifiers = entry.modifier;
-  const components = modifiers[0]?.components;
-
-  if (modifiers.length !== 1 || modifiers[0].type !== 'set_components' || !components) {
-    throw new Error('Unsupported source modifiers');
-  }
-
-  const encoded = components['minecraft:profile'].properties
-    .find(value => value.name === 'textures')?.value;
-
-  if (!encoded) {
-    throw new Error('Missing source head texture');
+    throw new UnmappedDrop(
+      `Unsupported head modifier on ${entity}: ${modifier.type}`,
+    );
   }
 
   const profile: { textures: { SKIN: { url: string } } } = JSON.parse(
     Buffer.from(encoded, 'base64').toString('utf8'),
   );
   const texture = new URL(profile.textures.SKIN.url).pathname.split('/').at(-1);
-  const decoration = catalog.find(value =>
-    value.kind === 'mob_head'
-    && value.texture === texture
-    && value.name === components['minecraft:item_name'],
+  const decoration = catalog.find(
+    value =>
+      value.kind === 'mob_head'
+      && value.texture === texture
+      && value.name === components?.['minecraft:item_name'],
   );
 
   if (!decoration) {
-    throw new Error('Head is absent from the content catalog');
+    throw new Error(`Missing catalog head for ${entity}: ${texture}`);
+  }
+
+  return `${manifest.namespace}:${decoration.id}`;
+}
+
+function poolNameCheck(
+  entity: string,
+  modifiers: JavaModifier[] = [],
+): ScriptLootCondition[] {
+  if (!modifiers.length) {
+    return [];
+  }
+
+  const name
+    = entity === 'rabbit' ? 'Toast' : entity === 'sheep' ? 'jeb_' : undefined;
+  const [rename, filter, clear] = modifiers;
+
+  // VT uses a temporary item name to retain either the named or ordinary head.
+  if (
+    name
+    && modifiers.length === 3
+    && isDeepStrictEqual(rename, {
+      type: 'minecraft:set_name',
+      entity: 'this',
+      name: { selector: `@s[name=${name}]` },
+    })
+    && isDeepStrictEqual(clear, {
+      type: 'minecraft:set_components',
+      components: { '!minecraft:custom_name': {} },
+    })
+  ) {
+    for (const ordinary of [false, true]) {
+      if (
+        isDeepStrictEqual(filter, {
+          type: 'minecraft:filtered',
+          item_filter: { components: { 'minecraft:custom_name': '' } },
+          on_pass: { type: 'minecraft:set_count', count: Number(ordinary) },
+          on_fail: { type: 'minecraft:set_count', count: Number(!ordinary) },
+        })
+      ) {
+        const check: ScriptLootCondition = {
+          condition: 'core:entity_name',
+          target: 'this',
+          name,
+        };
+
+        return [ordinary ? { condition: 'core:not', term: check } : check];
+      }
+    }
+  }
+
+  throw new UnmappedDrop(`Unsupported pool modifier on ${entity}`);
+}
+
+export function translateDrop(
+  entity: string,
+  table: JavaLootTable,
+  catalog: Decoration[],
+  nested: Record<string, JavaLootTable> = {},
+): HeadDrop {
+  const target = entityAliases[entity] ?? `minecraft:${entity}`;
+
+  if (!bedrockEntities.has(target)) {
+    throw new UnmappedDrop(`No Bedrock entity for Java mob: ${entity}`);
+  }
+
+  function item(
+    entry: JavaEntry,
+    gates: ScriptLootCondition[] = [],
+  ): Extract<HeadEntry, { type: 'item' | 'minecraft:item' }> {
+    if (entry.name !== 'minecraft:player_head' || !entry.modifier?.length) {
+      throw new UnmappedDrop(
+        `Unsupported head item on ${entity}: ${entry.name}`,
+      );
+    }
+
+    let name: string = MinecraftItemTypes.PlayerHead;
+    const functions: ScriptLootFunction[] = [];
+
+    if (gates.length) {
+      functions.push({
+        function: 'core:discard',
+        conditions: [
+          {
+            condition: 'core:not',
+            term: { condition: 'core:all_of', terms: gates },
+          },
+        ],
+      });
+    }
+
+    for (const [index, modifier] of entry.modifier.entries()) {
+      const replacement = headId(entity, modifier, catalog);
+
+      if (index === 0 && !modifier.condition) {
+        name = replacement;
+      } else {
+        functions.push({
+          function: 'core:set_item',
+          item: replacement,
+          conditions: conditions(entity, modifier.condition),
+        });
+      }
+    }
+
+    return {
+      type: 'item',
+      name,
+      weight: entry.weight ?? 1,
+      ...(functions.length && { functions }),
+    };
+  }
+
+  function entry(source: JavaEntry): HeadEntry {
+    const type = source.type.replace(/^minecraft:/, '');
+    const checks = source.condition
+      ? { conditions: conditions(entity, source.condition) }
+      : {};
+
+    if (
+      (type === 'alternatives' || type === 'group')
+      && Array.isArray(source.children)
+    ) {
+      return {
+        type: type === 'alternatives' ? 'core:alternatives' : 'core:group',
+        children: source.children.map(entry),
+        ...checks,
+      };
+    }
+
+    if (type === 'item') {
+      return { ...item(source), ...checks };
+    }
+
+    if (type === 'loot_table' && source.value) {
+      const subtable = nested[source.value];
+      const pool = subtable?.pools[0];
+      const leaf = pool?.entries[0];
+
+      if (
+        subtable?.pools.length === 1
+        && pool.rolls === 1
+        && !pool.modifier?.length
+        && pool.entries.length === 1
+        && leaf.type.replace(/^minecraft:/, '') === 'item'
+        && (leaf.weight ?? 1) > 0
+      ) {
+        // A selected reference can still produce no item on its own roll.
+        return {
+          ...item(leaf, [
+            ...conditions(entity, pool.condition),
+            ...conditions(entity, leaf.condition),
+          ]),
+          weight: source.weight ?? 1,
+          ...checks,
+        };
+      }
+
+      throw new UnmappedDrop(
+        `Unsupported referenced head table ${source.value}`,
+      );
+    }
+
+    throw new UnmappedDrop(
+      `Unsupported head entry on ${entity}: ${source.type}`,
+    );
   }
 
   return {
-    id: decoration.id,
-    pool: {
-      rolls: 1,
-      entries: [{ type: 'item', name: `bt_dc_mob_heads:${decoration.id}`, weight: 1 }],
-      conditions: translateConditions(pool.condition),
-    },
+    entity,
+    target,
+    pools: table.pools.map((pool) => {
+      if (
+        typeof pool.rolls !== 'number'
+        || !Number.isInteger(pool.rolls)
+        || pool.rolls < 0
+      ) {
+        throw new UnmappedDrop('Unsupported Java pool roll count');
+      }
+
+      return {
+        rolls: pool.rolls,
+        conditions: [
+          ...conditions(entity, pool.condition),
+          ...poolNameCheck(entity, pool.modifier),
+        ],
+        entries: pool.entries.map(entry),
+      };
+    }),
   };
 }
 
@@ -214,15 +325,12 @@ async function main(): Promise<void> {
   const tables = await readJson<Record<string, JavaLootTable>>(
     join(root, 'data/upstream/mob-loot.java.json'),
   );
+  const nested = await readJson<Record<string, JavaLootTable>>(
+    join(root, 'data/upstream/mob-loot-tables.java.json'),
+  );
   const catalog = await readJson<Decoration[]>(join(root, 'data/catalog.json'));
   const pending: { entity: string; reason: string }[] = [];
-  const overrides: DropOverride[] = [];
-  const snapshots: Record<string, unknown> = {};
-  const aliases: Record<string, string | undefined> = {
-    snow_golem: 'snow_golem',
-    zombified_piglin: 'zombie_pigman',
-    mooshroom: 'mooshroom',
-  };
+  const modifiers: HeadDrop[] = [];
 
   async function fetchJson<Value>(file: string): Promise<Value> {
     // Cache by commit so each snapshot comes from the same vanilla version.
@@ -263,73 +371,19 @@ async function main(): Promise<void> {
   }
 
   for (const [entity, table] of Object.entries(tables)) {
-    let converted: HeadDrop;
-
     try {
-      converted = translateDrop(table, catalog);
+      modifiers.push(translateDrop(entity, table, catalog, nested));
     } catch (error) {
-      pending.push({ entity, reason: errorMessage(error) });
-      continue;
-    }
-
-    const native = aliases[entity] ?? entity;
-    const entityFile = `entities/${native}.json`;
-    let document: NativeEntity;
-
-    try {
-      document = await fetchJson<NativeEntity>(entityFile);
-    } catch (error) {
-      pending.push({ entity, reason: errorMessage(error) });
-      continue;
-    }
-
-    const behavior = document['minecraft:entity'];
-    const groups = Object.values(behavior.component_groups ?? {});
-
-    // Component groups can replace the entity's default loot table at runtime.
-    if (groups.some(group => group['minecraft:loot'])) {
-      pending.push({ entity, reason: 'Native component groups select loot tables' });
-      continue;
-    }
-
-    const existing = behavior.components['minecraft:loot']?.table;
-    const output = `loot_tables/mob_drops/bt_dc_${native}.json`;
-
-    if (!/^loot_tables\/mob_drops\/[^/]+\.json$/.test(output)) {
-      throw new Error(`Unsupported native table path: ${output}`);
-    }
-
-    let base: unknown;
-
-    try {
-      base = existing ? await fetchJson(existing) : { pools: [] };
-    } catch (error) {
-      const reason = errorMessage(error);
-
-      if (!reason.includes('(404)')) {
+      if (!(error instanceof UnmappedDrop)) {
         throw error;
       }
 
-      pending.push({ entity, reason });
-      continue;
+      pending.push({ entity, reason: error.message });
     }
-
-    snapshots[existing ?? output] = base;
-    snapshots[entityFile] = document;
-    overrides.push({
-      entity,
-      id: converted.id,
-      path: output,
-      pool: converted.pool,
-      entityFile,
-      ...(existing ? { basePath: existing } : {}),
-    });
   }
 
   const traderPath = 'trading/economy_trades/wandering_trader_trades.json';
-
-  snapshots[traderPath] = await fetchJson(traderPath);
-
+  const tradeTable = await fetchJson(traderPath);
   const trader = await fetchJson('entities/wandering_trader.json');
 
   if (!referencesTradeTable(trader, traderPath)) {
@@ -339,11 +393,10 @@ async function main(): Promise<void> {
   }
 
   const outputs = {
-    'data/vanilla.json': snapshots,
-    'data/mob-drops.json': overrides,
+    'data/vanilla.json': { [traderPath]: tradeTable },
+    'data/mob-drop-modifiers.json': modifiers,
     'data/drop-coverage.json': {
-      implemented: overrides.map(value => value.entity),
-      pending,
+      implemented: modifiers.map(drop => drop.entity), pending,
     },
   };
 
@@ -355,7 +408,7 @@ async function main(): Promise<void> {
   }
 
   console.info(
-    `Prepared ${overrides.length} native loot overrides. `
+    `Prepared ${modifiers.length} Core head-drop modifiers. `
     + `${pending.length} mappings remain explicit in data/drop-coverage.json.`,
   );
 }

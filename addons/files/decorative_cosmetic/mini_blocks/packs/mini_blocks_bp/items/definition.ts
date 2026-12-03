@@ -1,6 +1,6 @@
 import type { ItemDocument } from '@bedrock-core/bedrock-types';
-import { identifier, type Decoration } from '@mini_blocks_bp/lib/catalog';
-import { creativeGroups } from '@mini_blocks_bp/lib/creative';
+import { identifier, type Decoration } from '@/mini_blocks_bp/lib/catalog';
+import { creativeGroups } from '@/mini_blocks_bp/lib/creative';
 
 export function wearableBlock(entry: Decoration): ItemDocument {
   const id = identifier(entry);

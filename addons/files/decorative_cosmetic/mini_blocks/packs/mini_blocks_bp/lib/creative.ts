@@ -1,6 +1,6 @@
 import type { CraftingItemCatalogDocument } from '@bedrock-core/bedrock-types';
-import { catalog, identifier, namespace } from '@mini_blocks_bp/lib/catalog';
-import { namespaceFor } from '@mini_blocks_bp/lib/identifiers';
+import { catalog, identifier, namespace } from '@/mini_blocks_bp/lib/catalog';
+import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
 const hermitNamespace = namespaceFor('hermit');
 

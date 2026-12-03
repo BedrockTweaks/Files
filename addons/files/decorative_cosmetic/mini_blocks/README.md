@@ -6,7 +6,7 @@ One Bedrock Core workspace builds the Mini Blocks, More Mob Heads, Wandering Tra
 | --- | --- |
 | `mini_blocks_bp` + `mini_blocks_rp` | Miniblock definitions, placement, models, and textures |
 | `mini_blocks_recipes` | Miniblock stonecutter recipes |
-| `mob_heads_bp` + `mob_heads_rp` | Mob-head definitions, resources, and native loot overrides |
+| `mob_heads_bp` + `mob_heads_rp` | Mob-head definitions, resources, and drops |
 | `hermit_heads_bp` + `hermit_heads_rp` | Hermit-head definitions and resources |
 | `wandering_trades` | Miniblock trader offers |
 | `hermit_trades` | Hermit-head trader offers |
@@ -16,7 +16,7 @@ Generators live beside their outputs inside `packs/`. Shared generation function
 
 `data/` holds the normalized catalog, recipes, trade pools, texture checksums, pinned vanilla snapshots, and source metadata. Textures are stored only in their owning resource packs. Head item IDs have separate namespaces from miniblocks.
 
-Project imports use `@data/*` and one `@<pack_directory>/*` alias per pack, defined in `tsconfig.json`.
+Project imports use `@/data/*` and one `@/<pack_directory>/*` alias per pack, defined in `tsconfig.json`.
 
 ## Build and check
 
@@ -51,9 +51,11 @@ The importer reads the archives as data. It does not execute their functions. `d
 
 ## Current coverage
 
-The catalog contains 209 miniblocks, 192 mob heads, and 29 Hermit heads. It supplies 209 stonecutter recipes and 190 miniblock plus 29 Hermit trades.
+The catalog contains 209 miniblocks, 209 mob heads, and 29 Hermit heads. It supplies 209 stonecutter recipes and 190 miniblock plus 29 Hermit trades.
 
-37 mob loot definitions have native conversions. Each uses an entity override pointing to a separate loot table containing the original vanilla pools and the added head pool. This avoids collisions where multiple mobs share a vanilla table. `data/drop-coverage.json` lists the 46 remaining conversions, including variant-dependent heads and missing native mappings. Java predicates are retained in `data/upstream/mob-loot.java.json`.
+More Mob Heads adds drops alongside vanilla loot for 82 mob tables. Core evaluates ordered variants, conditional skins, and the original chances for an unenchanted weapon and Looting I through III. Exact names select the Toast rabbit and jeb_ sheep pools. Sheep color tables retain their individual chances. Villager professions use the current Bedrock villager and zombie villager entities. The Killer Bunny variant remains exclusive to Java.
+
+Bee and wolf anger follows vanilla component-group transitions with a persistent entity tag. A mob already angry when the pack is first enabled can use its calm head until its next anger transition. `data/drop-coverage.json` lists supported mobs. The Java root tables and their referenced subtables are in `data/upstream/`. Run `yarn assets:fetch mob_head` to verify or fetch just the mob-head textures.
 
 Mini Blocks, Mob Heads, and Hermit Heads can be placed as blocks or equipped in the head slot. Texture filenames use their catalog IDs.
 
@@ -61,4 +63,4 @@ The native trader presets select 15 miniblock offers and 2 Hermit offers. Variab
 
 ## Attribution
 
-Vanilla Tweaks supplies the catalogs and texture references. The head model follows the [Bedrock Wiki Custom Heads guide](https://wiki.bedrock.dev/blocks/custom-heads#block-model) and maps each face to its rectangle in the skin atlas. Vanilla entity and loot snapshots come from [Mojang/bedrock-samples](https://github.com/Mojang/bedrock-samples). Notices are in `licenses/`.
+See [credits.txt](licenses/credits.txt) for attribution and upstream notices.

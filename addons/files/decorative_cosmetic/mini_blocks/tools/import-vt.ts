@@ -45,6 +45,7 @@ interface ImportedArchive {
   crafting: Recipe[];
   trades: Record<TradePool, Trade[]>;
   mobLoot: Record<string, JsonValue>;
+  nestedLoot: Record<string, JsonValue>;
   source: ArchiveSource;
 }
 
@@ -127,6 +128,7 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
   const crafting: Recipe[] = [];
   const trades: Record<TradePool, Trade[]> = { blocks: [], hermits: [] };
   const mobLoot: Record<string, JsonValue> = {};
+  const nestedLoot: Record<string, JsonValue> = {};
   const packs: ArchiveSource['packs'] = [];
 
   function add(
@@ -202,17 +204,42 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
         });
       }
     } else if (archiveName.startsWith('more mob heads ')) {
-      for (const [file, content] of sortedEntries(files)) {
-        if (!/^data\/more_mob_heads\/loot_table\/entities\/[^/]+\.json$/.test(file)) {
-          continue;
+      const prefix = 'data/more_mob_heads/loot_table/';
+      const visited = new Set<string>();
+
+      function importTable(path: string, root: boolean): void {
+        const file = prefix + path + '.json';
+
+        if (visited.has(file)) {
+          return;
+        }
+
+        visited.add(file);
+        const content = files[file];
+
+        if (!content) {
+          throw new Error(`Missing referenced loot table: ${file}`);
         }
 
         const table: JsonValue = JSON.parse(strFromU8(content));
 
-        mobLoot[posix.basename(file).replace('.json', '')] = table;
+        if (root) {
+          mobLoot[posix.basename(path)] = table;
+        } else {
+          nestedLoot['more_mob_heads:' + path] = table;
+        }
 
         visit(table, (value) => {
           const components = jsonObject(value.components);
+
+          if (
+            typeof value.type === 'string'
+            && value.type.replace('minecraft:', '') === 'loot_table'
+            && typeof value.value === 'string'
+            && value.value.startsWith('more_mob_heads:')
+          ) {
+            importTable(value.value.slice('more_mob_heads:'.length), false);
+          }
 
           if (components?.['minecraft:profile']) {
             add(
@@ -223,6 +250,12 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
             );
           }
         });
+      }
+
+      for (const [file] of sortedEntries(files)) {
+        if (/^data\/more_mob_heads\/loot_table\/entities\/[^/]+\.json$/.test(file)) {
+          importTable(file.slice(prefix.length, -5), true);
+        }
       }
     } else if (archiveName.startsWith('wandering trades ')) {
       const hermitEdition = archiveName.startsWith('wandering trades hermit edition ');
@@ -291,6 +324,7 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
     crafting: crafting.sort((a, b) => a.id.localeCompare(b.id)),
     trades,
     mobLoot,
+    nestedLoot,
     source: { archiveSha256: digest(bytes), packs },
   };
 }
@@ -311,6 +345,7 @@ async function main(): Promise<void> {
     'crafting.json': imported.crafting,
     'trades.json': imported.trades,
     'upstream/mob-loot.java.json': imported.mobLoot,
+    'upstream/mob-loot-tables.java.json': imported.nestedLoot,
     'upstream/vanilla-tweaks.json': imported.source,
   })) {
     await writeFile(join(root, 'data', file), `${JSON.stringify(value, null, 2)}\n`);

@@ -2,226 +2,91 @@
   "implemented": [
     "allay",
     "armadillo",
+    "axolotl",
     "bat",
+    "bee",
     "blaze",
     "bogged",
     "breeze",
     "camel_husk",
     "camel",
+    "cat",
     "cave_spider",
+    "chicken",
+    "cod",
+    "copper_golem",
+    "cow",
     "creaking",
+    "creeper",
+    "dolphin",
+    "donkey",
     "drowned",
     "elder_guardian",
     "enderman",
     "endermite",
+    "evoker",
+    "fox",
+    "frog",
     "ghast",
     "glow_squid",
+    "goat",
     "guardian",
     "happy_ghast",
+    "hoglin",
+    "horse",
+    "husk",
     "iron_golem",
+    "llama",
+    "magma_cube",
+    "mooshroom",
+    "mule",
     "nautilus",
+    "ocelot",
+    "panda",
     "parched",
+    "parrot",
     "phantom",
+    "pig",
+    "piglin_brute",
+    "pillager",
+    "polar_bear",
     "pufferfish",
+    "rabbit",
     "ravager",
+    "salmon",
+    "sheep",
     "shulker",
     "silverfish",
+    "skeleton_horse",
+    "slime",
     "sniffer",
     "snow_golem",
     "spider",
     "squid",
     "stray",
+    "strider",
     "tadpole",
+    "trader_llama",
+    "tropical_fish",
+    "turtle",
+    "vex",
+    "villager",
+    "vindicator",
     "wandering_trader",
     "warden",
     "witch",
+    "wither",
+    "wolf",
     "zoglin",
+    "zombie_horse",
+    "zombie_nautilus",
+    "zombie_villager",
     "zombified_piglin"
   ],
   "pending": [
     {
-      "entity": "axolotl",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "bee",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "cat",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "chicken",
-      "reason": "Unsupported source modifiers"
-    },
-    {
-      "entity": "cod",
-      "reason": "Missing native source (404): entities/cod.json"
-    },
-    {
-      "entity": "copper_golem",
-      "reason": "Unsupported source modifiers"
-    },
-    {
-      "entity": "cow",
-      "reason": "Unsupported source modifiers"
-    },
-    {
-      "entity": "creeper",
-      "reason": "Java condition requires Bedrock mapping: entity_properties"
-    },
-    {
-      "entity": "dolphin",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "donkey",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "evoker",
-      "reason": "Missing native source (404): entities/evoker.json"
-    },
-    {
-      "entity": "fox",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "frog",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "goat",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "hoglin",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "horse",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "husk",
-      "reason": "Native component groups select loot tables"
-    },
-    {
       "entity": "illusioner",
-      "reason": "Missing native source (404): entities/illusioner.json"
-    },
-    {
-      "entity": "llama",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "magma_cube",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "mooshroom",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "mule",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "ocelot",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "panda",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "parrot",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "pig",
-      "reason": "Unsupported source modifiers"
-    },
-    {
-      "entity": "piglin_brute",
-      "reason": "Missing native source (404): loot_tables/entities/piglin.json"
-    },
-    {
-      "entity": "pillager",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "polar_bear",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "rabbit",
-      "reason": "Multiple source loot pools"
-    },
-    {
-      "entity": "salmon",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "sheep",
-      "reason": "Multiple source loot pools"
-    },
-    {
-      "entity": "skeleton_horse",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "slime",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "strider",
-      "reason": "Weighted or multiple source entries"
-    },
-    {
-      "entity": "trader_llama",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "tropical_fish",
-      "reason": "Missing native source (404): entities/tropical_fish.json"
-    },
-    {
-      "entity": "turtle",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "vex",
-      "reason": "Weighted or multiple source entries"
-    },
-    {
-      "entity": "villager",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "vindicator",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "wither",
-      "reason": "Multiple source loot pools"
-    },
-    {
-      "entity": "wolf",
-      "reason": "Variant-dependent head selection"
-    },
-    {
-      "entity": "zombie_horse",
-      "reason": "Native component groups select loot tables"
-    },
-    {
-      "entity": "zombie_nautilus",
-      "reason": "Unsupported source modifiers"
-    },
-    {
-      "entity": "zombie_villager",
-      "reason": "Variant-dependent head selection"
+      "reason": "No Bedrock entity for Java mob: illusioner"
     }
   ]
 }

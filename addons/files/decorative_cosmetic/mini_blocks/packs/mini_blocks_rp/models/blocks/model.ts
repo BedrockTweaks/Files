@@ -1,38 +1,22 @@
 import type { GeometryDocument, ModelCube } from '@bedrock-core/bedrock-types';
-import textures from '@data/textures.json';
-import { catalog, type Decoration } from '@mini_blocks_bp/lib/catalog';
-import { namespaceFor } from '@mini_blocks_bp/lib/identifiers';
+import textures from '@/data/textures.json';
+import { catalog, type Decoration } from '@/mini_blocks_bp/lib/catalog';
+import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
 const dimensions: Record<string, { width: number; height: number }> = textures;
-const miniBlocksWithOverlay = new Set([
-  'mini_chest',
-  'mini_enchanting_table',
-  'mini_ender_chest',
-  'mini_honey_block',
-  'mini_slime_block',
-]);
 
-function modelVariant(entry: Decoration): string {
+function textureSize(entry: Decoration): string {
   const texture = dimensions[entry.texture];
 
   if (!texture) {
     throw new Error(`Missing texture dimensions: ${entry.id}`);
   }
 
-  let layers = '';
-
-  // The opaque white overlay is unused padding on TinfoilChef's legacy skin.
-  if (entry.id === 'hermit_tinfoilchef') {
-    layers = '_base';
-  } else if (miniBlocksWithOverlay.has(entry.id)) {
-    layers = '_overlay';
-  }
-
-  return `${texture.width}_${texture.height}${layers}`;
+  return `${texture.width}_${texture.height}`;
 }
 
 export const modelKey = (entry: Decoration): string =>
-  `geometry.${namespaceFor(entry.kind)}.head_${modelVariant(entry)}`;
+  `geometry.${namespaceFor(entry.kind)}.head_${textureSize(entry)}`;
 
 // Skin head layers share a layout, with the overlay 32 pixels to the right.
 function headCube(offset: number): ModelCube {
@@ -55,18 +39,13 @@ export function geometry(kind: string): GeometryDocument {
   const sizes = [...new Set(
     catalog
       .filter(entry => entry.kind === kind)
-      .map(modelVariant),
+      .map(textureSize),
   )].sort();
 
   return {
     'format_version': '1.26.40',
     'minecraft:geometry': sizes.map((size) => {
-      const [width, height, layers] = size.split('_');
-      const cubes = [headCube(0)];
-
-      if (layers === 'overlay' || (kind !== 'miniblock' && layers !== 'base')) {
-        cubes.push({ ...headCube(32), inflate: 0.5 });
-      }
+      const [width, height] = size.split('_');
 
       return {
         description: {
@@ -75,26 +54,61 @@ export function geometry(kind: string): GeometryDocument {
           texture_height: Number(height),
         },
         item_display_transforms: {
-          gui: {
-            fit_to_frame: false,
-            rotation: [30, 45, 0],
-            scale: [0.85, 0.85, 0.85],
-            translation: [0, 3, 0],
-          },
-          fixed: { translation: [0, 4, 0] },
-          ground: { scale: [0.5, 0.5, 0.5], translation: [0, 3, 0] },
-          firstperson_righthand: { rotation: [0, 180, 0] },
           thirdperson_righthand: {
-            rotation: [45, 225, 0],
-            scale: [0.5, 0.5, 0.5],
+            rotation: [45, 45, 0],
             translation: [0, 3, 0],
+            scale: [0.5, 0.5, 0.5],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
           },
-          head: { scale: [1.9, 1.9, 1.9], translation: [0, 8, 0] },
+          firstperson_righthand: {
+            rotation: [0, -45, 0],
+            translation: [5.25, 4.5, 0],
+            scale: [0.5, 0.5, 0.5],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+          },
+          firstperson_lefthand: {
+            rotation: [0, -45, 0],
+            translation: [5.25, 4.5, 0],
+            scale: [0.5, 0.5, 0.5],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+          },
+          ground: {
+            rotation: [0, 0, 0],
+            translation: [0, 3, 0],
+            scale: [0.5, 0.5, 0.5],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+          },
+          gui: {
+            rotation: [30, 45, 0],
+            translation: [0, 3, 0],
+            scale: [1, 1, 1],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+            fit_to_frame: false,
+          },
+          head: {
+            rotation: [0, 180, 0],
+            translation: [0, 8, 0],
+            scale: [1.9, 1.9, 1.9],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+          },
+          fixed: {
+            rotation: [0, 180, 0],
+            translation: [0, 4, 0],
+            scale: [1, 1, 1],
+            rotation_pivot: [0, 0, 0],
+            scale_pivot: [0, 0, 0],
+          },
         },
         bones: [{
           name: 'head',
           pivot: [0, 0, 0],
-          cubes,
+          cubes: [headCube(0), { ...headCube(32), inflate: 0.5 }],
         }],
       };
     }),

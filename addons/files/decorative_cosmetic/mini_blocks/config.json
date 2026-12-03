@@ -23,6 +23,30 @@
   "bedrockCore": {
     "formatVersion": "1.0.0",
     "profiles": {
+      "default": {
+        "debug": true,
+        "pretty": {
+          "indent": "tab"
+        },
+        "stages": {
+          "generator": true,
+          "guides": false,
+          "i18n": false,
+          "ui-compiler": false
+        },
+        "export": {
+          "mini_blocks_bp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/dc_mini_blocks",
+          "mini_blocks_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/mini_blocks_rp",
+          "mini_blocks_recipes": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/mini_blocks_recipes_bp",
+          "mob_heads_bp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/mob_heads_bp",
+          "wandering_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/wandering_trades_bp",
+          "hermit_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/hermit_trades_bp",
+          "mob_heads_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/mob_heads_rp",
+          "hermit_heads_bp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/hermit_heads_bp",
+          "hermit_heads_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/hermit_heads_rp",
+          "combined_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/combined_trades_bp"
+        }
+      },
       "build": {
         "debug": false,
         "pretty": false,

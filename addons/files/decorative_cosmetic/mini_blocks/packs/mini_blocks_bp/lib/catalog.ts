@@ -1,7 +1,7 @@
-import entries from '@data/catalog.json';
+import entries from '@/data/catalog.json';
 
-import { namespaceFor } from '@mini_blocks_bp/lib/identifiers';
-export { namespace } from '@mini_blocks_bp/lib/identifiers';
+import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
+export { namespace } from '@/mini_blocks_bp/lib/identifiers';
 
 export const catalog: Decoration[] = entries;
 

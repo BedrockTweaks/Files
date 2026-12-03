@@ -154,6 +154,13 @@
     "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
   },
   {
+    "id": "black_sheep_head",
+    "kind": "mob_head",
+    "name": "Black Sheep Head",
+    "texture": "73b79b7c82e50cbecd72764575a5edb93865a412c4c00df5445ea3ca9ef9a09a",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/black.json"
+  },
+  {
     "id": "black_wolf_head",
     "kind": "mob_head",
     "name": "Black Wolf Head",
@@ -180,6 +187,13 @@
     "name": "Blue Parrot Head",
     "texture": "b94bd3fcf4d46354ede8fef73126dbcab52b301a1c8c23b6cdfc12d612b61bea",
     "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "blue_sheep_head",
+    "kind": "mob_head",
+    "name": "Blue Sheep Head",
+    "texture": "6f4de35da6a3da3956f8e8f9c83be7a5359f15d7e4d783edcd9e0fe93a490f9",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/blue.json"
   },
   {
     "id": "blue_wither_projectile_head",
@@ -243,6 +257,13 @@
     "name": "Brown Rabbit Head",
     "texture": "8e7d22111aae3e8846f8ec45c52483f374591ee5a36c498b4a0600c45c09e7b5",
     "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
+  },
+  {
+    "id": "brown_sheep_head",
+    "kind": "mob_head",
+    "name": "Brown Sheep Head",
+    "texture": "e0b0ed1382eedd5814549c8299245d917668aab38086aedeb9fdb6f3ca7d3372",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/brown.json"
   },
   {
     "id": "brown_trader_llama_head",
@@ -413,6 +434,13 @@
     "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
   },
   {
+    "id": "cyan_sheep_head",
+    "kind": "mob_head",
+    "name": "Cyan Sheep Head",
+    "texture": "5c68e3070ec79694a043cd9ec384cace677e2de62c43263b652435cd466eb3f",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/cyan.json"
+  },
+  {
     "id": "dark_brown_horse_head",
     "kind": "mob_head",
     "name": "Dark Brown Horse Head",
@@ -567,6 +595,13 @@
     "source": "data/more_mob_heads/loot_table/entities/parrot.json"
   },
   {
+    "id": "gray_sheep_head",
+    "kind": "mob_head",
+    "name": "Gray Sheep Head",
+    "texture": "c2d25479e165eb7703bb100c55d16b07db8c5fd93a73e525b3de91e075040883",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/gray.json"
+  },
+  {
     "id": "gray_trader_llama_head",
     "kind": "mob_head",
     "name": "Gray Trader Llama Head",
@@ -579,6 +614,13 @@
     "name": "Green Parrot Head",
     "texture": "6a1dc33115232f800825cac9e3d9ed03fc18ae553c25b8059513000c59e354fe",
     "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "green_sheep_head",
+    "kind": "mob_head",
+    "name": "Green Sheep Head",
+    "texture": "e8c9cf605efd07d38332aefdba45bdd9fe04b4702910b0a30746c6fc9a219604",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/green.json"
   },
   {
     "id": "guardian_head",
@@ -826,6 +868,13 @@
     "source": "data/more_mob_heads/loot_table/entities/iron_golem.json"
   },
   {
+    "id": "jeb_sheep_head",
+    "kind": "mob_head",
+    "name": "jeb_ Sheep Head",
+    "texture": "cebf1b6761829d803eb47ef0e6edab255d2498614aace1c7c027470fb9bb6eb7",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/jeb_.json"
+  },
+  {
     "id": "jellie_cat_head",
     "kind": "mob_head",
     "name": "Jellie Cat Head",
@@ -861,11 +910,39 @@
     "source": "data/more_mob_heads/loot_table/entities/parrot.json"
   },
   {
+    "id": "light_blue_sheep_head",
+    "kind": "mob_head",
+    "name": "Light Blue Sheep Head",
+    "texture": "6cdec6db1222b1bf7b72d30a3dd6c2bc0441f05a645d33de575046b944106ffa",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/light_blue.json"
+  },
+  {
+    "id": "light_gray_sheep_head",
+    "kind": "mob_head",
+    "name": "Light Gray Sheep Head",
+    "texture": "122030a40d9a9b92458f7f6a4f78d18d494fc4e8711f39b575b2ef8cbcbeaa6d",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/light_gray.json"
+  },
+  {
+    "id": "lime_sheep_head",
+    "kind": "mob_head",
+    "name": "Lime Sheep Head",
+    "texture": "3f09cfb38c22173463a0efedfd7f3f3762eed25936ae0061ff3c1e95dc0dc20c",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/lime.json"
+  },
+  {
     "id": "lucy_axolotl_head",
     "kind": "mob_head",
     "name": "Lucy Axolotl Head",
     "texture": "667e15eab73064b6680d1db98ba445ed0914ba35a799997c0da2b03ffc3a8826",
     "source": "data/more_mob_heads/loot_table/entities/axolotl.json"
+  },
+  {
+    "id": "magenta_sheep_head",
+    "kind": "mob_head",
+    "name": "Magenta Sheep Head",
+    "texture": "6246a7bf9c8f6987753ed625ece0318bdaf7e8e4c049d695762811de7158df27",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/magenta.json"
   },
   {
     "id": "magma_cube_head",
@@ -2373,6 +2450,13 @@
     "source": "data/more_mob_heads/loot_table/entities/ocelot.json"
   },
   {
+    "id": "orange_sheep_head",
+    "kind": "mob_head",
+    "name": "Orange Sheep Head",
+    "texture": "b059342474b6265cfc3eaeebff80ecaa05d10f74097423507f3abbd540f07678",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/orange.json"
+  },
+  {
     "id": "oxidized_copper_golem_head",
     "kind": "mob_head",
     "name": "Oxidized Copper Golem Head",
@@ -2429,6 +2513,13 @@
     "source": "data/more_mob_heads/loot_table/entities/pillager.json"
   },
   {
+    "id": "pink_sheep_head",
+    "kind": "mob_head",
+    "name": "Pink Sheep Head",
+    "texture": "eae83b013c309a58418a5d9c4c82eae5550ef426aad8f913cd5988a358c188fe",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/pink.json"
+  },
+  {
     "id": "playful_panda_head",
     "kind": "mob_head",
     "name": "Playful Panda Head",
@@ -2457,6 +2548,13 @@
     "source": "data/more_mob_heads/loot_table/entities/pufferfish.json"
   },
   {
+    "id": "purple_sheep_head",
+    "kind": "mob_head",
+    "name": "Purple Sheep Head",
+    "texture": "e45fe10ec46275753735ee0f3d5857bf95ac5bed3056b44b2a722e6e84b66ce9",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/purple.json"
+  },
+  {
     "id": "ragdoll_cat_head",
     "kind": "mob_head",
     "name": "Ragdoll Cat Head",
@@ -2483,6 +2581,13 @@
     "name": "Red Parrot Head",
     "texture": "40a3d47f54e71a58bf8f57c5253fb2d213f4f55bb7934a19104bfb94edc76eaa",
     "source": "data/more_mob_heads/loot_table/entities/parrot.json"
+  },
+  {
+    "id": "red_sheep_head",
+    "kind": "mob_head",
+    "name": "Red Sheep Head",
+    "texture": "aba8e6c9898181f0160d0f50ffa954e6d5cb27951d66e610ba72c8ca12ebba94",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/red.json"
   },
   {
     "id": "rusty_wolf_head",
@@ -2835,6 +2940,13 @@
     "source": "data/more_mob_heads/loot_table/entities/rabbit.json"
   },
   {
+    "id": "white_sheep_head",
+    "kind": "mob_head",
+    "name": "White Sheep Head",
+    "texture": "6dfe7cc46d749b153261c1dc11abbf2a3108ea1ba0b2650280eed1592dcfc75b",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/white.json"
+  },
+  {
     "id": "white_trader_llama_head",
     "kind": "mob_head",
     "name": "White Trader Llama Head",
@@ -2882,6 +2994,13 @@
     "name": "Worried Panda Head",
     "texture": "fb86fd1bf8cbce23bc08fb90691717611addc85ab823b7714aec98a5660eff15",
     "source": "data/more_mob_heads/loot_table/entities/panda.json"
+  },
+  {
+    "id": "yellow_sheep_head",
+    "kind": "mob_head",
+    "name": "Yellow Sheep Head",
+    "texture": "f61c01aa65dfd6a6120b9d07936aa6edf2c56e2d972c2b569c178c308b0f66e7",
+    "source": "data/more_mob_heads/loot_table/entities/sheep/yellow.json"
   },
   {
     "id": "zoglin_head",

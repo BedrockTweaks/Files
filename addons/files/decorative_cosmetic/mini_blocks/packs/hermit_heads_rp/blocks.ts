@@ -1,3 +1,3 @@
-import { resourceBlocks } from '@mini_blocks_rp/blocks';
+import { resourceBlocks } from '@/mini_blocks_rp/blocks';
 
 export default resourceBlocks('hermit');

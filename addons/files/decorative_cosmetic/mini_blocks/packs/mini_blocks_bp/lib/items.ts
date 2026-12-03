@@ -1,4 +1,4 @@
-import aliases from '@data/bedrock-items.json';
+import aliases from '@/data/bedrock-items.json';
 
 const itemAliases: Record<string, string> = aliases;
 

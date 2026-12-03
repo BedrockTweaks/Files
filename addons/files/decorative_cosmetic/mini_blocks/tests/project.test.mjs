@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFile, readdir } from 'node:fs/promises';
+import { glob, readFile, readdir } from 'node:fs/promises';
 import path from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { MinecraftItemTypes } from '@minecraft/vanilla-data';
-import { translateConditions, translateDrop } from '../tools/prepare-loot.ts';
+import { MinecraftEntityTypes, MinecraftItemTypes } from '@minecraft/vanilla-data';
+import ts from 'typescript';
+import { translateDrop } from '../tools/prepare-loot.ts';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = async file => JSON.parse(await readFile(path.join(root, file), 'utf8'));
@@ -18,9 +19,6 @@ const namespaces = { miniblock: 'bt_dc_mini_blocks', mob_head: 'bt_dc_mob_heads'
 
 test('each catalog is owned only by its content pack and resource pack', async () => {
   const textures = await read('data/textures.json');
-  const miniBlocksWithOverlay = new Set([
-    'mini_chest', 'mini_enchanting_table', 'mini_ender_chest', 'mini_honey_block', 'mini_slime_block',
-  ]);
   const customGroups = {
     miniblock: {
       name: `${namespaces.miniblock}:itemGroup.name.mini_blocks`,
@@ -59,19 +57,15 @@ test('each catalog is owned only by its content pack and resource pack', async (
     const models = new Map(geometries.map(model => [model.description.identifier, model]));
     for (const model of models.values()) {
       assert.equal(model.bones.length, 1);
-      const hasOverlay = model.description.identifier.endsWith('_overlay')
-        || (kind !== 'miniblock' && !model.description.identifier.endsWith('_base'));
-      assert.equal(model.bones[0].cubes.length, hasOverlay ? 2 : 1);
+      assert.equal(model.bones[0].cubes.length, 2);
       const [cube, overlay] = model.bones[0].cubes;
       assert.deepEqual(cube.size, [8, 8, 8]);
       assert.deepEqual(Object.keys(cube.uv).sort(), ['down', 'east', 'north', 'south', 'up', 'west']);
-      if (hasOverlay) {
-        assert.deepEqual(overlay.origin, cube.origin);
-        assert.deepEqual(overlay.size, cube.size);
-        assert.equal(overlay.inflate, 0.5);
-        for (const [face, { uv: [x, y], uv_size }] of Object.entries(cube.uv)) {
-          assert.deepEqual(overlay.uv[face], { uv: [x + 32, y], uv_size });
-        }
+      assert.deepEqual(overlay.origin, cube.origin);
+      assert.deepEqual(overlay.size, cube.size);
+      assert.equal(overlay.inflate, 0.5);
+      for (const [face, { uv: [x, y], uv_size }] of Object.entries(cube.uv)) {
+        assert.deepEqual(overlay.uv[face], { uv: [x + 32, y], uv_size });
       }
       assert.deepEqual(model.item_display_transforms.gui, {
         fit_to_frame: false,
@@ -79,7 +73,11 @@ test('each catalog is owned only by its content pack and resource pack', async (
         scale: [0.85, 0.85, 0.85],
         translation: [0, 3, 0],
       });
-      assert.ok(model.item_display_transforms.head);
+      assert.deepEqual(model.item_display_transforms.head, {
+        rotation: [0, 180, 0],
+        scale: [1.9, 1.9, 1.9],
+        translation: [0, 8, 0],
+      });
     }
     for (const entry of entries) {
       const { 'minecraft:block': block } = await read(`${library(behavior)}/blocks/${entry.id}.json`);
@@ -105,23 +103,42 @@ test('each catalog is owned only by its content pack and resource pack', async (
       assert.equal(item.components['minecraft:max_stack_size'], 64);
       const geometry = block.components['minecraft:geometry'];
       const { width, height } = textures[entry.texture];
-      const variant = entry.id === 'hermit_tinfoilchef'
-        ? '_base'
-        : miniBlocksWithOverlay.has(entry.id) ? '_overlay' : '';
-      assert.equal(geometry.identifier, `geometry.${namespaces[kind]}.head_${width}_${height}${variant}`);
+      assert.equal(geometry.identifier, `geometry.${namespaces[kind]}.head_${width}_${height}`);
       assert.deepEqual(geometry.n_way_visual_rotation, { y: 'minecraft:sixteen_way_rotation' });
       assert.deepEqual(block.description.traits['minecraft:placement_direction'], {
         enabled_states: ['minecraft:sixteen_way_rotation'],
         y_rotation_offset: 180,
       });
+      assert.deepEqual(block.components['minecraft:connection_rule'], {
+        accepts_connections_from: 'none',
+      });
+      assert.deepEqual(block.components['minecraft:precipitation_interactions'], {
+        precipitation_behavior: 'none',
+      });
+      assert.equal(block.components['minecraft:placement_filter'], undefined);
       assert.equal(block.components['minecraft:loot'], undefined);
+      assert.deepEqual(block.components['minecraft:destructible_by_explosion'], {
+        explosion_resistance: 5,
+      });
       assert.deepEqual(block.components['minecraft:destructible_by_mining'], { seconds_to_destroy: 1 });
+      assert.deepEqual(block.components['minecraft:destruction_particles'], {
+        particle_count: 48,
+        texture: 'soul_sand',
+      });
+      assert.deepEqual(block.components['minecraft:movable'], { movement_type: 'popped' });
+      assert.deepEqual(block.components['minecraft:liquid_detection'], {
+        detection_rules: [{
+          liquid_type: 'water',
+          can_contain_liquid: true,
+          on_liquid_touches: 'popped',
+        }],
+      });
+      assert.deepEqual(block.components['minecraft:sound'], { sound: 'stone' });
       assert.ok(models.has(geometry.identifier));
       const texturePath = `textures/${kind}/${entry.id}`;
       assert.deepEqual(atlas.texture_data[`${namespaces[kind]}.${entry.id}`].textures, [texturePath]);
       const bytes = await readFile(path.join(root, library(resources), `${texturePath}.png`));
       assert.equal(createHash('sha256').update(bytes).digest('hex'), textures[entry.texture].sha256);
-      assert.deepEqual(block.components['minecraft:destruction_particles'], { texture: 'soul_sand' });
     }
   }
 });
@@ -155,23 +172,154 @@ test('manifests declare pack dependencies and the catalog declares the trader co
   );
 });
 
-test('native loot and entity overrides preserve their source snapshots', async () => {
-  const rules = await read('data/mob-drops.json');
-  for (const rule of rules) {
-    const output = await read(`${library('mob_heads_bp')}/${rule.path}`);
-    const { pools: expectedPools = [], ...rest } = native[rule.basePath ?? rule.path];
-    assert.deepEqual(output, { ...rest, pools: [...expectedPools, rule.pool] });
-    assert.ok(rule.pool.entries.every(entry => entry.name.startsWith('bt_dc_mob_heads:')));
-    if (rule.entityFile) {
-      const entity = await read(`${library('mob_heads_bp')}/${rule.entityFile}`);
-      const expected = structuredClone(native[rule.entityFile]);
-      expected['minecraft:entity'].components['minecraft:loot'] = { table: rule.path };
-      assert.deepEqual(entity, expected);
+test('the published head modifiers preserve the Vanilla Tweaks pools, weights and chances', async () => {
+  const upstream = await read('data/upstream/mob-loot.java.json');
+  const nested = await read('data/upstream/mob-loot-tables.java.json');
+  const prepared = await read('data/mob-drop-modifiers.json');
+  const coverage = await read('data/drop-coverage.json');
+  const directory = path.join(root, library('mob_heads_bp'));
+  const manifest = await read(`${library('mob_heads_bp')}/manifest.json`);
+  const entry = manifest.modules.find(module => module.type === 'script').entry;
+  const script = await readFile(path.join(directory, entry), 'utf8');
+
+  // Builder publishes the pack's loot as a JSON string in its script entry point.
+  const syntax = ts.createSourceFile(entry, script, ts.ScriptTarget.Latest);
+  function publishedModifiers(node) {
+    if (ts.isStringLiteral(node) && node.text.startsWith('{')
+      && node.text.includes('"modifiers"') && node.text.includes('"bt_dc_mob_heads:')) {
+      return JSON.parse(node.text).modifiers;
+    }
+    return ts.forEachChild(node, publishedModifiers);
+  }
+  const modifiers = publishedModifiers(syntax);
+  assert.ok(Array.isArray(modifiers), 'Missing published head modifiers');
+
+  const byId = new Map(modifiers.map(modifier => [modifier.id, modifier]));
+  assert.equal(byId.size, modifiers.length);
+  assert.deepEqual([...byId.keys()].sort(), coverage.implemented.map(mob => `${namespaces.mob_head}:${mob}`).sort());
+  assert.deepEqual(prepared.map(rule => rule.entity).sort(), [...coverage.implemented].sort());
+  assert.deepEqual([...coverage.implemented, ...coverage.pending.map(rule => rule.entity)].sort(), Object.keys(upstream).sort());
+
+  const entities = new Set(Object.values(MinecraftEntityTypes));
+  const aliases = { villager: 'villager_v2', zombie_villager: 'zombie_villager_v2', evoker: 'evocation_illager', tropical_fish: 'tropicalfish', zombified_piglin: 'zombie_pigman' };
+  const flatten = check => !check ? [] : check.type.endsWith('all_of') ? check.terms.flatMap(flatten) : [check];
+  for (const rule of prepared) {
+    const source = upstream[rule.entity];
+    const shipped = byId.get(`${namespaces.mob_head}:${rule.entity}`);
+    assert.deepEqual(rule, translateDrop(rule.entity, source, catalog, nested), rule.entity);
+    assert.deepEqual(shipped.target, { source: 'entity_death', entity: `minecraft:${aliases[rule.entity] ?? rule.entity}` });
+    assert.ok(entities.has(shipped.target.entity), rule.entity);
+    assert.deepEqual(shipped.pools, rule.pools);
+    assert.equal(shipped.pools.length, source.pools.length, rule.entity);
+    for (const [i, pool] of shipped.pools.entries()) {
+      const expected = source.pools[i];
+      assert.equal(pool.rolls, expected.rolls);
+      const checks = flatten(expected.condition);
+      assert.equal(pool.conditions.length, checks.length + Number(!!expected.modifier?.length));
+      for (const check of checks) {
+        switch (check.type.replace('minecraft:', '')) {
+          case 'killed_by_player':
+            assert.ok(pool.conditions.some(item => item.condition === 'killed_by_player'));
+            break;
+          case 'random_chance':
+            assert.ok(pool.conditions.some(item => item.condition === 'random_chance' && item.chance === check.chance));
+            break;
+          case 'entity_properties':
+            assert.equal(rule.entity, 'creeper');
+            assert.deepEqual(check.predicate, { nbt: '{powered:1b}' });
+            assert.ok(pool.conditions.some(item => item.condition === 'core:has_component'
+              && item.target === 'this' && item.component === 'minecraft:is_charged'));
+            break;
+          case 'random_chance_with_enchanted_bonus': {
+            const bonus = pool.conditions.find(item => item.condition === 'core:table_bonus');
+            assert.equal(bonus.enchantment, check.enchantment);
+            assert.equal(bonus.chances.length, 4);
+            for (const [level, chance] of bonus.chances.entries()) {
+              const { base, per_level_above_first: step } = check.enchanted_chance;
+              const probability = level ? base + (level - 1) * step : check.unenchanted_chance;
+              assert.ok(Math.abs(chance - Math.min(1, Math.max(0, probability))) < 1e-12, `${rule.entity} Looting ${level}`);
+            }
+            break;
+          }
+          default:
+            assert.fail(`Unverified source condition ${check.type}`);
+        }
+      }
+      assert.equal(pool.entries.length, expected.entries.length);
+      function verifyEntry(item, source) {
+        const type = source.type.replace('minecraft:', '');
+        if (type === 'alternatives' || type === 'group') {
+          assert.equal(item.type, `core:${type}`);
+          assert.equal(item.children.length, source.children.length);
+          for (const [i, child] of source.children.entries()) verifyEntry(item.children[i], child);
+          return;
+        }
+        let leaf = source;
+        if (type === 'loot_table') {
+          const nestedPool = nested[source.value].pools[0];
+          leaf = nestedPool.entries[0];
+          const subchance = flatten(nestedPool.condition).find(check => check.type.endsWith('random_chance_with_enchanted_bonus'));
+          const discard = item.functions[0];
+          assert.equal(discard.function, 'core:discard');
+          const bonus = discard.conditions[0].term.terms.find(check => check.condition === 'core:table_bonus');
+          assert.equal(bonus.chances[0], subchance.unenchanted_chance);
+        }
+        assert.equal(item.type, 'item');
+        assert.equal(item.weight, source.weight ?? 1);
+        const replacements = (item.functions ?? []).filter(fn => fn.function === 'core:set_item');
+        const choices = item.name === 'minecraft:player_head' ? [] : [item.name];
+        choices.push(...replacements.map(fn => fn.item));
+        assert.equal(choices.length, leaf.modifier.length);
+        for (const [i, modifier] of leaf.modifier.entries()) {
+          const head = catalog.find(entry => entry.kind === 'mob_head' && `${namespaces.mob_head}:${entry.id}` === choices[i]);
+          const components = modifier.components;
+          const skin = components['minecraft:profile'].properties.find(property => property.name === 'textures');
+          const url = JSON.parse(Buffer.from(skin.value, 'base64').toString('utf8')).textures.SKIN.url;
+          assert.equal(head.name, components['minecraft:item_name']);
+          assert.equal(head.texture, new URL(url).pathname.split('/').at(-1));
+        }
+      }
+      for (const [j, item] of pool.entries.entries()) verifyEntry(item, expected.entries[j]);
     }
   }
-  assert.throws(() => translateConditions({ type: 'entity_properties' }), /requires Bedrock mapping/);
-  const upstream = await read('data/upstream/mob-loot.java.json');
-  assert.throws(() => translateDrop(upstream.cat, catalog), /Variant-dependent/);
+  for (const mob of ['allay', 'creeper', 'elder_guardian', 'evoker', 'slime', 'strider', 'vex', 'wither']) {
+    assert.ok(byId.has(`${namespaces.mob_head}:${mob}`), mob);
+  }
+  for await (const file of glob('entities/**/*.json', { cwd: directory })) {
+    const entity = JSON.parse(await readFile(path.join(directory, file), 'utf8'));
+    assert.ok(!entity['minecraft:entity'].description.identifier.startsWith('minecraft:'), file);
+  }
+  assert.deepEqual(await Array.fromAsync(glob('loot_tables/mob_drops/*.json', { cwd: directory })), []);
+});
+
+test('variant branches retain exact names, phenotype IDs and the original site of each roll', async () => {
+  const rules = await read('data/mob-drop-modifiers.json');
+  const pool = entity => rules.find(rule => rule.entity === entity).pools[0];
+  const [goat, screaming] = pool('goat').entries[0].children;
+  assert.deepEqual(goat.conditions.map(check => check.condition), ['core:entity_component_value', 'core:table_bonus']);
+  assert.deepEqual(goat.conditions[1].chances, [0.01, 0.011, 0.012, 0.013]);
+  assert.deepEqual(screaming.conditions[1].chances, [1, 1, 1, 1]);
+  const panda = pool('panda').entries[0];
+  assert.equal(panda.conditions[1].chances[0], 0.27);
+  assert.deepEqual(panda.children.map(c => c.conditions?.[0].value), [6, 1, 3, 2, 4, 5, undefined]);
+  assert.equal(pool('villager').entries[0].children[0].conditions[0].value, 8);
+  assert.deepEqual(pool('zombie_nautilus').entries[0].functions.map(fn => fn.conditions[0].value), ['default', 'coral']);
+  assert.deepEqual(pool('chicken').entries[0].functions.map(fn => fn.conditions[0].value), ['temperate', 'cold', 'warm']);
+  assert.deepEqual(pool('rabbit').conditions[1], { condition: 'core:entity_name', target: 'this', name: 'Toast' });
+  assert.equal(pool('sheep').conditions[1].name, 'jeb_');
+  assert.equal(Object.keys(await read('data/upstream/mob-loot-tables.java.json')).length, 17);
+});
+
+test('unsupported head rules stay pending as complete tables', async () => {
+  const source = await read('data/upstream/mob-loot.java.json');
+  const { pending } = await read('data/drop-coverage.json');
+  for (const { entity, reason } of pending) {
+    assert.throws(() => translateDrop(entity, source[entity], catalog), { message: reason });
+  }
+  assert.deepEqual(pending.map(rule => rule.entity), ['illusioner']);
+  const conditional = structuredClone(source.allay);
+  conditional.pools[0].entries[0].modifier[0].condition = { type: 'entity_properties' };
+  assert.throws(() => translateDrop('allay', conditional, catalog), /requires a Bedrock mapping/);
 });
 
 test('recipes and trades reference valid Bedrock inputs and their owning outputs', async () => {

@@ -1,5 +1,5 @@
 import type { BlockTexturesDocument } from '@bedrock-core/bedrock-types';
-import { catalog, identifier } from '@mini_blocks_bp/lib/catalog';
+import { catalog, identifier } from '@/mini_blocks_bp/lib/catalog';
 
 export function resourceBlocks(kind: string): BlockTexturesDocument {
   return {

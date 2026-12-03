@@ -10,6 +10,7 @@
     "moduleResolution": "bundler",
     "noEmit": true,
     "allowImportingTsExtensions": true,
+    "allowArbitraryExtensions": true,
     "esModuleInterop": true,
     "forceConsistentCasingInFileNames": true,
     "skipLibCheck": true,
@@ -22,37 +23,37 @@
     "resolveJsonModule": true,
     "rootDir": ".",
     "paths": {
-      "@data/*": [
+      "@/data/*": [
         "./data/*"
       ],
-      "@mini_blocks_bp/*": [
+      "@/mini_blocks_bp/*": [
         "./packs/mini_blocks_bp/*"
       ],
-      "@mini_blocks_rp/*": [
+      "@/mini_blocks_rp/*": [
         "./packs/mini_blocks_rp/*"
       ],
-      "@mini_blocks_recipes/*": [
+      "@/mini_blocks_recipes/*": [
         "./packs/mini_blocks_recipes/*"
       ],
-      "@mob_heads_bp/*": [
+      "@/mob_heads_bp/*": [
         "./packs/mob_heads_bp/*"
       ],
-      "@wandering_trades/*": [
+      "@/wandering_trades/*": [
         "./packs/wandering_trades/*"
       ],
-      "@hermit_trades/*": [
+      "@/hermit_trades/*": [
         "./packs/hermit_trades/*"
       ],
-      "@mob_heads_rp/*": [
+      "@/mob_heads_rp/*": [
         "./packs/mob_heads_rp/*"
       ],
-      "@hermit_heads_bp/*": [
+      "@/hermit_heads_bp/*": [
         "./packs/hermit_heads_bp/*"
       ],
-      "@hermit_heads_rp/*": [
+      "@/hermit_heads_rp/*": [
         "./packs/hermit_heads_rp/*"
       ],
-      "@combined_trades/*": [
+      "@/combined_trades/*": [
         "./packs/combined_trades/*"
       ]
     }

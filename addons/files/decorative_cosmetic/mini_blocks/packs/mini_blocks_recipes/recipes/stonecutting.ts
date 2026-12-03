@@ -1,8 +1,8 @@
 import type { ShapelessRecipeDocument } from '@bedrock-core/bedrock-types';
 import type { ManyTemplate } from '@bedrock-core/builder-generator/templates';
-import crafting from '@data/crafting.json';
-import { namespace } from '@mini_blocks_bp/lib/identifiers';
-import { bedrockItem } from '@mini_blocks_bp/lib/items';
+import crafting from '@/data/crafting.json';
+import { namespace } from '@/mini_blocks_bp/lib/identifiers';
+import { bedrockItem } from '@/mini_blocks_bp/lib/items';
 
 export function recipe(entry: (typeof crafting)[number]): ShapelessRecipeDocument {
   return {

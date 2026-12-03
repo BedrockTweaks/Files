@@ -1,6 +1,6 @@
 import type { TerrainTexturesDocument } from '@bedrock-core/bedrock-types';
-import { catalog, type Decoration } from '@mini_blocks_bp/lib/catalog';
-import { namespaceFor } from '@mini_blocks_bp/lib/identifiers';
+import { catalog, type Decoration } from '@/mini_blocks_bp/lib/catalog';
+import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
 export const textureKey = (entry: Decoration): string =>
   namespaceFor(entry.kind) + '.' + entry.id;

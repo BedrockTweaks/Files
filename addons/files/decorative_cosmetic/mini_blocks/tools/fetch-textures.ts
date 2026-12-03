@@ -2,6 +2,7 @@ import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { argv } from 'node:process';
 import catalog from '../data/catalog.json' with { type: 'json' };
 
 interface TextureRecord {
@@ -53,11 +54,20 @@ const owners = new Map([
   ['mob_head', 'mob_heads_rp'],
   ['hermit', 'hermit_heads_rp'],
 ]);
+const kind = argv[2];
+
+if (kind && !owners.has(kind)) {
+  throw new Error(`Unknown catalog kind: ${kind}`);
+}
 
 // Entries can share one source hash while keeping filenames based on catalog IDs.
 const destinations = new Map<string, Set<string>>();
 
 for (const entry of catalog) {
+  if (kind && entry.kind !== kind) {
+    continue;
+  }
+
   const owner = owners.get(entry.kind);
 
   if (!owner) {
@@ -66,18 +76,30 @@ for (const entry of catalog) {
 
   const files = destinations.get(entry.texture) ?? new Set<string>();
 
-  files.add(join(root, 'packs', owner, 'textures', entry.kind, `${entry.id}.png`));
+  files.add(
+    join(root, 'packs', owner, 'textures', entry.kind, `${entry.id}.png`),
+  );
   destinations.set(entry.texture, files);
 }
 
 // Check texture bytes against previous checksum pins before writing copies.
 const storedRecords = (await readIfExists(texturesPath))?.toString('utf8');
-const previous: Record<string, TextureRecord | undefined> = storedRecords === undefined
-  ? {}
-  : JSON.parse(storedRecords);
-const knownChecksums = new Set(Object.values(previous).map(record => record?.sha256));
+const previous: Record<string, TextureRecord | undefined>
+  = storedRecords === undefined ? {} : JSON.parse(storedRecords);
+const knownChecksums = new Set(
+  Object.values(previous).map(record => record?.sha256),
+);
 const pending = [...destinations].sort(([a], [b]) => a.localeCompare(b));
 const records = new Map<string, TextureRecord>();
+
+if (kind) {
+  for (const [hash, record] of Object.entries(previous)) {
+    if (record && !destinations.has(hash)) {
+      records.set(hash, record);
+    }
+  }
+}
+
 let completed = 0;
 
 async function worker(): Promise<void> {
