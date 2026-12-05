@@ -6,19 +6,49 @@ import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { MinecraftEntityTypes, MinecraftItemTypes } from '@minecraft/vanilla-data';
 import ts from 'typescript';
-import { translateDrop } from '../tools/prepare-loot.ts';
+import { bedrockItem } from '../tools/bedrock-items.ts';
+import { compileHeadDrops, translateDrop } from '../tools/loot/head-drops.ts';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = async file => JSON.parse(await readFile(path.join(root, file), 'utf8'));
 const catalog = await read('data/catalog.json');
+const coverage = await read('data/drop-coverage.json');
 const { bedrockCore } = await read('config.json');
 const packs = bedrockCore.profiles.build.export;
-const native = await read('data/vanilla.json');
+const { table: vanilla } = await read('data/upstream/wandering-trader.json');
+const source = await read('data/upstream/vanilla-tweaks.json');
+const { entities: upstream, referencedTables: nested } = source.loot;
+const entities = new Set(Object.values(MinecraftEntityTypes));
+const sourceById = new Map(source.catalog.entries.map(entry => [entry.id, entry]));
+const prepared = catalog.flatMap(({ id, loot }) => (loot ?? []).map(modifier => ({
+  entity: modifier.id.split(':')[1],
+  target: modifier.target.entity,
+  itemId: id,
+  pools: modifier.pools,
+})));
 const library = id => packs[id];
 const namespaces = { miniblock: 'bt_dc_mini_blocks', mob_head: 'bt_dc_mob_heads', hermit: 'bt_dc_hermit_heads' };
 
+test('the prepared catalog contains only pack inputs for each source entry', async () => {
+  const textures = await read('data/upstream/textures.json');
+  assert.deepEqual(catalog.map(entry => entry.id), [...sourceById.keys()]);
+  for (const entry of catalog) {
+    const { id, kind, name, textureSize, recipe, offers, loot, ...metadata } = entry;
+    const source = sourceById.get(id);
+    const { width, height } = textures[source.texture];
+
+    assert.deepEqual(metadata, {});
+    assert.equal(kind, source.kind);
+    assert.equal(name, source.name);
+    assert.deepEqual(textureSize, width === 64 && height === 64 ? undefined : { width, height });
+    assert.equal(Boolean(recipe), Boolean(source.recipe));
+    assert.equal(Boolean(offers), Boolean(source.offers));
+    if (loot) assert.equal(kind, 'mob_head');
+  }
+});
+
 test('each catalog is owned only by its content pack and resource pack', async () => {
-  const textures = await read('data/textures.json');
+  const textures = await read('data/upstream/textures.json');
   const customGroups = {
     miniblock: {
       name: `${namespaces.miniblock}:itemGroup.name.mini_blocks`,
@@ -102,7 +132,7 @@ test('each catalog is owned only by its content pack and resource pack', async (
       });
       assert.equal(item.components['minecraft:max_stack_size'], 64);
       const geometry = block.components['minecraft:geometry'];
-      const { width, height } = textures[entry.texture];
+      const { width, height } = entry.textureSize ?? { width: 64, height: 64 };
       assert.equal(geometry.identifier, `geometry.${namespaces[kind]}.head_${width}_${height}`);
       assert.deepEqual(geometry.n_way_visual_rotation, { y: 'minecraft:sixteen_way_rotation' });
       assert.deepEqual(block.description.traits['minecraft:placement_direction'], {
@@ -138,7 +168,7 @@ test('each catalog is owned only by its content pack and resource pack', async (
       const texturePath = `textures/${kind}/${entry.id}`;
       assert.deepEqual(atlas.texture_data[`${namespaces[kind]}.${entry.id}`].textures, [texturePath]);
       const bytes = await readFile(path.join(root, library(resources), `${texturePath}.png`));
-      assert.equal(createHash('sha256').update(bytes).digest('hex'), textures[entry.texture].sha256);
+      assert.equal(createHash('sha256').update(bytes).digest('hex'), textures[sourceById.get(entry.id).texture].sha256);
     }
   }
 });
@@ -173,10 +203,10 @@ test('manifests declare pack dependencies and the catalog declares the trader co
 });
 
 test('the published head modifiers preserve the Vanilla Tweaks pools, weights and chances', async () => {
-  const upstream = await read('data/upstream/mob-loot.java.json');
-  const nested = await read('data/upstream/mob-loot-tables.java.json');
-  const prepared = await read('data/mob-drop-modifiers.json');
-  const coverage = await read('data/drop-coverage.json');
+  const regenerated = compileHeadDrops(source.loot, source.catalog.entries, entities);
+  const byEntity = (a, b) => a.entity.localeCompare(b.entity);
+  assert.deepEqual(prepared.toSorted(byEntity), regenerated.modifiers.toSorted(byEntity));
+  assert.deepEqual(coverage, regenerated.coverage);
   const directory = path.join(root, library('mob_heads_bp'));
   const manifest = await read(`${library('mob_heads_bp')}/manifest.json`);
   const entry = manifest.modules.find(module => module.type === 'script').entry;
@@ -200,13 +230,11 @@ test('the published head modifiers preserve the Vanilla Tweaks pools, weights an
   assert.deepEqual(prepared.map(rule => rule.entity).sort(), [...coverage.implemented].sort());
   assert.deepEqual([...coverage.implemented, ...coverage.pending.map(rule => rule.entity)].sort(), Object.keys(upstream).sort());
 
-  const entities = new Set(Object.values(MinecraftEntityTypes));
   const aliases = { villager: 'villager_v2', zombie_villager: 'zombie_villager_v2', evoker: 'evocation_illager', tropical_fish: 'tropicalfish', zombified_piglin: 'zombie_pigman' };
   const flatten = check => !check ? [] : check.type.endsWith('all_of') ? check.terms.flatMap(flatten) : [check];
   for (const rule of prepared) {
     const source = upstream[rule.entity];
     const shipped = byId.get(`${namespaces.mob_head}:${rule.entity}`);
-    assert.deepEqual(rule, translateDrop(rule.entity, source, catalog, nested), rule.entity);
     assert.deepEqual(shipped.target, { source: 'entity_death', entity: `minecraft:${aliases[rule.entity] ?? rule.entity}` });
     assert.ok(entities.has(shipped.target.entity), rule.entity);
     assert.deepEqual(shipped.pools, rule.pools);
@@ -276,7 +304,7 @@ test('the published head modifiers preserve the Vanilla Tweaks pools, weights an
           const skin = components['minecraft:profile'].properties.find(property => property.name === 'textures');
           const url = JSON.parse(Buffer.from(skin.value, 'base64').toString('utf8')).textures.SKIN.url;
           assert.equal(head.name, components['minecraft:item_name']);
-          assert.equal(head.texture, new URL(url).pathname.split('/').at(-1));
+          assert.equal(sourceById.get(head.id).texture, new URL(url).pathname.split('/').at(-1));
         }
       }
       for (const [j, item] of pool.entries.entries()) verifyEntry(item, expected.entries[j]);
@@ -292,9 +320,8 @@ test('the published head modifiers preserve the Vanilla Tweaks pools, weights an
   assert.deepEqual(await Array.fromAsync(glob('loot_tables/mob_drops/*.json', { cwd: directory })), []);
 });
 
-test('variant branches retain exact names, phenotype IDs and the original site of each roll', async () => {
-  const rules = await read('data/mob-drop-modifiers.json');
-  const pool = entity => rules.find(rule => rule.entity === entity).pools[0];
+test('variant branches retain exact names, phenotype IDs and the original site of each roll', () => {
+  const pool = entity => prepared.find(rule => rule.entity === entity).pools[0];
   const [goat, screaming] = pool('goat').entries[0].children;
   assert.deepEqual(goat.conditions.map(check => check.condition), ['core:entity_component_value', 'core:table_bonus']);
   assert.deepEqual(goat.conditions[1].chances, [0.01, 0.011, 0.012, 0.013]);
@@ -307,49 +334,61 @@ test('variant branches retain exact names, phenotype IDs and the original site o
   assert.deepEqual(pool('chicken').entries[0].functions.map(fn => fn.conditions[0].value), ['temperate', 'cold', 'warm']);
   assert.deepEqual(pool('rabbit').conditions[1], { condition: 'core:entity_name', target: 'this', name: 'Toast' });
   assert.equal(pool('sheep').conditions[1].name, 'jeb_');
-  assert.equal(Object.keys(await read('data/upstream/mob-loot-tables.java.json')).length, 17);
+  assert.equal(Object.keys(nested).length, 17);
 });
 
-test('unsupported head rules stay pending as complete tables', async () => {
-  const source = await read('data/upstream/mob-loot.java.json');
-  const { pending } = await read('data/drop-coverage.json');
+test('unsupported head rules stay pending as complete tables', () => {
+  const { pending } = coverage;
   for (const { entity, reason } of pending) {
-    assert.throws(() => translateDrop(entity, source[entity], catalog), { message: reason });
+    assert.throws(() => translateDrop(entity, upstream[entity], source.catalog.entries, entities, nested), { message: reason });
   }
   assert.deepEqual(pending.map(rule => rule.entity), ['illusioner']);
-  const conditional = structuredClone(source.allay);
+  const conditional = structuredClone(upstream.allay);
   conditional.pools[0].entries[0].modifier[0].condition = { type: 'entity_properties' };
-  assert.throws(() => translateDrop('allay', conditional, catalog), /requires a Bedrock mapping/);
+  assert.throws(() => translateDrop('allay', conditional, source.catalog.entries, entities), /requires a Bedrock mapping/);
 });
 
 test('recipes and trades reference valid Bedrock inputs and their owning outputs', async () => {
   const items = new Set(Object.values(MinecraftItemTypes));
-  const recipes = await read('data/crafting.json');
+  const recipes = source.catalog.entries.flatMap(({ id, recipe }) => recipe ? [{ id, ...recipe }] : []);
   for (const source of recipes) {
     const recipe = (await read(`${library('mini_blocks_recipes')}/recipes/${source.id}.json`))['minecraft:recipe_shapeless'];
     assert.deepEqual(recipe.tags, ['stonecutter']);
+    assert.deepEqual(recipe.ingredients, [{ item: bedrockItem(source.ingredient) }]);
     assert.ok(items.has(recipe.ingredients[0].item), recipe.ingredients[0].item);
     assert.deepEqual(recipe.unlock, [{ item: recipe.ingredients[0].item }]);
     assert.equal(recipe.result.item, `bt_dc_mini_blocks:${source.id}`);
     assert.equal(recipe.result.count, source.count);
   }
-  const vanilla = native['trading/economy_trades/wandering_trader_trades.json'];
   const expectedPools = { wandering_trades: ['miniblock'], hermit_trades: ['hermit'], combined_trades: ['miniblock', 'hermit'] };
   for (const [id, pools] of Object.entries(expectedPools)) {
     const table = await read(`${library(id)}/trading/economy_trades/wandering_trader_trades.json`);
     assert.deepEqual(table.tiers[0].groups.slice(0, vanilla.tiers[0].groups.length), vanilla.tiers[0].groups);
     const added = table.tiers[0].groups.slice(vanilla.tiers[0].groups.length);
     assert.deepEqual(added.map(group => group.num_to_select), pools.map(kind => kind === 'miniblock' ? 15 : 2));
-    for (const [index, group] of added.entries()) for (const trade of group.trades) {
-      for (const wanted of trade.wants) assert.ok(items.has(wanted.item), wanted.item);
-      for (const reward of trade.gives) {
-        assert.ok(catalog.some(entry => entry.kind === pools[index] && `${namespaces[entry.kind]}:${entry.id}` === reward.item));
+    for (const [index, group] of added.entries()) {
+      const kind = pools[index];
+      const offers = source.catalog.entries
+        .filter(entry => entry.kind === kind)
+        .flatMap(entry => (entry.offers ?? []).map(offer => ({ id: entry.id, ...offer })))
+        .sort((a, b) => a.order - b.order);
+      assert.equal(group.trades.length, offers.length);
+      for (const [position, trade] of group.trades.entries()) {
+        const offer = offers[position];
+        assert.deepEqual(trade.wants, offer.wants.map(({ item, quantity }) => ({
+          item: bedrockItem(item), quantity,
+        })));
+        for (const wanted of trade.wants) assert.ok(items.has(wanted.item), wanted.item);
+        assert.deepEqual(trade.gives, [{ item: `${namespaces[kind]}:${offer.id}`, quantity: offer.count }]);
+        assert.equal(trade.max_uses, offer.maxUses);
       }
     }
   }
 });
 
 test('production excludes GameTest', async () => {
+  await assert.rejects(read(`${library('mini_blocks_bp')}/test_data/head_drops.json`), { code: 'ENOENT' });
+  await assert.rejects(readFile(path.join(root, library('mini_blocks_bp'), 'test_data/head_drops.ts')), { code: 'ENOENT' });
   for (const id of Object.keys(packs)) {
     const manifest = await read(`${library(id)}/manifest.json`);
     assert.ok(!(manifest.dependencies ?? []).some(dependency => dependency.module_name === '@minecraft/server-gametest'));

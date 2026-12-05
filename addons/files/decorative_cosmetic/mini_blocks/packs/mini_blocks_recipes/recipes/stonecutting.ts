@@ -1,8 +1,8 @@
 import type { ShapelessRecipeDocument } from '@bedrock-core/bedrock-types';
 import type { ManyTemplate } from '@bedrock-core/builder-generator/templates';
-import crafting from '@/data/crafting.json';
-import { namespace } from '@/mini_blocks_bp/lib/identifiers';
-import { bedrockItem } from '@/mini_blocks_bp/lib/items';
+import { catalog, namespace } from '@/mini_blocks_bp/lib/catalog';
+
+const crafting = catalog.flatMap(({ id, recipe }) => recipe ? [{ id, ...recipe }] : []);
 
 export function recipe(entry: (typeof crafting)[number]): ShapelessRecipeDocument {
   return {
@@ -10,9 +10,9 @@ export function recipe(entry: (typeof crafting)[number]): ShapelessRecipeDocumen
     'minecraft:recipe_shapeless': {
       description: { identifier: `${namespace}:stonecutting_${entry.id}` },
       tags: ['stonecutter'],
-      ingredients: [{ item: bedrockItem(entry.ingredient) }],
+      ingredients: [{ item: entry.ingredient }],
       result: { item: `${namespace}:${entry.id}`, count: entry.count },
-      unlock: [{ item: bedrockItem(entry.ingredient) }],
+      unlock: [{ item: entry.ingredient }],
     },
   };
 }

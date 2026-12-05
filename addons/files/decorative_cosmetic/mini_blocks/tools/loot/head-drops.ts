@@ -1,20 +1,14 @@
+/// <reference types="node" />
+
 import { Buffer } from 'node:buffer';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname, join, resolve } from 'node:path';
-import { argv } from 'node:process';
-import { fileURLToPath } from 'node:url';
 import { isDeepStrictEqual } from 'node:util';
 import type {
+  LootModifier,
   ScriptLootCondition,
   ScriptLootFunction,
 } from '@bedrock-core/server-runtime/loot/types';
-import {
-  MinecraftEntityTypes,
-  MinecraftItemTypes,
-} from '@minecraft/vanilla-data';
-import { type ParseError, parse, printParseErrorCode } from 'jsonc-parser';
-import type { HeadDrop, HeadEntry } from '../data/mob-drop-types.ts';
-import manifest from '../packs/mob_heads_bp/manifest.json' with { type: 'json' };
+import manifest from '../../packs/mob_heads_bp/manifest.json' with { type: 'json' };
+import type { SourceEntry } from '../import-vt.ts';
 import {
   conditions,
   type JavaCondition,
@@ -27,6 +21,7 @@ interface JavaModifier {
   entity?: string;
   name?: { selector: string };
   components?: {
+    [key: string]: unknown;
     'minecraft:item_name'?: string;
     'minecraft:profile'?: { properties: { name: string; value: string }[] };
   };
@@ -42,7 +37,7 @@ interface JavaEntry {
   children?: JavaEntry[];
 }
 
-interface JavaLootTable {
+export interface JavaLootTable {
   pools: {
     rolls: unknown;
     entries: JavaEntry[];
@@ -51,31 +46,43 @@ interface JavaLootTable {
   }[];
 }
 
-interface Decoration {
-  id: string;
-  kind: string;
-  name: string;
-  texture: string;
+export interface JavaLootSource {
+  entities: Record<string, JavaLootTable>;
+  referencedTables: Record<string, JavaLootTable>;
 }
 
-const root = fileURLToPath(new URL('../', import.meta.url));
-const bedrockEntities = new Set<string>(Object.values(MinecraftEntityTypes));
+type EntityDrop = Extract<
+  LootModifier,
+  { target: { source: 'entity_death' | 'entity_drop' } }
+>;
+type HeadPool = NonNullable<EntityDrop['pools']>[number];
+type HeadEntry = HeadPool['entries'][number];
+
+export interface HeadDrop {
+  entity: string;
+  target: string;
+  itemId: string;
+  pools: HeadPool[];
+}
+
+interface DropCoverage {
+  implemented: string[];
+  pending: { entity: string; reason: string }[];
+}
+
+const playerHead = 'minecraft:player_head';
 const entityAliases: Record<string, string | undefined> = {
-  evoker: MinecraftEntityTypes.EvocationIllager,
-  tropical_fish: MinecraftEntityTypes.Tropicalfish,
-  villager: MinecraftEntityTypes.VillagerV2,
-  zombie_villager: MinecraftEntityTypes.ZombieVillagerV2,
-  zombified_piglin: MinecraftEntityTypes.ZombiePigman,
+  evoker: 'minecraft:evocation_illager',
+  tropical_fish: 'minecraft:tropicalfish',
+  villager: 'minecraft:villager_v2',
+  zombie_villager: 'minecraft:zombie_villager_v2',
+  zombified_piglin: 'minecraft:zombie_pigman',
 };
-
-async function readJson<Value>(file: string): Promise<Value> {
-  return JSON.parse(await readFile(file, 'utf8'));
-}
 
 function headId(
   entity: string,
   modifier: JavaModifier,
-  catalog: Decoration[],
+  catalog: SourceEntry[],
 ): string {
   const components = modifier.components;
   const encoded = components?.['minecraft:profile']?.properties.find(
@@ -106,7 +113,7 @@ function headId(
     throw new Error(`Missing catalog head for ${entity}: ${texture}`);
   }
 
-  return `${manifest.namespace}:${decoration.id}`;
+  return decoration.id;
 }
 
 function poolNameCheck(
@@ -161,10 +168,12 @@ function poolNameCheck(
 export function translateDrop(
   entity: string,
   table: JavaLootTable,
-  catalog: Decoration[],
+  catalog: SourceEntry[],
+  bedrockEntities: ReadonlySet<string>,
   nested: Record<string, JavaLootTable> = {},
 ): HeadDrop {
   const target = entityAliases[entity] ?? `minecraft:${entity}`;
+  let itemId: string | undefined;
 
   if (!bedrockEntities.has(target)) {
     throw new UnmappedDrop(`No Bedrock entity for Java mob: ${entity}`);
@@ -174,13 +183,13 @@ export function translateDrop(
     entry: JavaEntry,
     gates: ScriptLootCondition[] = [],
   ): Extract<HeadEntry, { type: 'item' | 'minecraft:item' }> {
-    if (entry.name !== 'minecraft:player_head' || !entry.modifier?.length) {
+    if (entry.name !== playerHead || !entry.modifier?.length) {
       throw new UnmappedDrop(
         `Unsupported head item on ${entity}: ${entry.name}`,
       );
     }
 
-    let name: string = MinecraftItemTypes.PlayerHead;
+    let name: string = playerHead;
     const functions: ScriptLootFunction[] = [];
 
     if (gates.length) {
@@ -196,7 +205,10 @@ export function translateDrop(
     }
 
     for (const [index, modifier] of entry.modifier.entries()) {
-      const replacement = headId(entity, modifier, catalog);
+      const id = headId(entity, modifier, catalog);
+      const replacement = `${manifest.namespace}:${id}`;
+
+      itemId ??= id;
 
       if (index === 0 && !modifier.condition) {
         name = replacement;
@@ -272,107 +284,44 @@ export function translateDrop(
     );
   }
 
-  return {
-    entity,
-    target,
-    pools: table.pools.map((pool) => {
-      if (
-        typeof pool.rolls !== 'number'
-        || !Number.isInteger(pool.rolls)
-        || pool.rolls < 0
-      ) {
-        throw new UnmappedDrop('Unsupported Java pool roll count');
-      }
-
-      return {
-        rolls: pool.rolls,
-        conditions: [
-          ...conditions(entity, pool.condition),
-          ...poolNameCheck(entity, pool.modifier),
-        ],
-        entries: pool.entries.map(entry),
-      };
-    }),
-  };
-}
-
-function referencesTradeTable(value: unknown, table: string): boolean {
-  if (!value || typeof value !== 'object') {
-    return false;
-  }
-
-  const fields: [string, unknown][] = Object.entries(value);
-
-  return fields.some(([key, child]) => {
+  const pools = table.pools.map((pool) => {
     if (
-      key === 'minecraft:economy_trade_table'
-      && child
-      && typeof child === 'object'
-      && 'table' in child
-      && child.table === table
+      typeof pool.rolls !== 'number'
+      || !Number.isInteger(pool.rolls)
+      || pool.rolls < 0
     ) {
-      return true;
+      throw new UnmappedDrop('Unsupported Java pool roll count');
     }
 
-    return referencesTradeTable(child, table);
+    return {
+      rolls: pool.rolls,
+      conditions: [
+        ...conditions(entity, pool.condition),
+        ...poolNameCheck(entity, pool.modifier),
+      ],
+      entries: pool.entries.map(entry),
+    };
   });
+
+  if (!itemId) {
+    throw new UnmappedDrop(`No head items in the loot table for ${entity}`);
+  }
+
+  return { entity, target, itemId, pools };
 }
 
-async function main(): Promise<void> {
-  const source = await readJson<{ bedrock: { commit: string } }>(
-    join(root, 'data/upstream/sources.json'),
-  );
-  const tables = await readJson<Record<string, JavaLootTable>>(
-    join(root, 'data/upstream/mob-loot.java.json'),
-  );
-  const nested = await readJson<Record<string, JavaLootTable>>(
-    join(root, 'data/upstream/mob-loot-tables.java.json'),
-  );
-  const catalog = await readJson<Decoration[]>(join(root, 'data/catalog.json'));
-  const pending: { entity: string; reason: string }[] = [];
+export function compileHeadDrops(
+  source: JavaLootSource, catalog: SourceEntry[], bedrockEntities: ReadonlySet<string>,
+): { modifiers: HeadDrop[]; coverage: DropCoverage } {
+  const { entities, referencedTables } = source;
+  const pending: DropCoverage['pending'] = [];
   const modifiers: HeadDrop[] = [];
 
-  async function fetchJson<Value>(file: string): Promise<Value> {
-    // Cache by commit so each snapshot comes from the same vanilla version.
-    const cache = join(root, '.cache', 'vanilla', source.bedrock.commit, file);
-
+  for (const [entity, table] of Object.entries(entities)) {
     try {
-      return await readJson<Value>(cache);
-    } catch (error) {
-      if (!(error instanceof Error && 'code' in error && error.code === 'ENOENT')) {
-        throw error;
-      }
-    }
-
-    const origin = 'https://raw.githubusercontent.com/Mojang/bedrock-samples';
-    const response = await fetch(
-      `${origin}/${source.bedrock.commit}/behavior_pack/${file}`,
-    );
-
-    if (!response.ok) {
-      throw new Error(`Missing native source (${response.status}): ${file}`);
-    }
-
-    const errors: ParseError[] = [];
-    const value: Value = parse(await response.text(), errors, {
-      allowTrailingComma: true,
-    });
-
-    if (errors.length) {
-      const details = errors.map(error => printParseErrorCode(error.error)).join(', ');
-
-      throw new Error(`Invalid native JSONC ${file}: ${details}`);
-    }
-
-    await mkdir(dirname(cache), { recursive: true });
-    await writeFile(cache, JSON.stringify(value));
-
-    return value;
-  }
-
-  for (const [entity, table] of Object.entries(tables)) {
-    try {
-      modifiers.push(translateDrop(entity, table, catalog, nested));
+      modifiers.push(translateDrop(
+        entity, table, catalog, bedrockEntities, referencedTables,
+      ));
     } catch (error) {
       if (!(error instanceof UnmappedDrop)) {
         throw error;
@@ -382,37 +331,8 @@ async function main(): Promise<void> {
     }
   }
 
-  const traderPath = 'trading/economy_trades/wandering_trader_trades.json';
-  const tradeTable = await fetchJson(traderPath);
-  const trader = await fetchJson('entities/wandering_trader.json');
-
-  if (!referencesTradeTable(trader, traderPath)) {
-    throw new Error(
-      'Native wandering trader no longer references the expected trade table',
-    );
-  }
-
-  const outputs = {
-    'data/vanilla.json': { [traderPath]: tradeTable },
-    'data/mob-drop-modifiers.json': modifiers,
-    'data/drop-coverage.json': {
-      implemented: modifiers.map(drop => drop.entity), pending,
-    },
+  return {
+    modifiers,
+    coverage: { implemented: modifiers.map(drop => drop.entity), pending },
   };
-
-  for (const [file, value] of Object.entries(outputs)) {
-    const destination = join(root, file);
-
-    await mkdir(dirname(destination), { recursive: true });
-    await writeFile(destination, `${JSON.stringify(value, null, 2)}\n`);
-  }
-
-  console.info(
-    `Prepared ${modifiers.length} Core head-drop modifiers. `
-    + `${pending.length} mappings remain explicit in data/drop-coverage.json.`,
-  );
-}
-
-if (argv[1] && resolve(argv[1]) === fileURLToPath(import.meta.url)) {
-  await main();
 }

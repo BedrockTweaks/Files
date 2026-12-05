@@ -9,3 +9,7 @@ export function namespaceFor(kind: string): string {
     default: throw new Error('Unknown content kind: ' + kind);
   }
 }
+
+export function identifier(entry: { id: string; kind: string }): string {
+  return `${namespaceFor(entry.kind)}:${entry.id}`;
+}

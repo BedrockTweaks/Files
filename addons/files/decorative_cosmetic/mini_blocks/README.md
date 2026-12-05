@@ -14,7 +14,7 @@ One Bedrock Core workspace builds the Mini Blocks, More Mob Heads, Wandering Tra
 
 Generators live beside their outputs inside `packs/`. Shared generation functions are imported from the pack that owns that responsibility. Generators import document types from `@bedrock-core/bedrock-types`. Batch exports use `ManyTemplate` from the Builder generator.
 
-`data/` holds the normalized catalog, recipes, trade pools, texture checksums, pinned vanilla snapshots, and source metadata. Textures are stored only in their owning resource packs. Head item IDs have separate namespaces from miniblocks.
+`data/catalog.json` is a flat array of miniblocks, mob heads, and Hermit heads. Each entry supplies its ID, kind, name, and any recipe, trader offer, or nonstandard texture dimensions the pack templates need. A mob's shared loot modifier is stored once on the first head it can drop.
 
 Project imports use `@/data/*` and one `@/<pack_directory>/*` alias per pack, defined in `tsconfig.json`.
 
@@ -39,15 +39,15 @@ GameTest builds write to `build/test/` and use a separate manifest and entry poi
 
 ## Source data
 
-Run these commands from this workspace to import a Vanilla Tweaks bundle containing the four features:
+Run `yarn data:prepare` in this workspace to regenerate `data/catalog.json` and `data/drop-coverage.json` from the saved Vanilla Tweaks data and texture registry in `data/upstream/`.
 
 ```powershell
-yarn import:vt "C:/path/to/VanillaTweaks_UNZIP_ME.zip"
-yarn assets:fetch
-yarn loot:prepare
+yarn data:prepare "C:/path/to/VanillaTweaks_UNZIP_ME.zip"
 ```
 
-The importer reads the archives as data. It does not execute their functions. `data/upstream/vanilla-tweaks.json` records archive checksums and versions. Bedrock item aliases live in `data/bedrock-items.json`. `loot:prepare` uses the exact Mojang sample commit in `data/upstream/sources.json`.
+Pass a Vanilla Tweaks archive to update the saved source and regenerate the catalog. Preparation fetches textures whose dimensions are missing from the registry. Run `yarn assets:fetch` to verify or fetch the pack PNGs.
+
+The trader templates import the pinned Bedrock table from `data/upstream/wandering-trader.json`. Update its source tag and commit, then run `yarn data:prepare --refresh-trader` to refresh the table.
 
 ## Current coverage
 
@@ -55,7 +55,7 @@ The catalog contains 209 miniblocks, 209 mob heads, and 29 Hermit heads. It supp
 
 More Mob Heads adds drops alongside vanilla loot for 82 mob tables. Core evaluates ordered variants, conditional skins, and the original chances for an unenchanted weapon and Looting I through III. Exact names select the Toast rabbit and jeb_ sheep pools. Sheep color tables retain their individual chances. Villager professions use the current Bedrock villager and zombie villager entities. The Killer Bunny variant remains exclusive to Java.
 
-Bee and wolf anger follows vanilla component-group transitions with a persistent entity tag. A mob already angry when the pack is first enabled can use its calm head until its next anger transition. `data/drop-coverage.json` lists supported mobs. The Java root tables and their referenced subtables are in `data/upstream/`. Run `yarn assets:fetch mob_head` to verify or fetch just the mob-head textures.
+Bee and wolf anger follows vanilla component-group transitions with a persistent entity tag. A mob already angry when the pack is first enabled can use its calm head until its next anger transition. Run `yarn assets:fetch mob_head` to verify or fetch the mob-head textures.
 
 Mini Blocks, Mob Heads, and Hermit Heads can be placed as blocks or equipped in the head slot. Texture filenames use their catalog IDs.
 

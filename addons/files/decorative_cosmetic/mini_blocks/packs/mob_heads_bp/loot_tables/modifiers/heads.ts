@@ -1,15 +1,12 @@
-import modifiers from '@/data/mob-drop-modifiers.json';
-import type { HeadDrop } from '@/data/mob-drop-types';
-import manifest from '@/mob_heads_bp/manifest.json';
 import type { ManyTemplate } from '@bedrock-core/builder-generator/templates';
-import type { LootModifier } from '@bedrock-core/server-runtime/loot';
+import catalog from '@/data/catalog.json';
+
+type HeadModifier = NonNullable<(typeof catalog)[number]['loot']>[number];
+
+export const headModifiers = catalog.flatMap<HeadModifier>(entry => entry.loot ?? []);
 
 export default [
-  drop => drop.entity,
-  drop => ({
-    id: `${manifest.namespace}:${drop.entity}`,
-    target: { source: 'entity_death', entity: drop.target },
-    pools: drop.pools,
-  }),
-  modifiers,
-] satisfies ManyTemplate<HeadDrop, LootModifier>;
+  entry => entry.id.slice(entry.id.indexOf(':') + 1),
+  entry => entry,
+  headModifiers,
+] satisfies ManyTemplate<HeadModifier>;

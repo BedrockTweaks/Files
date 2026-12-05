@@ -17,7 +17,7 @@ export interface JavaCondition {
   predicate?: Record<string, unknown>;
 }
 
-// Indices are minecraft:variant.value in the pinned Bedrock entity definitions.
+// Indices are minecraft:variant.value in the Bedrock entity definitions.
 const variants: Record<string, readonly string[] | undefined> = {
   axolotl: ['lucy', 'cyan', 'gold', 'wild', 'blue'],
   cat: [

@@ -16,24 +16,25 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/bds-runner@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/bds-runner@npm:0.3.0"
+"@bedrock-core/bds-runner@npm:0.3.1":
+  version: 0.3.1
+  resolution: "@bedrock-core/bds-runner@npm:0.3.1"
   dependencies:
     jiti: "npm:^2.7.0"
     prismarine-nbt: "npm:^2.7.0"
     yauzl: "npm:^3.2.0"
   bin:
     bc-bds: bin/bc-bds.mjs
-  checksum: 10c0/c486a5e5ba2adec99923c01878b4348b3a594ea4e8827b3300d33072dc50266cd2217e8fef73228f9dcd0185e18fd6c9e867976af5c4dc86cddfba1acf4ff4b5
+  checksum: 10c0/4af125752bbdb3e9d108d7ea5be1ec4f09d3ac739a21aeac6e8702ffd17a232a50654664581809dccce38c1fd722811dc4aae29fa1a97f10bfa5e66828cca7a3
   languageName: node
   linkType: hard
 
-"@bedrock-core/bedrock-types@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/bedrock-types@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/bedrock-types@npm:26.50.5, @bedrock-core/bedrock-types@npm:~26.50.5":
+  version: 26.50.5
+  resolution: "@bedrock-core/bedrock-types@npm:26.50.5"
+  checksum: 10c0/f41c622046b4a239dbcdbf77b77f1d577f3e509491665d715a2f7620481d3870c971d5ed0a6512aeb4b4eef2ab6ea9d55581eea9a19253fa169915e9722c87ce
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/builder-bundler@npm:0.2.0":
   version: 0.2.0
@@ -47,28 +48,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-bundler@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bundler::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-bundler@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/bundler::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/builder-bundler@npm:0.3.0":
+  version: 0.3.0
+  resolution: "@bedrock-core/builder-bundler@npm:0.3.0"
   dependencies:
-    "@bedrock-core/bedrock-types": "workspace:*"
-    "@bedrock-core/builder-manifest": "workspace:*"
-    "@bedrock-core/builder-plugin": "workspace:*"
+    "@bedrock-core/bedrock-types": "npm:26.50.5"
+    "@bedrock-core/builder-manifest": "npm:0.2.0"
+    "@bedrock-core/builder-plugin": "npm:0.2.0"
     esbuild: "npm:0.25.12"
     jsonc-parser: "npm:3.3.1"
     typescript-native: "npm:typescript@7.1.0-beta"
     yauzl: "npm:3.4.0"
-  languageName: node
-  linkType: soft
-
-"@bedrock-core/builder-generator@file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-generator@file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator#../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator::hash=a3d8d4&locator=bedrock-tweaks%40workspace%3A."
-  dependencies:
-    "@bedrock-core/builder-bundler": "workspace:*"
-    "@bedrock-core/builder-plugin": "workspace:*"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/e04baaada375bbe708a9bcce9f354be74065f8dd29438e4876a6a8dc68cefc414e48cfcc822f6d3cd8421fd7760469066599b87f9ad32313f927b2b0cae8266d
+  checksum: 10c0/3bbb9f61d53a36e6bcffe8bafeed2f1adf199d346ccfb47705a0193ddb3c7ce5ae51ec92480b042b1f59737b22fff454fe9ea7ac64d37e64cbe4e3700fd45cf6
   languageName: node
   linkType: hard
 
@@ -82,6 +73,17 @@ __metadata:
     prettier: "npm:^3.2.5"
     typescript-native: "npm:typescript@7.1.0-beta"
   checksum: 10c0/bd6340acabaaf4f49dcc8c19ffc60b61f99507075e7844ad81eb1f3388fa6247cb4c6a583a8173f5f0832eed9ca198d543ea7a2a563e5bb11ac7d890d275e13f
+  languageName: node
+  linkType: hard
+
+"@bedrock-core/builder-generator@npm:0.3.0":
+  version: 0.3.0
+  resolution: "@bedrock-core/builder-generator@npm:0.3.0"
+  dependencies:
+    "@bedrock-core/builder-bundler": "npm:0.3.0"
+    "@bedrock-core/builder-plugin": "npm:0.2.0"
+    typescript-native: "npm:typescript@7.1.0-beta"
+  checksum: 10c0/89a071071b7c713ae40e1d67e0bad2c9115806f522f66f29d4f6d84dbe9c7d7b0ffff71d0e509ebb8db3d84654f9b78a11b7e0400ddac46646c2db0d48ebcbc3
   languageName: node
   linkType: hard
 
@@ -105,25 +107,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-guides@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/guides::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-guides@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/guides::locator=bedrock-tweaks%40workspace%3A."
-  dependencies:
-    "@bedrock-core/builder-plugin": "workspace:*"
-    "@types/mdast": "npm:^4.0.4"
-    mdast-util-definitions: "npm:^6.0.0"
-    mdast-util-to-string: "npm:^4.0.0"
-    picomatch: "npm:^4.0.2"
-    remark-directive: "npm:^4.0.0"
-    remark-frontmatter: "npm:^5.0.0"
-    remark-gfm: "npm:^4.0.1"
-    remark-mdx: "npm:^3.1.0"
-    remark-parse: "npm:^11.0.0"
-    unified: "npm:^11.0.5"
-    yaml: "npm:^2.8.0"
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/builder-i18n@npm:0.2.0":
   version: 0.2.0
   resolution: "@bedrock-core/builder-i18n@npm:0.2.0"
@@ -135,15 +118,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-i18n@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/i18n::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-i18n@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/i18n::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/builder-i18n@npm:0.2.1":
+  version: 0.2.1
+  resolution: "@bedrock-core/builder-i18n@npm:0.2.1"
   dependencies:
-    "@bedrock-core/builder-bundler": "workspace:*"
-    "@bedrock-core/builder-plugin": "workspace:*"
+    "@bedrock-core/builder-bundler": "npm:0.3.0"
+    "@bedrock-core/builder-plugin": "npm:0.2.0"
     typescript-native: "npm:typescript@7.1.0-beta"
+  checksum: 10c0/1ada5faf27c06a088edc8dea2b5321267b390ef7e52af6a883f0a2e0ec4eb4d1be9b77e0ddf249ac49f33748be76062255e45fc369dd071de96b5c58f1698a40
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/builder-manifest@npm:0.2.0":
   version: 0.2.0
@@ -154,41 +138,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-manifest@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/manifest::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-manifest@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/manifest::locator=bedrock-tweaks%40workspace%3A."
-  dependencies:
-    "@bedrock-core/builder-plugin": "workspace:*"
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/builder-plugin@npm:0.2.0":
   version: 0.2.0
   resolution: "@bedrock-core/builder-plugin@npm:0.2.0"
   dependencies:
     esbuild: "npm:0.25.12"
   checksum: 10c0/86bb6f8bb84fbe8501f1d739bf063484a48fe20904180209a61e84359949dcbe74fc1e846673188b242c797488738864e5dfe7f54e203acb01c067a963b50e2f
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-plugin@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/plugin::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-plugin@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/plugin::locator=bedrock-tweaks%40workspace%3A."
-  dependencies:
-    esbuild: "npm:0.25.12"
-  languageName: node
-  linkType: soft
-
-"@bedrock-core/builder-ui@file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/ui-compiler::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.3.0
-  resolution: "@bedrock-core/builder-ui@file:../../Minecraft/Proyectos/@bedrock-core/builder/packages/ui-compiler#../../Minecraft/Proyectos/@bedrock-core/builder/packages/ui-compiler::hash=9b8991&locator=bedrock-tweaks%40workspace%3A."
-  dependencies:
-    "@bedrock-core/builder-bundler": "workspace:*"
-    "@bedrock-core/builder-manifest": "workspace:*"
-    "@bedrock-core/builder-plugin": "workspace:*"
-    esbuild: "npm:0.25.12"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/ee2f63d073c77cb98ef0f1592aa10dceb7188bb29da9f1e8d5714216b090c8760ecb46513baaeb6c2547eb1b69f619dcf00547046a94e5961c6e9635083b1df0
   languageName: node
   linkType: hard
 
@@ -205,6 +160,19 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@bedrock-core/builder-ui@npm:0.4.0":
+  version: 0.4.0
+  resolution: "@bedrock-core/builder-ui@npm:0.4.0"
+  dependencies:
+    "@bedrock-core/builder-bundler": "npm:0.3.0"
+    "@bedrock-core/builder-manifest": "npm:0.2.0"
+    "@bedrock-core/builder-plugin": "npm:0.2.0"
+    esbuild: "npm:0.25.12"
+    typescript-native: "npm:typescript@7.1.0-beta"
+  checksum: 10c0/8c6ed66210dbeaff09aa48ae3cf52fb3212e0d4051825d895bb54ca151d6f247344e14faa67fcc5414c7d46318e56132a0e0b044d07535ac5641fa197c24a0f4
+  languageName: node
+  linkType: hard
+
 "@bedrock-core/builder-validation@npm:0.2.0":
   version: 0.2.0
   resolution: "@bedrock-core/builder-validation@npm:0.2.0"
@@ -217,15 +185,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-validation@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/validation::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-validation@portal:../../Minecraft/Proyectos/@bedrock-core/builder/packages/validation::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/builder-validation@npm:0.3.0":
+  version: 0.3.0
+  resolution: "@bedrock-core/builder-validation@npm:0.3.0"
   dependencies:
-    "@bedrock-core/bedrock-types": "workspace:*"
+    "@bedrock-core/bedrock-types": "npm:26.50.5"
     jsonc-parser: "npm:3.3.1"
     typescript-native: "npm:typescript@7.1.0-beta"
+  checksum: 10c0/b5f44def675e0ba924fb0f2d1bc790faea0aca5fa47e99514646f3a95590ce205d051c62824b1c2862be6470eefc0fbc280e26629a23d0a4a5df9dc84e5aa4dc
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/builder@npm:0.2.0":
   version: 0.2.0
@@ -248,26 +217,27 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder@portal:../../Minecraft/Proyectos/@bedrock-core/builder::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder@portal:../../Minecraft/Proyectos/@bedrock-core/builder::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/builder@npm:0.3.0":
+  version: 0.3.0
+  resolution: "@bedrock-core/builder@npm:0.3.0"
   dependencies:
-    "@bedrock-core/builder-bundler": "workspace:*"
-    "@bedrock-core/builder-generator": "workspace:*"
-    "@bedrock-core/builder-guides": "workspace:*"
-    "@bedrock-core/builder-i18n": "workspace:*"
-    "@bedrock-core/builder-manifest": "workspace:*"
-    "@bedrock-core/builder-plugin": "workspace:*"
-    "@bedrock-core/builder-ui": "workspace:*"
-    "@bedrock-core/builder-validation": "workspace:*"
+    "@bedrock-core/builder-bundler": "npm:0.3.0"
+    "@bedrock-core/builder-generator": "npm:0.3.0"
+    "@bedrock-core/builder-guides": "npm:0.2.0"
+    "@bedrock-core/builder-i18n": "npm:0.2.1"
+    "@bedrock-core/builder-manifest": "npm:0.2.0"
+    "@bedrock-core/builder-plugin": "npm:0.2.0"
+    "@bedrock-core/builder-ui": "npm:0.4.0"
+    "@bedrock-core/builder-validation": "npm:0.3.0"
     "@types/node": "npm:25.9.9"
     ajv: "npm:8.17.1"
     import-meta-resolve: "npm:^4.2.0"
     typescript-native: "npm:typescript@7.1.0-beta"
   bin:
-    bc-builder: ./bin/builder.ts
+    bc-builder: dist/bin/builder.js
+  checksum: 10c0/379cf591c90f8ebf8b590c5bc090c26b6ef43ad1d1fc317142770349d776ceeac5768951fc753c190e27738f245c5324bbddec080430391f776b9bf3a4ed336d
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/catalog@npm:0.3.1":
   version: 0.3.1
@@ -404,15 +374,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/i18n@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/i18n@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n::locator=bedrock-tweaks%40workspace%3A."
-  peerDependencies:
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70-preview.26
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/navigation@npm:0.14.0":
   version: 0.14.0
   resolution: "@bedrock-core/navigation@npm:0.14.0"
@@ -448,23 +409,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/observable@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/observable::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/observable@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/observable::locator=bedrock-tweaks%40workspace%3A."
-  peerDependencies:
-    "@minecraft/server": ">=2.0.0"
-    "@minecraft/server-ui": ">=2.1.0"
-    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70-preview.26
-  peerDependenciesMeta:
-    "@minecraft/server":
-      optional: true
-    "@minecraft/server-ui":
-      optional: true
-    "@minecraft/vanilla-data":
-      optional: true
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/ore-styled@npm:0.11.3":
   version: 0.11.3
   resolution: "@bedrock-core/ore-styled@npm:0.11.3"
@@ -489,18 +433,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/server-runtime@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/server-runtime@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/server-runtime@npm:0.4.0":
+  version: 0.4.0
+  resolution: "@bedrock-core/server-runtime@npm:0.4.0"
   dependencies:
     "@bedrock-core/bedrock-types": "npm:~26.50.5"
-    "@bedrock-core/i18n": "workspace:^"
-    "@bedrock-core/observable": "workspace:^"
-    "@bedrock-core/sync": "workspace:^"
+    "@bedrock-core/i18n": "npm:^0.3.0"
+    "@bedrock-core/observable": "npm:^1.1.0"
+    "@bedrock-core/sync": "npm:^2.1.0"
   peerDependencies:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+  checksum: 10c0/1cf7a954ef21cbffb36be0fa255a441359f36ba69e0c06f2f03ce16d71962a4e905cdaece4c9b8ecb4f13e81240371de01b7f1203d3805f1fae50f2d3d25312e
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/server@npm:0.3.0":
   version: 0.3.0
@@ -513,16 +458,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/server@portal:../../Minecraft/Proyectos/@bedrock-core/server::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/server@portal:../../Minecraft/Proyectos/@bedrock-core/server::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/server@npm:0.4.0":
+  version: 0.4.0
+  resolution: "@bedrock-core/server@npm:0.4.0"
   dependencies:
-    "@bedrock-core/server-runtime": "workspace:*"
+    "@bedrock-core/server-runtime": "npm:0.4.0"
   peerDependencies:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
     "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70-preview.26
+  checksum: 10c0/a2dfd585fa4789b1f19bf76fa121776d165e6d95f1ccd1ce2cce51b3fbc268891bd5c62301b557b94f22fc239fca70b2fd01b2b665cc98c3a420ee42569462f2
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/sync@npm:^2.0.0":
   version: 2.0.0
@@ -535,16 +481,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/sync@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/sync::locator=bedrock-tweaks%40workspace%3A.":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/sync@portal:../../Minecraft/Proyectos/@bedrock-core/server/packages/sync::locator=bedrock-tweaks%40workspace%3A."
+"@bedrock-core/sync@npm:^2.1.0":
+  version: 2.1.0
+  resolution: "@bedrock-core/sync@npm:2.1.0"
   dependencies:
-    "@bedrock-core/observable": "workspace:^"
+    "@bedrock-core/observable": "npm:^1.1.0"
   peerDependencies:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
     "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70-preview.26
+  checksum: 10c0/b4b85798c5b2456d3eace0d8a00ed45663615958bc5193cd0f6d0c81b769b7e5a038d9a6ae46c88afe0d722f05f454590f2ea3b960bbe4a2e47b9cabf7ccc9d9
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/ui-compiler@npm:0.3.2":
   version: 0.3.2
@@ -643,10 +590,10 @@ __metadata:
   resolution: "@bedrock-tweaks/mini_blocks@workspace:addons/files/decorative_cosmetic/mini_blocks"
   dependencies:
     "@bedrock-core/bedrock-types": "npm:26.50.5"
-    "@bedrock-core/builder": "npm:0.2.0"
-    "@bedrock-core/builder-generator": "npm:0.2.0"
-    "@bedrock-core/server": "npm:0.3.0"
-    "@bedrock-core/server-runtime": "npm:0.3.0"
+    "@bedrock-core/builder": "npm:0.3.0"
+    "@bedrock-core/builder-generator": "npm:0.3.0"
+    "@bedrock-core/server": "npm:0.4.0"
+    "@bedrock-core/server-runtime": "npm:0.4.0"
     "@eslint/js": "npm:^10.0.1"
     "@eslint/json": "npm:^2.0.0"
     "@minecraft/common": "npm:1.3.0"
@@ -1776,7 +1723,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "bedrock-tweaks@workspace:."
   dependencies:
-    "@bedrock-core/bds-runner": "npm:0.3.0"
+    "@bedrock-core/bds-runner": "npm:0.3.1"
     "@bedrock-core/cli": "npm:0.13.0"
     "@eslint/js": "npm:^10.0.1"
     "@stylistic/eslint-plugin": "npm:^5.10.0"

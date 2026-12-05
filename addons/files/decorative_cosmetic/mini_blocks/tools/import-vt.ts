@@ -1,38 +1,21 @@
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
-import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { join, posix, resolve } from 'node:path';
-import { argv } from 'node:process';
-import { fileURLToPath } from 'node:url';
+import { posix } from 'node:path';
 import { strFromU8, unzipSync } from 'fflate';
+import type { Decoration } from '../packs/mini_blocks_bp/lib/catalog.ts';
+import type { ContentKind } from '../packs/mini_blocks_bp/lib/identifiers.ts';
+import type { JavaLootSource, JavaLootTable } from './loot/head-drops.ts';
 
 type JsonValue = null | boolean | number | string | JsonValue[] | JsonObject;
-type DecorationKind = 'miniblock' | 'mob_head' | 'hermit';
 type TradePool = 'blocks' | 'hermits';
 
 interface JsonObject {
   [key: string]: JsonValue;
 }
 
-interface Decoration {
-  id: string;
-  kind: DecorationKind;
-  name: string;
+export interface SourceEntry extends Omit<Decoration, 'textureSize'> {
   texture: string;
   source: string;
-}
-
-interface Recipe {
-  id: string;
-  ingredient: string;
-  count: number | undefined;
-}
-
-interface Trade {
-  id: string;
-  wants: { item: string; quantity: number }[];
-  count: number;
-  maxUses: number;
 }
 
 interface ArchiveSource {
@@ -40,16 +23,11 @@ interface ArchiveSource {
   packs: { name: string; sha256: string }[];
 }
 
-interface ImportedArchive {
-  catalog: Decoration[];
-  crafting: Recipe[];
-  trades: Record<TradePool, Trade[]>;
-  mobLoot: Record<string, JsonValue>;
-  nestedLoot: Record<string, JsonValue>;
-  source: ArchiveSource;
+export interface ImportedArchive {
+  catalog: { source: ArchiveSource; entries: SourceEntry[] };
+  loot: JavaLootSource;
 }
 
-export const root = fileURLToPath(new URL('../', import.meta.url));
 const digest = (bytes: Uint8Array): string =>
   createHash('sha256').update(bytes).digest('hex');
 const tradeCommand
@@ -124,19 +102,18 @@ function sortedEntries<Value>(files: Record<string, Value>): [string, Value][] {
 
 export function importArchive(bytes: Uint8Array): ImportedArchive {
   const outer = unzipSync(bytes);
-  const entries = new Map<string, Decoration>();
-  const crafting: Recipe[] = [];
-  const trades: Record<TradePool, Trade[]> = { blocks: [], hermits: [] };
-  const mobLoot: Record<string, JsonValue> = {};
-  const nestedLoot: Record<string, JsonValue> = {};
+  const entries = new Map<string, SourceEntry>();
+  const offerCounts = { blocks: 0, hermits: 0 };
+  const mobLoot: JavaLootSource['entities'] = {};
+  const nestedLoot: JavaLootSource['referencedTables'] = {};
   const packs: ArchiveSource['packs'] = [];
 
   function add(
-    kind: DecorationKind,
+    kind: ContentKind,
     name: JsonValue | undefined,
     texture: string | undefined,
     source: string,
-  ): string {
+  ): SourceEntry {
     if (typeof name !== 'string' || !texture) {
       throw new Error(`Missing head definition: ${source}`);
     }
@@ -155,11 +132,11 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
       throw new Error(`Conflicting texture for ${id}: ${source}`);
     }
 
-    if (!existing) {
-      entries.set(id, { id, kind, name, texture, source });
-    }
+    const entry = existing ?? { id, kind, name, texture, source };
 
-    return id;
+    entries.set(id, entry);
+
+    return entry;
   }
 
   for (const [archiveName, archiveBytes] of sortedEntries(outer)) {
@@ -190,18 +167,21 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
         }
 
         const components = jsonObject(result.components);
-        const id = add(
+        const entry = add(
           'miniblock',
           components?.['minecraft:item_name'],
           componentTexture(components),
           file,
         );
 
-        crafting.push({
-          id,
+        if (entry.recipe) {
+          throw new Error(`Duplicate recipe for ${entry.id}: ${file}`);
+        }
+
+        entry.recipe = {
           ingredient: recipe.ingredient,
           count: typeof result.count === 'number' ? result.count : undefined,
-        });
+        };
       }
     } else if (archiveName.startsWith('more mob heads ')) {
       const prefix = 'data/more_mob_heads/loot_table/';
@@ -221,7 +201,11 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
           throw new Error(`Missing referenced loot table: ${file}`);
         }
 
-        const table: JsonValue = JSON.parse(strFromU8(content));
+        const table: JavaLootTable & JsonObject = JSON.parse(strFromU8(content));
+
+        if (!Array.isArray(table?.pools)) {
+          throw new Error(`Missing loot pools: ${file}`);
+        }
 
         if (root) {
           mobLoot[posix.basename(path)] = table;
@@ -291,10 +275,10 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
 
         const itemName: JsonValue = JSON.parse(name[1]);
         const kind = pool === 'blocks' ? 'miniblock' : 'hermit';
-        const id = add(kind, itemName, skinTexture(texture[1]), file);
+        const entry = add(kind, itemName, skinTexture(texture[1]), file);
 
-        trades[pool].push({
-          id,
+        (entry.offers ??= []).push({
+          order: offerCounts[pool]++,
           wants: buys.map(([, item, quantity]) => ({
             item,
             quantity: Number(quantity ?? 1),
@@ -306,12 +290,14 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
     }
   }
 
+  const catalogEntries = [...entries.values()].sort((a, b) => a.id.localeCompare(b.id));
+
   if (
     packs.length !== 4
-    || !crafting.length
+    || !catalogEntries.some(entry => entry.recipe)
     || !Object.keys(mobLoot).length
-    || !trades.blocks.length
-    || !trades.hermits.length
+    || !offerCounts.blocks
+    || !offerCounts.hermits
   ) {
     throw new Error(
       'Expected Mini Blocks, More Mob Heads, Wandering Trades, '
@@ -320,46 +306,7 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
   }
 
   return {
-    catalog: [...entries.values()].sort((a, b) => a.id.localeCompare(b.id)),
-    crafting: crafting.sort((a, b) => a.id.localeCompare(b.id)),
-    trades,
-    mobLoot,
-    nestedLoot,
-    source: { archiveSha256: digest(bytes), packs },
+    catalog: { source: { archiveSha256: digest(bytes), packs }, entries: catalogEntries },
+    loot: { entities: mobLoot, referencedTables: nestedLoot },
   };
-}
-
-async function main(): Promise<void> {
-  const archive = argv[2];
-
-  if (!archive) {
-    throw new Error('Usage: yarn import:vt <VanillaTweaks_UNZIP_ME.zip>');
-  }
-
-  const imported = importArchive(await readFile(archive));
-
-  await mkdir(join(root, 'data', 'upstream'), { recursive: true });
-
-  for (const [file, value] of Object.entries({
-    'catalog.json': imported.catalog,
-    'crafting.json': imported.crafting,
-    'trades.json': imported.trades,
-    'upstream/mob-loot.java.json': imported.mobLoot,
-    'upstream/mob-loot-tables.java.json': imported.nestedLoot,
-    'upstream/vanilla-tweaks.json': imported.source,
-  })) {
-    await writeFile(join(root, 'data', file), `${JSON.stringify(value, null, 2)}\n`);
-  }
-
-  console.info(JSON.stringify({
-    entries: imported.catalog.length,
-    crafting: imported.crafting.length,
-    blockTrades: imported.trades.blocks.length,
-    hermitTrades: imported.trades.hermits.length,
-    mobTables: Object.keys(imported.mobLoot).length,
-  }));
-}
-
-if (argv[1] && resolve(argv[1]) === fileURLToPath(import.meta.url)) {
-  await main();
 }

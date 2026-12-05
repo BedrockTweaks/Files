@@ -1,7 +1,0 @@
-{
-  "bedrock": {
-    "repository": "https://github.com/Mojang/bedrock-samples",
-    "tag": "v1.26.50.4",
-    "commit": "46ba6ea985fb5a92d79a9419198f10dda14c199d"
-  }
-}

@@ -13,8 +13,8 @@ import {
   type Vector3,
 } from '@minecraft/server';
 import * as gametest from '@minecraft/server-gametest';
-import headDrops from '@/data/mob-drop-modifiers.json';
 import { catalog, identifier, namespace } from '@/mini_blocks_bp/lib/catalog';
+import { headModifiers } from '@/mob_heads_bp/loot_tables/modifiers/heads';
 
 gametest.register('mini_blocks', 'content_registry', (test) => {
   for (const entry of catalog) {
@@ -369,14 +369,14 @@ gametest
         ],
       },
     ];
-    const rules = headDrops.filter(rule =>
-      cases.some(c => c.mob === rule.entity),
+    const rules = headModifiers.filter(rule =>
+      cases.some(c => rule.id.endsWith(`:${c.mob}`)),
     );
     const tag = 'bt_dc_mini_blocks:variant_test';
     const mark = 'Variant GameTest';
     const modifiers: LootModifier[] = rules.map(rule => ({
-      id: `${namespace}:test_${rule.entity}`,
-      target: { source: 'entity_death', entity: rule.target },
+      id: `${namespace}:test_${rule.id.split(':')[1]}`,
+      target: { source: 'entity_death', entity: rule.target.entity },
       conditions: [{ condition: 'core:entity_has_tag', tag }],
       // Mark test copies and make every skin chance deterministic.
       pools: JSON.parse(
@@ -424,8 +424,8 @@ gametest
       await test.idle(85);
 
       for (const sample of cases) {
-        const rule = rules.find(rule => rule.entity === sample.mob)!;
-        const mob = dimension.spawnEntity(rule.target, spot);
+        const rule = rules.find(rule => rule.id.endsWith(`:${sample.mob}`))!;
+        const mob = dimension.spawnEntity(rule.target.entity, spot);
 
         mob.addTag(tag);
 

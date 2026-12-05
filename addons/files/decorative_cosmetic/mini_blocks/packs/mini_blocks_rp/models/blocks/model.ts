@@ -1,18 +1,11 @@
 import type { GeometryDocument, ModelCube } from '@bedrock-core/bedrock-types';
-import textures from '@/data/textures.json';
 import { catalog, type Decoration } from '@/mini_blocks_bp/lib/catalog';
 import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
-const dimensions: Record<string, { width: number; height: number }> = textures;
-
 function textureSize(entry: Decoration): string {
-  const texture = dimensions[entry.texture];
+  const { width, height } = entry.textureSize ?? { width: 64, height: 64 };
 
-  if (!texture) {
-    throw new Error(`Missing texture dimensions: ${entry.id}`);
-  }
-
-  return `${texture.width}_${texture.height}`;
+  return `${width}_${height}`;
 }
 
 export const modelKey = (entry: Decoration): string =>
