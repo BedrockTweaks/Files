@@ -2,8 +2,8 @@
   "format_version": 3,
   "namespace": "bt_dc_mmhvt",
   "header": {
-    "name": "More Mob Heads - VT",
-    "description": "Adds a chance to receive a mob's head upon killing it. Vanilla Tweaks version.",
+    "name": "More Mob Heads",
+    "description": "Adds a chance to receive a mob's head upon killing it.",
     "uuid": "0e2ec70e-4d0f-4e09-86cb-57c6e7832a26",
     "version": "0.1.0",
     "pack_scope": "world"

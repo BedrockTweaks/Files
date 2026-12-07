@@ -2,8 +2,8 @@
 	"format_version": 3,
 	"namespace": "bt_dc_mini_blocks_recipes",
 	"header": {
-		"name": "Mini Blocks",
-		"description": "Craft decorative mini blocks with a stonecutter.",
+		"name": "Mini Blocks Recipes",
+		"description": "Craft decorative wereable Mini Blocks with a stonecutter.",
 		"uuid": "c6892073-5458-4816-8cc8-f9a9c25ec801",
 		"version": "0.1.0",
 		"pack_scope": "world"

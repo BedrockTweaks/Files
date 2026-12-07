@@ -2,8 +2,8 @@
 	"format_version": 3,
 	"namespace": "bt_dc_mini_blocks",
 	"header": {
-		"name": "Mini Blocks Content",
-		"description": "Base decorative blocks, items, and shared placement.",
+		"name": "Mini Blocks",
+		"description": "Adds decorative wereable Mini Blocks to the world.",
 		"uuid": "eb3bf8bb-66b1-4826-8535-f633ad780a67",
 		"version": "0.1.0",
 		"pack_scope": "world"

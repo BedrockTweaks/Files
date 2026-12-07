@@ -2,8 +2,8 @@
 	"format_version": 3,
 	"namespace": "bt_dc_resources",
 	"header": {
-		"name": "Mini Blocks Resources",
-		"description": "Shared models and textures for decorative content.",
+		"name": "Mini Blocks",
+		"description": "Adds decorative wereable Mini Blocks to the world.",
 		"uuid": "eb12f158-206d-4713-a5f9-9a000cb9bf82",
 		"version": "0.1.0",
 		"pack_scope": "world"

@@ -6,7 +6,7 @@ One Bedrock Core workspace builds the Mini Blocks, More Mob Heads, Wandering Tra
 | --- | --- |
 | `mini_blocks_bp` + `mini_blocks_rp` | Miniblock definitions, placement, models, and textures |
 | `mini_blocks_recipes` | Miniblock stonecutter recipes |
-| `more_mob_heads_bp` + `mob_heads_vt_rp` | Mob-head definitions, resources, and drops |
+| `more_mob_heads_bp` + `more_mob_heads_rp` | Mob-head definitions, resources, and drops |
 | `hermit_heads_bp` + `hermit_heads_rp` | Hermit-head definitions and resources |
 | `wandering_trades` | Miniblock trader offers |
 | `hermit_trades` | Hermit-head trader offers |
@@ -39,9 +39,9 @@ GameTest builds write to `build/test/`. The test manifests extend their pack man
 
 ## Vanilla mob heads
 
-The regular build exports the optional `mob_heads_rp` resource pack.
-Activate it above the Vanilla Tweaks resource pack with the More Mob Heads behavior
-pack. Edit shared head models in `packs/mob_heads_rp/models/blocks/`.
+The regular build exports the optional `mmh_v2` resource pack.
+Activate it above `more_mob_heads_rp` alongside `more_mob_heads_bp`.
+Edit shared head models in `packs/mmh_v2/models/blocks/`.
 `data/mob-head-models.json` assigns head variants to models. Variants with the same
 shape and UV layout share a model; each head keeps its own texture override.
 The models preserve the samples' cube sizes, inflation, relative part positions,

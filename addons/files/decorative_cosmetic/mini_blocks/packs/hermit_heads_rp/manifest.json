@@ -2,8 +2,8 @@
   "format_version": 3,
   "namespace": "bt_dc_hermit_heads",
   "header": {
-    "name": "Hermit Heads Resources",
-    "description": "Hermit Heads Resources",
+    "name": "Hermit Heads",
+    "description": "Adds the hermit heads as wereable blocks to the world",
     "uuid": "9deac446-7764-4000-8238-562309387c3c",
     "version": "0.1.0",
     "pack_scope": "world"

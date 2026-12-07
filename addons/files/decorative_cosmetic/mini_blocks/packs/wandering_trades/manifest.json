@@ -3,7 +3,7 @@
 	"namespace": "bt_dc_wandering_trades",
 	"header": {
 		"name": "Wandering Trades",
-		"description": "Wandering traders sell mini blocks.",
+		"description": "Adds Mini Blocks to the Wandering Trader's trades.",
 		"uuid": "8ce7be7b-f9c9-4653-8902-558a21b62181",
 		"version": "0.1.0",
 		"pack_scope": "world"

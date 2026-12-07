@@ -6,8 +6,8 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const source = path.join(root, 'packs/mob_heads_rp');
-const output = path.join(root, 'build/library/mob_heads_rp');
+const source = path.join(root, 'packs/mmh_v2');
+const output = path.join(root, 'build/library/mmh_v2');
 const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const catalog = await read(path.join(root, 'data/catalog.json'));
 const { namespace } = await read(path.join(root, 'packs/more_mob_heads_bp/manifest.json'));
@@ -119,7 +119,7 @@ test('vanilla head overrides cover the catalog and export complete models and te
     }
   }
   const defaultModels = new Map((await read(path.join(root,
-    'build/library/mob_heads_vt_rp/models/blocks/head.geo.json')))['minecraft:geometry']
+    'build/library/more_mob_heads_rp/models/blocks/head.geo.json')))['minecraft:geometry']
     .map(model => [model.description.identifier, model]));
   assert.deepEqual([...defaultModels.keys()].sort(),
     Object.keys(assignments).map(key => `geometry.${namespace}.${key}`).sort());

@@ -3,7 +3,7 @@
   "namespace": "bt_dc_combined_trades",
   "header": {
     "name": "Wandering Trades and Hermit Trades",
-    "description": "Wandering traders sell mini blocks and Hermit heads.",
+    "description": "Adds Hermit Heads and Mini Blocks to the Wandering Trader's trades.",
     "uuid": "b35711d1-8f13-488c-974e-471441b545ab",
     "version": "0.1.0",
     "pack_scope": "world"

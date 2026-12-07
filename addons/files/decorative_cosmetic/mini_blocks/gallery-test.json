@@ -10,8 +10,8 @@
   ],
   "packs": {
     "more_mob_heads_bp": "./packs/more_mob_heads_bp",
-    "mob_heads_vt_rp": "./packs/mob_heads_vt_rp",
-    "mob_heads_rp": "./packs/mob_heads_rp"
+    "more_mob_heads_rp": "./packs/more_mob_heads_rp",
+    "mmh_v2": "./packs/mmh_v2"
   },
   "bedrockCore": {
     "formatVersion": "1.0.0",
@@ -32,8 +32,8 @@
         },
         "export": {
           "more_mob_heads_bp": "./build/gallery/more_mob_heads_bp",
-          "mob_heads_vt_rp": "./build/gallery/mob_heads_vt_rp",
-          "mob_heads_rp": "./build/gallery/mob_heads_rp"
+          "more_mob_heads_rp": "./build/gallery/more_mob_heads_rp",
+          "mmh_v2": "./build/gallery/mmh_v2"
         }
       }
     },

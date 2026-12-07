@@ -15,8 +15,8 @@
     "more_mob_heads_bp": "./packs/more_mob_heads_bp",
     "wandering_trades": "./packs/wandering_trades",
     "hermit_trades": "./packs/hermit_trades",
-    "mob_heads_vt_rp": "./packs/mob_heads_vt_rp",
-    "mob_heads_rp": "./packs/mob_heads_rp",
+    "more_mob_heads_rp": "./packs/more_mob_heads_rp",
+    "mmh_v2": "./packs/mmh_v2",
     "hermit_heads_bp": "./packs/hermit_heads_bp",
     "hermit_heads_rp": "./packs/hermit_heads_rp",
     "combined_trades": "./packs/combined_trades"
@@ -42,8 +42,8 @@
           "more_mob_heads_bp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/more_mob_heads_bp",
           "wandering_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/wandering_trades_bp",
           "hermit_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/hermit_trades_bp",
-          "mob_heads_vt_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/mob_heads_vt_rp",
-          "mob_heads_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/mob_heads_rp",
+          "more_mob_heads_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/more_mob_heads_rp",
+          "mmh_v2": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/mmh_v2",
           "hermit_heads_bp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/hermit_heads_bp",
           "hermit_heads_rp": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_resource_packs/hermit_heads_rp",
           "combined_trades": "%APPDATA%/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/combined_trades_bp"
@@ -65,8 +65,8 @@
           "more_mob_heads_bp": "./build/library/more_mob_heads_bp",
           "wandering_trades": "./build/library/wandering_trades_bp",
           "hermit_trades": "./build/library/hermit_trades_bp",
-          "mob_heads_vt_rp": "./build/library/mob_heads_vt_rp",
-          "mob_heads_rp": "./build/library/mob_heads_rp",
+          "more_mob_heads_rp": "./build/library/more_mob_heads_rp",
+          "mmh_v2": "./build/library/mmh_v2",
           "hermit_heads_bp": "./build/library/hermit_heads_bp",
           "hermit_heads_rp": "./build/library/hermit_heads_rp",
           "combined_trades": "./build/library/combined_trades_bp"
@@ -96,8 +96,8 @@
           "more_mob_heads_bp": "./build/test/more_mob_heads_bp",
           "wandering_trades": "./build/test-variants/wandering_trades_bp",
           "hermit_trades": "./build/test-variants/hermit_trades_bp",
-          "mob_heads_vt_rp": "./build/test/mob_heads_vt_rp",
-          "mob_heads_rp": "./build/test-variants/mob_heads_rp",
+          "more_mob_heads_rp": "./build/test/more_mob_heads_rp",
+          "mmh_v2": "./build/test-variants/mmh_v2",
           "hermit_heads_bp": "./build/test/hermit_heads_bp",
           "hermit_heads_rp": "./build/test/hermit_heads_rp",
           "combined_trades": "./build/test/combined_trades_bp"
