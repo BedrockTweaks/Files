@@ -1,12 +1,11 @@
-import { Buffer } from 'node:buffer';
-import { mkdir, readFile, readdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parse } from 'jsonc-parser';
-import manifest from '../packs/more_mob_heads_bp/manifest.json' with { type: 'json' };
 
 interface EventNode {
   add?: { component_groups: string[] };
+  filters?: unknown;
   sequence?: EventNode[];
   randomize?: (EventNode & { weight?: number })[];
   first_valid?: EventNode[];
@@ -17,57 +16,6 @@ interface NativeEntity {
   component_groups: Record<string, Record<string, { value?: number }>>;
   events: Record<string, EventNode>;
 }
-type Tag = { type: 1 | 3 | 5; value: number }
-  | { type: 4; value: bigint } | { type: 8; value: string }
-  | { type: 9; subtype: number; value: Tag[] }
-  | { type: 10; value: Record<string, Tag> };
-const int = (value: number): Tag => ({ type: 3, value });
-const byte = (value: number): Tag => ({ type: 1, value });
-const text = (value: string): Tag => ({ type: 8, value });
-const compound = (value: Record<string, Tag>): Tag => ({ type: 10, value });
-const list = (subtype: number, value: Tag[]): Tag => ({ type: 9, subtype, value });
-const ints = (value: number[]): Tag => list(3, value.map(int));
-const floats = (value: number[]): Tag =>
-  list(5, value.map(value => ({ type: 5, value })));
-
-function stringBytes(value: string): Buffer {
-  const content = Buffer.from(value), length = Buffer.alloc(2);
-
-  length.writeUInt16LE(content.length);
-
-  return Buffer.concat([length, content]);
-}
-
-function payload(tag: Tag): Buffer {
-  const data = Buffer.alloc(tag.type === 4 ? 8 : 4);
-
-  switch (tag.type) {
-    case 1: return Buffer.from([tag.value & 255]);
-    case 3: data.writeInt32LE(tag.value);
-
-      return data;
-    case 4: data.writeBigInt64LE(tag.value);
-
-      return data;
-    case 5: data.writeFloatLE(tag.value);
-
-      return data;
-    case 8: return stringBytes(tag.value);
-    case 9:
-      data.writeInt32LE(tag.value.length);
-
-      return Buffer.concat([
-        Buffer.from([tag.subtype]), data, ...tag.value.map(payload),
-      ]);
-    case 10:
-      return Buffer.concat([
-        ...Object.entries(tag.value).flatMap(([name, value]) => [
-          Buffer.from([value.type]), stringBytes(name), payload(value),
-        ]), Buffer.from([0]),
-      ]);
-  }
-}
-
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const samples = process.argv[2];
 
@@ -83,9 +31,6 @@ const upstream: { catalog: { entries: { id: string; source: string }[] } }
     path.join(root, 'data/upstream/vanilla-tweaks.json'), 'utf8',
   ));
 const sourceById = new Map(upstream.catalog.entries.map(entry => [entry.id, entry]));
-const directory = path.join(
-  root, 'packs/more_mob_heads_bp/structures', manifest.namespace, 'gallery',
-);
 const colors = [
   'white', 'orange', 'magenta', 'light_blue', 'yellow', 'lime', 'pink', 'gray',
   'light_gray', 'cyan', 'purple', 'blue', 'brown', 'green', 'red', 'black',
@@ -118,8 +63,6 @@ for (const file of await readdir(nativeDirectory)) {
   nativeEntities.set(entity.description.identifier, entity);
 }
 
-await mkdir(directory, { recursive: true });
-
 for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
   const source = sourceById.get(head.id)?.source;
   const entityName = source?.match(/entities\/([^/.]+)(?:\/[^.]*)?\.json$/)?.[1];
@@ -138,8 +81,6 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
   }
 
   const groups = native.component_groups ?? {};
-  const appearance = (name: string): boolean => Object.keys(groups[name] ?? {})
-    .some(key => /minecraft:(variant|mark_variant|skin_id|color|color2)$/.test(key));
 
   const collect = (node: EventNode | undefined, depth = 0): string[] => {
     if (!node || depth > 12) {
@@ -158,14 +99,21 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
     ];
   };
 
-  const base = [...new Set([
-    ...collect(native.events['minecraft:entity_spawned']),
-    ...collect(native.events['minecraft:ageable_grow_up'] ?? native.events.grow_up),
-  ])].filter(name => !appearance(name)
-    && !groups[name]?.['minecraft:is_baby']
-    && !groups[name]?.['minecraft:transformation']
-    && !/baby|jockey|invulnerable|zombification/.test(name));
+  const variantEvents: string[] = [];
   const selected: string[] = [];
+
+  const addsGroup = (node: EventNode, name: string, depth = 0): boolean => {
+    if (depth > 12 || node.filters) {
+      return false;
+    }
+
+    const target = node.trigger && native.events[node.trigger];
+
+    return node.add?.component_groups.includes(name) === true
+      || node.sequence?.some(step => addsGroup(step, name, depth + 1)) === true
+      || (!!target && addsGroup(target, name, depth + 1));
+  };
+
   const refreshEvents: string[] = [];
   const properties: Record<string, string | boolean> = {};
   let variant: number | undefined;
@@ -182,6 +130,7 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
     }
 
     selected.push(...collect(native.events[id]));
+    variantEvents.push(id);
   };
 
   const group = (name: string): void => {
@@ -190,6 +139,12 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
     }
 
     selected.push(name);
+    const matchingEvent = Object.keys(native.events).find(id =>
+      !id.startsWith('minecraft:entity_') && addsGroup(native.events[id], name));
+
+    if (matchingEvent) {
+      variantEvents.push(matchingEvent);
+    }
   };
 
   const byVariant = (value: number): void => {
@@ -198,7 +153,7 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
       groups[name]['minecraft:variant']?.value === value);
 
     if (name) {
-      selected.push(name);
+      group(name);
     }
   };
 
@@ -295,7 +250,9 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
   } else if (type === 'slime' || type === 'magma_cube') {
     byVariant(1);
   } else if (type === 'creeper') {
-    event('minecraft:become_charged');
+    if (bare.startsWith('charged_')) {
+      event('minecraft:become_charged');
+    }
   } else if (type === 'snow_golem') {
     event('minecraft:on_sheared');
   } else if (type === 'goat' && bare === 'screaming_goat') {
@@ -328,52 +285,20 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
     throw new Error(`${head.id}: invalid color`);
   }
 
-  const values: Record<string, Tag> = {
-    identifier: text(`minecraft:${type}`),
-    Pos: floats([0.5, 0, 0.5]), Rotation: floats([180, 0]),
-    UniqueID: { type: 4, value: -1n }, IsBaby: byte(0), Persistent: byte(1),
-    Silent: byte(1), Invulnerable: byte(1),
-    Variant: int(variant ?? 0), MarkVariant: int(markVariant ?? 0),
-    SkinID: int(skinId ?? 0),
-    Color: byte(color ?? 0), Color2: byte(0),
-    definitions: list(8,
-      [native.description.identifier, ...new Set([...base, ...selected])]
-        .map(value => text('+' + value))),
-    Tags: list(8, [text(`${manifest.namespace}:gallery`)]),
-  };
-
-  if (customName) {
-    values.CustomName = text(customName);
-  }
-
-  if (type === 'tadpole') {
-    values.Age = int(-2147483648);
-  }
-
   for (const key of Object.keys(properties)) {
     if (!native.description.properties?.[key]) {
       throw new Error(`${head.id}: missing native property ${key}`);
     }
   }
 
-  const structure = compound({
-    format_version: int(1), size: ints([1, 1, 1]),
-    structure_world_origin: ints([0, 0, 0]),
-    structure: compound({
-      block_indices: list(9, [ints([-1]), ints([-1])]),
-      entities: list(10, [compound(values)]),
-      palette: compound({ default: compound({
-        block_palette: list(10, []), block_position_data: compound({}),
-      }) }),
-    }),
-  });
+  const adultEvent = ['minecraft:ageable_grow_up', 'grow_up', 'spawn_adult',
+    'minecraft:spawn_adult'].find(id => native.events[id]);
 
-  await writeFile(path.join(directory, `${head.id}.mcstructure`), Buffer.concat([
-    Buffer.from([10, 0, 0]), payload(structure),
-  ]));
   result.push({
-    id: head.id, name: head.name, entity: native.description.identifier,
-    properties, refreshEvents, customName, note,
+    id: head.id,
+    name: head.name,
+    entity: native.description.identifier.replace(/_v2$/, ''),
+    properties, adultEvent, variantEvents, refreshEvents, customName, note,
     pool: ['axolotl', 'cod', 'salmon', 'pufferfish', 'tropicalfish', 'squid',
       'glow_squid', 'guardian', 'elder_guardian', 'dolphin', 'tadpole',
       'nautilus', 'zombie_nautilus'].includes(type)
@@ -388,4 +313,4 @@ for (const head of catalog.filter(entry => entry.kind === 'mob_head')) {
 
 await writeFile(path.join(root, 'data/mob-head-gallery.json'),
   JSON.stringify(result, null, 2) + '\n');
-console.info(`Prepared ${result.length} vanilla gallery specimens.`);
+console.info(`Prepared ${result.length} gallery spawn entries.`);

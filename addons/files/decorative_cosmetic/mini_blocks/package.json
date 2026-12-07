@@ -18,8 +18,7 @@
     "lint": "eslint .",
     "test": "node --test tests/*.test.mjs",
     "test:mc": "yarn build:test && yarn run -T bc-bds run --packs ./build/test --tag mini_blocks_base --expect-registered 7",
-    "audit:items": "node tools/audit-items.ts",
-    "test:gallery": "bc-builder build gallery-test.json test && yarn run -T bc-bds run --packs ./build/gallery --tag mob_heads_gallery --expect-registered 1"
+    "audit:items": "node tools/audit-items.ts"
   },
   "dependencies": {
     "@bedrock-core/server": "0.4.0",

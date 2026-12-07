@@ -4,6 +4,10 @@
     "name": "Aggressive Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_aggressive"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -17,6 +21,7 @@
     "name": "Allay Head",
     "entity": "minecraft:allay",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -28,6 +33,11 @@
     "name": "Angry Ashen Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_ashen",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -43,6 +53,10 @@
     "name": "Angry Bee Head",
     "entity": "minecraft:bee",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "attacked"
+    ],
     "refreshEvents": [
       "attacked"
     ],
@@ -56,6 +70,11 @@
     "name": "Angry Black Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_black",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -71,6 +90,11 @@
     "name": "Angry Chestnut Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_chestnut",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -86,6 +110,11 @@
     "name": "Angry Pale Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_pale",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -101,6 +130,11 @@
     "name": "Angry Pollinated Bee Head",
     "entity": "minecraft:bee",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "collected_nectar",
+      "attacked"
+    ],
     "refreshEvents": [
       "attacked"
     ],
@@ -114,6 +148,11 @@
     "name": "Angry Rusty Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_rusty",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -129,6 +168,11 @@
     "name": "Angry Snowy Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_snowy",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -144,6 +188,11 @@
     "name": "Angry Spotted Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_spotted",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -159,6 +208,11 @@
     "name": "Angry Striped Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_striped",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -174,6 +228,11 @@
     "name": "Angry Woods Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_woods",
+      "minecraft:become_angry"
+    ],
     "refreshEvents": [
       "minecraft:become_angry"
     ],
@@ -189,6 +248,8 @@
     "name": "Armadillo Head",
     "entity": "minecraft:armadillo",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -198,8 +259,12 @@
   {
     "id": "armorer_villager_head",
     "name": "Armorer Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_armorer"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -214,6 +279,10 @@
     "name": "Ashen Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_ashen"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -227,6 +296,7 @@
     "name": "Bat Head",
     "entity": "minecraft:bat",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -238,6 +308,8 @@
     "name": "Bee Head",
     "entity": "minecraft:bee",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -249,6 +321,8 @@
     "name": "Black and White Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -262,6 +336,10 @@
     "name": "Black Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_midnight_cat"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -275,6 +353,10 @@
     "name": "Black Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_black"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -289,6 +371,8 @@
     "name": "Black Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -302,6 +386,8 @@
     "name": "Black Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -315,6 +401,10 @@
     "name": "Black Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_black"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -328,6 +418,7 @@
     "name": "Blaze Head",
     "entity": "minecraft:blaze",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -339,6 +430,8 @@
     "name": "Blue Axolotl Head",
     "entity": "minecraft:axolotl",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -352,6 +445,7 @@
     "name": "Blue Parrot Head",
     "entity": "minecraft:parrot",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -365,6 +459,8 @@
     "name": "Blue Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -378,6 +474,7 @@
     "name": "Blue Wither Projectile Head",
     "entity": "minecraft:wither",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "Projectile head; wither reference",
@@ -389,6 +486,7 @@
     "name": "Bogged Head",
     "entity": "minecraft:bogged",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -400,6 +498,7 @@
     "name": "Breeze Head",
     "entity": "minecraft:breeze",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -411,6 +510,8 @@
     "name": "British Shorthair Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -424,6 +525,10 @@
     "name": "Brown Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_brown"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -438,6 +543,8 @@
     "name": "Brown Llama Head",
     "entity": "minecraft:llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -452,6 +559,10 @@
     "name": "Brown Mooshroom Head",
     "entity": "minecraft:mooshroom",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_brown_adult"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -466,6 +577,10 @@
     "name": "Brown Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_brown"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -479,6 +594,8 @@
     "name": "Brown Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -492,6 +609,8 @@
     "name": "Brown Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -505,6 +624,8 @@
     "name": "Brown Trader Llama Head",
     "entity": "minecraft:trader_llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -517,8 +638,12 @@
   {
     "id": "butcher_villager_head",
     "name": "Butcher Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_butcher"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -533,6 +658,8 @@
     "name": "Calico Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -546,6 +673,8 @@
     "name": "Camel Head",
     "entity": "minecraft:camel",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -557,6 +686,7 @@
     "name": "Camel Husk Head",
     "entity": "minecraft:camel_husk",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -566,8 +696,12 @@
   {
     "id": "cartographer_villager_head",
     "name": "Cartographer Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_cartographer"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -582,6 +716,7 @@
     "name": "Cave Spider Head",
     "entity": "minecraft:cave_spider",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -593,6 +728,9 @@
     "name": "Charged Creeper Head",
     "entity": "minecraft:creeper",
     "properties": {},
+    "variantEvents": [
+      "minecraft:become_charged"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -604,6 +742,10 @@
     "name": "Chestnut Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_chestnut"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -618,6 +760,10 @@
     "name": "Chestnut Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_chestnut"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -629,8 +775,12 @@
   {
     "id": "cleric_villager_head",
     "name": "Cleric Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_cleric"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -645,6 +795,7 @@
     "name": "Cod Head",
     "entity": "minecraft:cod",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -658,6 +809,8 @@
     "properties": {
       "minecraft:climate_variant": "cold"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -671,6 +824,8 @@
     "properties": {
       "minecraft:climate_variant": "cold"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -682,6 +837,9 @@
     "name": "Cold Frog Head",
     "entity": "minecraft:frog",
     "properties": {},
+    "variantEvents": [
+      "spawn_cold"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -697,6 +855,8 @@
     "properties": {
       "minecraft:climate_variant": "cold"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -708,6 +868,10 @@
     "name": "Cold Strider Head",
     "entity": "minecraft:strider",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "start_suffocating"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -722,6 +886,7 @@
       "minecraft:oxidation_level": "unoxidized",
       "minecraft:is_waxed": true
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -735,6 +900,7 @@
     "properties": {
       "minecraft:variant": "coral"
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -746,6 +912,7 @@
     "name": "Creaking Head",
     "entity": "minecraft:creaking",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -757,6 +924,10 @@
     "name": "Creamy Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_creamy"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -771,6 +942,8 @@
     "name": "Creamy Llama Head",
     "entity": "minecraft:llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -785,6 +958,8 @@
     "name": "Creamy Trader Llama Head",
     "entity": "minecraft:trader_llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -799,6 +974,8 @@
     "name": "Cyan Axolotl Head",
     "entity": "minecraft:axolotl",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -812,6 +989,8 @@
     "name": "Cyan Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -825,6 +1004,10 @@
     "name": "Dark Brown Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_darkbrown"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -839,6 +1022,7 @@
     "name": "Dolphin Head",
     "entity": "minecraft:dolphin",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -850,6 +1034,8 @@
     "name": "Donkey Head",
     "entity": "minecraft:donkey",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -861,6 +1047,7 @@
     "name": "Drowned Head",
     "entity": "minecraft:drowned",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -872,6 +1059,7 @@
     "name": "Elder Guardian Head",
     "entity": "minecraft:elder_guardian",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -883,6 +1071,7 @@
     "name": "Enderman Head",
     "entity": "minecraft:enderman",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -894,6 +1083,7 @@
     "name": "Endermite Head",
     "entity": "minecraft:endermite",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -905,6 +1095,7 @@
     "name": "Evoker Head",
     "entity": "minecraft:evocation_illager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -919,6 +1110,7 @@
       "minecraft:oxidation_level": "exposed",
       "minecraft:is_waxed": true
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -928,8 +1120,12 @@
   {
     "id": "farmer_villager_head",
     "name": "Farmer Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_farmer"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -942,8 +1138,12 @@
   {
     "id": "fisherman_villager_head",
     "name": "Fisherman Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_fisherman"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -956,8 +1156,12 @@
   {
     "id": "fletcher_villager_head",
     "name": "Fletcher Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_fletcher"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -972,6 +1176,8 @@
     "name": "Fox Head",
     "entity": "minecraft:fox",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -985,6 +1191,7 @@
     "name": "Ghast Head",
     "entity": "minecraft:ghast",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -996,6 +1203,8 @@
     "name": "Ginger Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1009,6 +1218,8 @@
     "name": "Glow Squid Head",
     "entity": "minecraft:glow_squid",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1020,6 +1231,8 @@
     "name": "Goat Head",
     "entity": "minecraft:goat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1031,6 +1244,8 @@
     "name": "Gold Axolotl Head",
     "entity": "minecraft:axolotl",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1044,6 +1259,10 @@
     "name": "Gold Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [
+      "in_desert"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1057,6 +1276,10 @@
     "name": "Gray Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_gray"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1071,6 +1294,8 @@
     "name": "Gray Llama Head",
     "entity": "minecraft:llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1085,6 +1310,7 @@
     "name": "Gray Parrot Head",
     "entity": "minecraft:parrot",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1098,6 +1324,8 @@
     "name": "Gray Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1111,6 +1339,8 @@
     "name": "Gray Trader Llama Head",
     "entity": "minecraft:trader_llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1125,6 +1355,7 @@
     "name": "Green Parrot Head",
     "entity": "minecraft:parrot",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1138,6 +1369,8 @@
     "name": "Green Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1151,6 +1384,7 @@
     "name": "Guardian Head",
     "entity": "minecraft:guardian",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1162,6 +1396,8 @@
     "name": "Happy Ghast Head",
     "entity": "minecraft:happy_ghast",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1173,6 +1409,8 @@
     "name": "Hoglin Head",
     "entity": "minecraft:hoglin",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1184,6 +1422,7 @@
     "name": "Husk Head",
     "entity": "minecraft:husk",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1195,6 +1434,7 @@
     "name": "Illusioner Head",
     "entity": "minecraft:evocation_illager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "Java-only mob; evoker reference",
@@ -1206,6 +1446,7 @@
     "name": "Iron Golem Head",
     "entity": "minecraft:iron_golem",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1217,6 +1458,8 @@
     "name": "jeb_ Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "jeb_",
     "note": "",
@@ -1230,6 +1473,8 @@
     "name": "Jellie Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1243,6 +1488,10 @@
     "name": "Lazy Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_lazy"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1254,8 +1503,12 @@
   {
     "id": "leatherworker_villager_head",
     "name": "Leatherworker Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_leatherworker"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1268,8 +1521,12 @@
   {
     "id": "librarian_villager_head",
     "name": "Librarian Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_librarian"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1284,6 +1541,7 @@
     "name": "Light Blue Parrot Head",
     "entity": "minecraft:parrot",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1297,6 +1555,8 @@
     "name": "Light Blue Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1310,6 +1570,8 @@
     "name": "Light Gray Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1323,6 +1585,8 @@
     "name": "Lime Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1336,6 +1600,8 @@
     "name": "Lucy Axolotl Head",
     "entity": "minecraft:axolotl",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1349,6 +1615,8 @@
     "name": "Magenta Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1362,6 +1630,9 @@
     "name": "Magma Cube Head",
     "entity": "minecraft:magma_cube",
     "properties": {},
+    "variantEvents": [
+      "spawn_small"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1373,8 +1644,12 @@
   {
     "id": "mason_villager_head",
     "name": "Mason Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_mason"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1389,6 +1664,8 @@
     "name": "Mule Head",
     "entity": "minecraft:mule",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1400,6 +1677,8 @@
     "name": "Nautilus Shell",
     "entity": "minecraft:nautilus",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1409,8 +1688,10 @@
   {
     "id": "nitwit_villager_head",
     "name": "Nitwit Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1425,6 +1706,8 @@
     "name": "Ocelot Head",
     "entity": "minecraft:ocelot",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1436,6 +1719,8 @@
     "name": "Orange Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1452,6 +1737,7 @@
       "minecraft:oxidation_level": "oxidized",
       "minecraft:is_waxed": true
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1463,6 +1749,10 @@
     "name": "Pale Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_pale"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1476,6 +1766,8 @@
     "name": "Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1489,6 +1781,7 @@
     "name": "Parched Head",
     "entity": "minecraft:parched",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1500,6 +1793,8 @@
     "name": "Persian Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1513,6 +1808,7 @@
     "name": "Phantom Head",
     "entity": "minecraft:phantom",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1524,6 +1820,7 @@
     "name": "Piglin Brute Head",
     "entity": "minecraft:piglin_brute",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1535,6 +1832,7 @@
     "name": "Pillager Head",
     "entity": "minecraft:pillager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1546,6 +1844,8 @@
     "name": "Pink Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1559,6 +1859,10 @@
     "name": "Playful Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_playful"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1572,6 +1876,8 @@
     "name": "Polar Bear Head",
     "entity": "minecraft:polar_bear",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1583,6 +1889,10 @@
     "name": "Pollinated Bee Head",
     "entity": "minecraft:bee",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "collected_nectar"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1594,6 +1904,9 @@
     "name": "Pufferfish Head",
     "entity": "minecraft:pufferfish",
     "properties": {},
+    "variantEvents": [
+      "minecraft:to_full_puff"
+    ],
     "refreshEvents": [
       "minecraft:to_full_puff"
     ],
@@ -1609,6 +1922,8 @@
     "name": "Purple Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1622,6 +1937,8 @@
     "name": "Ragdoll Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1635,6 +1952,7 @@
     "name": "Ravager Head",
     "entity": "minecraft:ravager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1646,6 +1964,10 @@
     "name": "Red Mooshroom Head",
     "entity": "minecraft:mooshroom",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_red_adult"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1659,6 +1981,7 @@
     "name": "Red Parrot Head",
     "entity": "minecraft:parrot",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1672,6 +1995,8 @@
     "name": "Red Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1685,6 +2010,10 @@
     "name": "Rusty Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_rusty"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1698,6 +2027,7 @@
     "name": "Salmon Head",
     "entity": "minecraft:salmon",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1709,6 +2039,8 @@
     "name": "Salt and Pepper Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1722,6 +2054,10 @@
     "name": "Screaming Goat Head",
     "entity": "minecraft:goat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:born_screamer"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1733,8 +2069,12 @@
   {
     "id": "shepherd_villager_head",
     "name": "Shepherd Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_sheperd"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1749,6 +2089,7 @@
     "name": "Shulker Head",
     "entity": "minecraft:shulker",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1762,6 +2103,8 @@
     "name": "Siamese Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1775,6 +2118,7 @@
     "name": "Silverfish Head",
     "entity": "minecraft:silverfish",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1786,6 +2130,7 @@
     "name": "Skeleton Horse Head",
     "entity": "minecraft:skeleton_horse",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1797,6 +2142,9 @@
     "name": "Slime Head",
     "entity": "minecraft:slime",
     "properties": {},
+    "variantEvents": [
+      "spawn_small"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1810,6 +2158,8 @@
     "name": "Sniffer Head",
     "entity": "minecraft:sniffer",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1821,6 +2171,8 @@
     "name": "Snow Fox Head",
     "entity": "minecraft:fox",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1834,6 +2186,9 @@
     "name": "Snow Golem Head",
     "entity": "minecraft:snow_golem",
     "properties": {},
+    "variantEvents": [
+      "minecraft:on_sheared"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1845,6 +2200,10 @@
     "name": "Snowy Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_snowy"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1858,6 +2217,7 @@
     "name": "Spider Head",
     "entity": "minecraft:spider",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1869,6 +2229,10 @@
     "name": "Spotted Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_spotted"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1882,6 +2246,8 @@
     "name": "Squid Head",
     "entity": "minecraft:squid",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1893,6 +2259,7 @@
     "name": "Stray Head",
     "entity": "minecraft:stray",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1904,6 +2271,10 @@
     "name": "Strider Head",
     "entity": "minecraft:strider",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "stop_suffocating"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1915,6 +2286,10 @@
     "name": "Striped Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_striped"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1928,6 +2303,8 @@
     "name": "Tabby Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1941,6 +2318,7 @@
     "name": "Tadpole Head",
     "entity": "minecraft:tadpole",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1954,6 +2332,8 @@
     "properties": {
       "minecraft:climate_variant": "temperate"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1967,6 +2347,8 @@
     "properties": {
       "minecraft:climate_variant": "temperate"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1978,6 +2360,9 @@
     "name": "Temperate Frog Head",
     "entity": "minecraft:frog",
     "properties": {},
+    "variantEvents": [
+      "spawn_temperate"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -1993,6 +2378,8 @@
     "properties": {
       "minecraft:climate_variant": "temperate"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2006,6 +2393,7 @@
     "properties": {
       "minecraft:variant": "default"
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2017,6 +2405,8 @@
     "name": "The Killer Bunny Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "Java-only variant; white rabbit reference",
@@ -2030,6 +2420,8 @@
     "name": "Toast Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "Toast",
     "note": "",
@@ -2041,8 +2433,12 @@
   {
     "id": "toolsmith_villager_head",
     "name": "Toolsmith Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_toolsmith"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2057,6 +2453,7 @@
     "name": "Tropical Fish Head",
     "entity": "minecraft:tropicalfish",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2068,6 +2465,8 @@
     "name": "Turtle Head",
     "entity": "minecraft:turtle",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2079,6 +2478,8 @@
     "name": "Tuxedo Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2092,6 +2493,7 @@
     "name": "Vex Head",
     "entity": "minecraft:vex",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2103,6 +2505,7 @@
     "name": "Vex Head",
     "entity": "minecraft:vex",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2112,8 +2515,12 @@
   {
     "id": "villager_head",
     "name": "Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_unskilled"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2128,6 +2535,7 @@
     "name": "Vindicator Head",
     "entity": "minecraft:vindicator",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2139,6 +2547,7 @@
     "name": "Wandering Trader Head",
     "entity": "minecraft:wandering_trader",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2150,6 +2559,7 @@
     "name": "Warden Head",
     "entity": "minecraft:warden",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2163,6 +2573,8 @@
     "properties": {
       "minecraft:climate_variant": "warm"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2176,6 +2588,8 @@
     "properties": {
       "minecraft:climate_variant": "warm"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2187,6 +2601,9 @@
     "name": "Warm Frog Head",
     "entity": "minecraft:frog",
     "properties": {},
+    "variantEvents": [
+      "spawn_warm"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2202,6 +2619,8 @@
     "properties": {
       "minecraft:climate_variant": "warm"
     },
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2213,6 +2632,10 @@
     "name": "Weak Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_weak"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2224,8 +2647,12 @@
   {
     "id": "weaponsmith_villager_head",
     "name": "Weaponsmith Villager Head",
-    "entity": "minecraft:villager_v2",
+    "entity": "minecraft:villager",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:become_weaponsmith"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2243,6 +2670,7 @@
       "minecraft:oxidation_level": "weathered",
       "minecraft:is_waxed": true
     },
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2254,6 +2682,8 @@
     "name": "White Cat Head",
     "entity": "minecraft:cat",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2267,6 +2697,10 @@
     "name": "White Horse Head",
     "entity": "minecraft:horse",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:make_white"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2281,6 +2715,8 @@
     "name": "White Llama Head",
     "entity": "minecraft:llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2295,6 +2731,8 @@
     "name": "White Rabbit Head",
     "entity": "minecraft:rabbit",
     "properties": {},
+    "adultEvent": "grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2308,6 +2746,8 @@
     "name": "White Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2321,6 +2761,8 @@
     "name": "White Trader Llama Head",
     "entity": "minecraft:trader_llama",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2335,6 +2777,8 @@
     "name": "Wild Axolotl Head",
     "entity": "minecraft:axolotl",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2348,6 +2792,7 @@
     "name": "Witch Head",
     "entity": "minecraft:witch",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2359,6 +2804,7 @@
     "name": "Wither Head",
     "entity": "minecraft:wither",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2370,6 +2816,7 @@
     "name": "Wither Projectile Head",
     "entity": "minecraft:wither",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "Projectile head; wither reference",
@@ -2381,6 +2828,10 @@
     "name": "Woods Wolf Head",
     "entity": "minecraft:wolf",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:spawn_wild_woods"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2394,6 +2845,10 @@
     "name": "Worried Panda Head",
     "entity": "minecraft:panda",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [
+      "minecraft:panda_worried"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2407,6 +2862,8 @@
     "name": "Yellow Sheep Head",
     "entity": "minecraft:sheep",
     "properties": {},
+    "adultEvent": "minecraft:ageable_grow_up",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2420,6 +2877,7 @@
     "name": "Zoglin Head",
     "entity": "minecraft:zoglin",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2429,8 +2887,9 @@
   {
     "id": "zombie_armorer_head",
     "name": "Zombie Armorer Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2443,8 +2902,9 @@
   {
     "id": "zombie_butcher_head",
     "name": "Zombie Butcher Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2457,8 +2917,9 @@
   {
     "id": "zombie_cartographer_head",
     "name": "Zombie Cartographer Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2471,8 +2932,11 @@
   {
     "id": "zombie_cleric_head",
     "name": "Zombie Cleric Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [
+      "minecraft:become_cleric"
+    ],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2485,8 +2949,9 @@
   {
     "id": "zombie_farmer_head",
     "name": "Zombie Farmer Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2499,8 +2964,9 @@
   {
     "id": "zombie_fisherman_head",
     "name": "Zombie Fisherman Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2513,8 +2979,9 @@
   {
     "id": "zombie_fletcher_head",
     "name": "Zombie Fletcher Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2529,6 +2996,8 @@
     "name": "Zombie Horse Head",
     "entity": "minecraft:zombie_horse",
     "properties": {},
+    "adultEvent": "minecraft:spawn_adult",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2538,8 +3007,9 @@
   {
     "id": "zombie_leatherworker_head",
     "name": "Zombie Leatherworker Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2552,8 +3022,9 @@
   {
     "id": "zombie_librarian_head",
     "name": "Zombie Librarian Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2566,8 +3037,9 @@
   {
     "id": "zombie_mason_head",
     "name": "Zombie Mason Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2580,8 +3052,9 @@
   {
     "id": "zombie_nitwit_head",
     "name": "Zombie Nitwit Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2594,8 +3067,9 @@
   {
     "id": "zombie_shepherd_head",
     "name": "Zombie Shepherd Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2608,8 +3082,9 @@
   {
     "id": "zombie_toolsmith_head",
     "name": "Zombie Toolsmith Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2622,8 +3097,9 @@
   {
     "id": "zombie_villager_head",
     "name": "Zombie Villager Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2636,8 +3112,9 @@
   {
     "id": "zombie_weaponsmith_head",
     "name": "Zombie Weaponsmith Head",
-    "entity": "minecraft:zombie_villager_v2",
+    "entity": "minecraft:zombie_villager",
     "properties": {},
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",
@@ -2652,6 +3129,8 @@
     "name": "Zombified Piglin Head",
     "entity": "minecraft:zombie_pigman",
     "properties": {},
+    "adultEvent": "spawn_adult",
+    "variantEvents": [],
     "refreshEvents": [],
     "customName": "",
     "note": "",

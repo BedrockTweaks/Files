@@ -17,3 +17,7 @@ export function namespaceFor(kind: string): string {
 export function identifier(entry: { id: string; kind: string }): string {
   return `${namespaceFor(entry.kind)}:${entry.id}`;
 }
+
+export function mobHeadGeometry(id: string): string {
+  return `geometry.${moreMobHeads.namespace}.${id}`;
+}

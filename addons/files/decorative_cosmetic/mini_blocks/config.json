@@ -83,7 +83,10 @@
           "i18n": false,
           "ui-compiler": false,
           "manifest": {
-            "manifestPath": "./packs/mini_blocks_bp/manifest.test.json"
+            "manifestPath": [
+              "./packs/mini_blocks_bp/manifest.test.json",
+              "./packs/more_mob_heads_bp/manifest.test.json"
+            ]
           },
           "bundler": {
             "tsconfig": "tsconfig.test.json"

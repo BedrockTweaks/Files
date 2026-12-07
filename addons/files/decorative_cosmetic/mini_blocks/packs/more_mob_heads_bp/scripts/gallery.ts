@@ -6,21 +6,24 @@ import {
 import data from '@/data/mob-head-gallery.json';
 import manifest from '../manifest.json';
 import {
-  cellDepth, cellHeight, cellWidth, columns, galleryButtonIndex, galleryCell,
+  cellDepth, cellHeight, cellWidth, columns, galleryButton, galleryButtonIndex,
+  galleryCell, galleryView,
 } from './gallery-layout.ts';
 
-export interface GalleryEntry {
+interface GalleryEntry {
   id: string;
   name: string;
   entity: string;
   properties: Record<string, string | boolean | undefined>;
+  adultEvent?: string;
+  variantEvents: string[];
   refreshEvents: string[];
   customName: string;
   note: string;
   pool: string;
   expected: { variant?: number; markVariant?: number; skinId?: number; color?: number };
 }
-export interface GalleryState {
+interface GalleryState {
   dimension: string;
   origin: Vector3;
   ids: string[];
@@ -29,16 +32,16 @@ export interface GalleryState {
   areas: string[];
 }
 
-export const galleryEntries: GalleryEntry[] = data;
-export const galleryTag = `${manifest.namespace}:gallery`;
-export const galleryIndexKey = `${manifest.namespace}:gallery_index`;
-const anchorKey = `${manifest.namespace}:gallery_anchor`;
+const galleryEntries: GalleryEntry[] = data;
+const galleryTag = `${manifest.namespace}_gallery:display`;
+const galleryIndexKey = `${manifest.namespace}_gallery:index`;
+const anchorKey = `${manifest.namespace}_gallery:anchor`;
 const byId = new Map(galleryEntries.map(entry => [entry.id, entry]));
 let cached: GalleryState | undefined;
 let cachedText: string | undefined;
 let busy = false;
 
-export function galleryState(): GalleryState | undefined {
+function galleryState(): GalleryState | undefined {
   const value = world.getDynamicProperty(galleryTag);
 
   if (typeof value !== 'string') {
@@ -102,7 +105,7 @@ function anchor(entity: Entity, position: Vector3, index: number): void {
   entity.extinguishFire();
 }
 
-export function equipGalleryHead(player: Player, id: string): void {
+function equipGalleryHead(player: Player, id: string): void {
   const entry = byId.get(id);
   const equipment = player.getComponent('minecraft:equippable');
 
@@ -119,27 +122,72 @@ export function equipGalleryHead(player: Player, id: string): void {
   }
 }
 
-export async function buildGalleryCell(
+function spawnSpecimen(
+  dimension: Dimension, position: Vector3, entry: GalleryEntry, index: number,
+): Entity | undefined {
+  let mob: Entity | undefined;
+
+  try {
+    mob = dimension.spawnEntity(entry.entity, position, {
+      initialPersistence: true, initialRotation: 180,
+    });
+
+    mob.addTag(galleryTag);
+
+    if (entry.adultEvent && mob.hasComponent('minecraft:is_baby')) {
+      mob.triggerEvent(entry.adultEvent);
+    }
+
+    for (const event of entry.variantEvents) {
+      mob.triggerEvent(event);
+    }
+
+    for (const [name, value] of Object.entries(entry.properties)) {
+      if (value !== undefined) {
+        mob.setProperty(name, value);
+      }
+    }
+
+    const color = mob.getComponent('minecraft:color');
+
+    if (color && entry.expected.color !== undefined) {
+      color.value = entry.expected.color;
+    }
+
+    mob.nameTag = entry.customName || `Vanilla: ${entry.name}`;
+    anchor(mob, position, index);
+
+    return mob;
+  } catch (error) {
+    if (mob?.isValid) {
+      mob.remove();
+    }
+
+    console.warn(`Gallery reference unavailable for ${entry.id}: ${error}`);
+
+    return undefined;
+  }
+}
+
+async function buildGalleryCell(
   dimension: Dimension, origin: Vector3, entry: GalleryEntry, index: number,
-): Promise<{ mob: Entity; stand: Entity }> {
+): Promise<void> {
   fill(dimension, origin, { x: 0, y: 0, z: 0 },
     { x: cellWidth - 1, y: 0, z: cellDepth - 1 }, 'minecraft:smooth_quartz');
   fill(dimension, origin, { x: 0, y: 1, z: 2 },
-    { x: 6, y: 7, z: 10 }, 'minecraft:barrier');
+    { x: 6, y: 7, z: cellDepth - 1 }, 'minecraft:barrier');
   fill(dimension, origin, { x: 1, y: 1, z: 3 },
-    { x: 5, y: 6, z: 9 }, `minecraft:${entry.pool === 'air' ? 'air' : entry.pool}`);
+    { x: 5, y: 6, z: cellDepth - 2 }, `minecraft:${entry.pool}`);
 
   if (entry.entity === 'minecraft:enderman') {
     fill(dimension, origin, { x: 0, y: 7, z: 2 },
-      { x: 6, y: 7, z: 10 }, 'minecraft:smooth_quartz');
+      { x: 6, y: 7, z: cellDepth - 1 },
+      'minecraft:smooth_quartz');
   }
 
-  const button = dimension.getBlock({
-    x: origin.x + 11, y: origin.y + 1, z: origin.z + 1,
-  });
-  const label = dimension.getBlock({
-    x: origin.x + 12, y: origin.y + 1, z: origin.z + 1,
-  });
+  const buttonPosition = galleryButton(origin);
+  const button = dimension.getBlock(buttonPosition);
+  const label = dimension.getBlock({ ...buttonPosition, x: buttonPosition.x + 1 });
 
   if (!button || !label) {
     throw new Error('Gallery blocks are not loaded.');
@@ -149,47 +197,13 @@ export async function buildGalleryCell(
     facing_direction: 1,
   }));
   label.setType('minecraft:standing_sign');
-  const sign = label.getComponent('minecraft:sign');
-
-  sign?.setText(`${index + 1}. ${entry.name}\nEquip head +\nboth hands\n${entry.note}`);
-  sign?.setWaxed(true);
   const mobPosition = {
     x: origin.x + 3.5, y: origin.y + (entry.pool === 'water' ? 2 : 1),
-    z: origin.z + 6.5,
+    z: origin.z + 5.5,
   };
 
-  world.structureManager.place(`${manifest.namespace}:gallery/${entry.id}`, dimension, {
-    x: Math.floor(mobPosition.x), y: mobPosition.y, z: Math.floor(mobPosition.z),
-  }, { includeBlocks: false, includeEntities: true });
-  const mob = dimension.getEntities({
-    type: entry.entity, tags: [galleryTag], location: mobPosition, maxDistance: 3,
-  })[0];
-
-  if (!mob) {
-    throw new Error(`Native specimen unavailable: ${entry.entity}`);
-  }
-
-  for (const [name, value] of Object.entries(entry.properties)) {
-    if (value !== undefined) {
-      mob.setProperty(name, value);
-    }
-  }
-
-  for (const event of entry.refreshEvents) {
-    mob.triggerEvent(event);
-  }
-
-  if (entry.expected.color !== undefined) {
-    const color = mob.getComponent('minecraft:color');
-
-    if (color) {
-      color.value = entry.expected.color;
-    }
-  }
-
-  mob.nameTag = entry.customName || `Vanilla: ${entry.name}`;
-  anchor(mob, mobPosition, index);
-  const standPosition = { x: origin.x + 12.5, y: origin.y + 1, z: origin.z + 6.5 };
+  const mob = spawnSpecimen(dimension, mobPosition, entry, index);
+  const standPosition = { x: origin.x + 8.5, y: origin.y + 1, z: origin.z + 5.5 };
   const stand = dimension.spawnEntity('minecraft:armor_stand', standPosition, {
     initialPersistence: true, initialRotation: 180,
   });
@@ -211,7 +225,25 @@ export async function buildGalleryCell(
 
   await system.waitTicks(1);
 
-  return { mob, stand };
+  let note = 'Reference unavailable';
+
+  if (mob?.isValid) {
+    const appearance: Record<string, number | undefined> = {
+      variant: mob.getComponent('minecraft:variant')?.value ?? 0,
+      markVariant: mob.getComponent('minecraft:mark_variant')?.value ?? 0,
+      skinId: mob.getComponent('minecraft:skin_id')?.value ?? 0,
+      color: mob.getComponent('minecraft:color')?.value,
+    };
+    const matches = Object.entries(entry.expected).every(([key, value]) =>
+      appearance[key] === value);
+
+    note = entry.note || (matches ? '' : 'Reference variant differs');
+  }
+
+  const sign = label.getComponent('minecraft:sign');
+
+  sign?.setText(`${index + 1}. ${entry.name}\nEquip head +\nboth hands\n${note}`);
+  sign?.setWaxed(true);
 }
 
 function removeAreas(dimension: Dimension, state: GalleryState): void {
@@ -222,7 +254,7 @@ function removeAreas(dimension: Dimension, state: GalleryState): void {
   }
 }
 
-export async function createGallery(
+async function createGallery(
   dimension: Dimension, origin: Vector3, entries: GalleryEntry[],
   progress?: (message: string) => void,
 ): Promise<GalleryState> {
@@ -252,12 +284,15 @@ export async function createGallery(
   const depth = Math.ceil(entries.length / columns) * cellDepth;
 
   try {
-    for (let z = 0; z < depth; z += 160) {
+    // The width can span ten chunks. Each band fits in ten chunks even when offset.
+    const bandDepth = 144;
+
+    for (let z = 0; z < depth; z += bandDepth) {
       const area = `bt_mh_gallery_${state.areas.length}`;
 
       const start = `${origin.x} ${origin.y} ${origin.z + z}`;
       const end = `${origin.x + width - 1} ${origin.y} `
-        + `${origin.z + Math.min(depth, z + 160) - 1}`;
+        + `${origin.z + Math.min(depth, z + bandDepth) - 1}`;
 
       dimension.runCommand(`tickingarea add ${start} ${end} ${area} true`);
       state.areas.push(area);
@@ -312,7 +347,7 @@ export async function createGallery(
   }
 }
 
-export async function clearGallery(): Promise<void> {
+async function clearGallery(): Promise<void> {
   const state = galleryState();
 
   if (busy) {
@@ -347,7 +382,7 @@ export async function clearGallery(): Promise<void> {
   }
 }
 
-export function useGalleryButton(player: Player, position: Vector3): boolean {
+function useGalleryButton(player: Player, position: Vector3): boolean {
   const state = galleryState();
 
   if (state?.dimension !== player.dimension.id) {
@@ -399,7 +434,7 @@ export function registerGallery(): void {
 
         createGallery(player.dimension, start, entries, progress)
           .then(() => {
-            player.teleport({ x: start.x + 11.5, y: start.y + 1, z: start.z + 0.5 });
+            player.teleport(galleryView(start), { rotation: { x: 0, y: 0 } });
             player.sendMessage(`Gallery ready: ${entries.length} heads. `
               + 'Display buttons equip your head and both hands. '
               + '/mobheads:galleryclear removes the gallery.');
@@ -453,7 +488,7 @@ export function registerGallery(): void {
 
         const cell = galleryCell(state.origin, index);
 
-        player.teleport({ x: cell.x + 11.5, y: cell.y + 1, z: cell.z + 0.5 }, {
+        player.teleport(galleryView(cell), {
           dimension: world.getDimension(state.dimension), rotation: { x: 0, y: 0 },
         });
       });

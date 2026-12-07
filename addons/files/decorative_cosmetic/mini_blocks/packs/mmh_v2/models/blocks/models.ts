@@ -1,24 +1,26 @@
 import type { GeometryDocument } from '@bedrock-core/bedrock-types';
 import type { ManyTemplate } from '@bedrock-core/builder-generator/templates';
 import models from '@/data/mob-head-models.json';
-import manifest from '@/more_mob_heads_bp/manifest.json';
+import { mobHeadGeometry } from '@/mini_blocks_bp/lib/identifiers';
 
 export default [
-  id => `${id}.geo`,
-  async (id) => {
+  ([shape]) => `${shape}.geo`,
+  async ([shape, ids]) => {
     const { default: document }: { default: GeometryDocument }
-      = await import(`./${id}.geo.json`, { with: { type: 'json' } });
+      = await import(`./${shape}.geo.json`, { with: { type: 'json' } });
+    const [model] = document['minecraft:geometry'] ?? [];
+
+    if (!model) {
+      throw new Error(`Missing model for ${shape}`);
+    }
 
     return {
       ...document,
-      'minecraft:geometry': document['minecraft:geometry']?.map(model => ({
+      'minecraft:geometry': ids.map(id => ({
         ...model,
-        description: {
-          ...model.description,
-          identifier: `geometry.${manifest.namespace}.${id}`,
-        },
+        description: { ...model.description, identifier: mobHeadGeometry(id) },
       })),
     };
   },
-  Object.keys(models),
-] satisfies ManyTemplate<string, GeometryDocument>;
+  Object.entries(models),
+] satisfies ManyTemplate<[string, string[]], GeometryDocument>;

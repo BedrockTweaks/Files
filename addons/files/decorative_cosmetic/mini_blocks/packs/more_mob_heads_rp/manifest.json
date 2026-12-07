@@ -1,6 +1,6 @@
 {
   "format_version": 3,
-  "namespace": "bt_dc_mmhvt",
+  "namespace": "bt_dc_mmh",
   "header": {
     "name": "More Mob Heads",
     "description": "Adds a chance to receive a mob's head upon killing it.",
@@ -22,5 +22,11 @@
       "DrAv0011"
     ],
     "product_type": "addon"
-  }
+  },
+  "dependencies": [
+    {
+      "uuid": "5023b0a9-636b-4b4a-ae30-6f4776dd7fb5",
+      "version": "0.1.0"
+    }
+  ]
 }

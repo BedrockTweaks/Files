@@ -56,7 +56,7 @@ function nativeShapeHash(bones) {
   return createHash('sha256').update(JSON.stringify(shape)).digest('hex');
 }
 
-test('vanilla head overrides cover the catalog and export complete models and textures', async () => {
+test('both resource packs provide models and textures for every shared head ID', async () => {
   const sourceAtlas = await read(path.join(source, 'textures/terrain_texture.json'));
   const atlas = await read(path.join(output, 'textures/terrain_texture.json'));
   const resourcePack = await read(path.join(source, 'manifest.json'));
@@ -80,13 +80,14 @@ test('vanilla head overrides cover the catalog and export complete models and te
     const file = `models/blocks/${id}.geo.json`;
     const authored = await read(path.join(source, file));
     const document = await read(path.join(output, file));
-    authored['minecraft:geometry'][0].description.identifier = `geometry.${namespace}.${id}`;
-    assert.deepEqual(document, authored, `${id} export`);
-    assert.equal(document['minecraft:geometry'].length, 1, id);
-    const model = document['minecraft:geometry'][0];
-    const { identifier, texture_width: width, texture_height: height } = model.description;
-    assert.equal(identifier, `geometry.${namespace}.${id}`);
-    models.set(id, model);
+    const [model] = authored['minecraft:geometry'];
+    const { texture_width: width, texture_height: height } = model.description;
+    const variants = assignments[id].map(head => ({
+      ...model,
+      description: { ...model.description, identifier: `geometry.${namespace}.${head}` },
+    }));
+    assert.deepEqual(document, { ...authored, 'minecraft:geometry': variants }, `${id} export`);
+    for (const variant of variants) models.set(variant.description.identifier, variant);
     const shape = structuredClone(model);
     delete shape.description.identifier;
     const signature = JSON.stringify(shape);
@@ -121,10 +122,20 @@ test('vanilla head overrides cover the catalog and export complete models and te
   const defaultModels = new Map((await read(path.join(root,
     'build/library/more_mob_heads_rp/models/blocks/head.geo.json')))['minecraft:geometry']
     .map(model => [model.description.identifier, model]));
-  assert.deepEqual([...defaultModels.keys()].sort(),
-    Object.keys(assignments).map(key => `geometry.${namespace}.${key}`).sort());
+  const geometryIds = heads.map(({ id }) => `geometry.${namespace}.${id}`).sort();
+  assert.deepEqual([...defaultModels.keys()].sort(), geometryIds);
+  assert.deepEqual([...models.keys()].sort(), geometryIds);
+  const classicAtlas = await read(path.join(root,
+    'build/library/more_mob_heads_rp/textures/terrain_texture.json'));
+  assert.deepEqual(Object.keys(classicAtlas.texture_data).sort(),
+    Object.keys(atlas.texture_data).sort());
   for (const { id } of heads) {
-    const model = models.get(modelKeys.get(id));
+    const model = models.get(`geometry.${namespace}.${id}`);
+    const classic = defaultModels.get(model.description.identifier);
+    assert.equal(classic.bones.length, 1);
+    assert.equal(classic.bones[0].cubes.length, 2);
+    assert.deepEqual(classicAtlas.texture_data[`${namespace}.${id}`].textures,
+      [`textures/mob_head/${id}`]);
     const { texture_width: width, texture_height: height } = model.description;
     const { 'minecraft:block': block } = await read(path.join(root,
       `build/library/more_mob_heads_bp/blocks/${id}.json`));

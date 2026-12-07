@@ -33,17 +33,20 @@ yarn workspace @bedrock-tweaks/mini_blocks test:mc
 
 The build writes individual packs to `build/library/`. The package command runs the BDS Runner optimizer and writes one directory per pack to `dist/` with its manifest at the root.
 
-Each pack declares its dependencies in `manifest.json`. Mini Blocks starts at the recipes pack, More Mob Heads starts at its behavior pack, and each trader pack depends on the content it offers. The add-on catalog declares `combined_trades_bp` as the combination for Wandering Trades and Hermit Trades.
+Each pack declares its dependencies in `manifest.json`. Mini Blocks starts at the recipes pack, and each trader pack depends on the content it offers. The add-on catalog declares `combined_trades_bp` as the combination for Wandering Trades and Hermit Trades.
 
-GameTest builds write to `build/test/`. The test manifests extend their pack manifests and select the GameTest entry point.
+Test builds write to `build/test/`. Their manifests extend the production manifests and select the test entry points.
 
 ## Vanilla mob heads
 
-The regular build exports the optional `mmh_v2` resource pack.
-Activate it above `more_mob_heads_rp` alongside `more_mob_heads_bp`.
-Edit shared head models in `packs/mmh_v2/models/blocks/`.
-`data/mob-head-models.json` assigns head variants to models. Variants with the same
-shape and UV layout share a model; each head keeps its own texture override.
+Use `more_mob_heads_bp` with one resource pack. `more_mob_heads_rp` gives
+each head the classic cube with its own skin. `mmh_v2` uses head shapes and
+textures based on the vanilla mobs. Both resource packs provide the same
+geometry IDs and texture keys, so switching visuals preserves items and blocks.
+
+Edit v2 models in `packs/mmh_v2/models/blocks/`. The
+`data/mob-head-models.json` map assigns heads to source models. Builder
+generates an entry under each head ID, so heads can share a source model.
 The models preserve the samples' cube sizes, inflation, relative part positions,
 and local rotations. A shared translation places each head's base on the block
 floor; `head_root` controls whole-model rotation. Vanilla UVs are retained, with
@@ -55,26 +58,27 @@ white rabbit base, and the jeb_ sheep has a static white fleece.
 
 ## Mob head gallery
 
-With More Mob Heads enabled, run `/mobheads:gallery` as an operator in a world
-with cheats and Normal difficulty. Fly above an empty area first: the command
-builds an elevated platform with 209 labeled displays, each containing a vanilla
-comparison mob and an armor stand wearing and holding the matching head.
-Each display's stone button replaces your helmet, main hand, and offhand with
-that head. The gallery reserves its space until removed.
+Run `yarn build:test` to enable the gallery commands in
+`build/test/more_mob_heads_bp`. Use that behavior pack and one More Mob Heads
+resource pack in a test world with cheats and Normal difficulty.
+
+Fly above an empty area and run `/mobheads:gallery` as an operator. The command
+spawns vanilla comparison mobs and armor stands wearing and holding the catalog
+heads. Each display has a stone button that equips the head in all three slots.
 
 Use `/mobheads:gallery wolf` to build only matching heads,
 `/mobheads:gallerygoto blue_axolotl` to visit a display, and
 `/mobheads:galleryclear` to remove the gallery, its entities, and ticking areas.
 Clear the current gallery before building another. The full gallery occupies
-128 by 324 blocks. Cleanup clears the generated volume, including blocks added
+140 by 135 blocks. Cleanup clears the generated volume, including blocks added
 inside it after creation.
 
 Illusioner and Killer Bunny displays label their evoker and white rabbit
 references. Wither projectile heads use a labeled wither reference because
 Bedrock does not support summoning those projectiles as stationary specimens.
+The gallery labels a reference when its spawn events produce a different variant.
 
-Run `yarn test:gallery` for the native server gallery test. Regenerate the saved
-vanilla specimens with `yarn gallery:prepare "C:/path/to/bedrock-samples"`.
+Refresh the vanilla spawn data with `yarn gallery:prepare "C:/path/to/bedrock-samples"`.
 
 ## Source data
 

@@ -1,10 +1,8 @@
 import { core } from '@bedrock-core/server-runtime';
 import { world } from '@minecraft/server';
 import manifest from '../manifest.json';
-import { registerGallery } from './gallery.ts';
 
 core.register({ manifest });
-registerGallery();
 
 // Vanilla exposes the anger group transition for both mobs through entity data events.
 world.afterEvents.dataDrivenEntityTrigger.subscribe(

@@ -1,26 +1,15 @@
 import type { GeometryDocument, ModelCube } from '@bedrock-core/bedrock-types';
-import mobHeadModels from '@/data/mob-head-models.json';
 import { catalog, type Decoration } from '@/mini_blocks_bp/lib/catalog';
-import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
+import { mobHeadGeometry, namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
 const textureSize = (entry: Decoration): { width: number; height: number } =>
   entry.textureSize ?? { width: 64, height: 64 };
-
-const mobHeadModelKeys = new Map(Object.entries(mobHeadModels).flatMap(
-  ([model, entries]) => entries.map(id => [id, model] as const),
-));
 
 export function modelKey(entry: Decoration): string {
   const namespace = namespaceFor(entry.kind);
 
   if (entry.kind === 'mob_head') {
-    const model = mobHeadModelKeys.get(entry.id);
-
-    if (!model) {
-      throw new Error(`Missing mob head model for ${entry.id}`);
-    }
-
-    return `geometry.${namespace}.${model}`;
+    return mobHeadGeometry(entry.id);
   }
 
   const { width, height } = textureSize(entry);
@@ -60,11 +49,14 @@ export function geometry(kind: string): GeometryDocument {
         },
         item_display_transforms: {
           thirdperson_righthand: {
-            rotation: [45, 45, 0],
-            translation: [0, 3, 0],
-            scale: [0.5, 0.5, 0.5],
-            rotation_pivot: [0, 0, 0],
-            scale_pivot: [0, 0, 0],
+            rotation: [75, -45, 0],
+            translation: [0, 2.75, 0],
+            scale: [0.45, 0.45, 0.45],
+          },
+          thirdperson_lefthand: {
+            rotation: [75, -45, 0],
+            translation: [0, 2.75, 0],
+            scale: [0.45, 0.45, 0.45],
           },
           firstperson_righthand: {
             rotation: [0, -45, 0],
