@@ -5,7 +5,7 @@
     "name": "Aggressive Panda Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:panda",
+        "id": "bt_dc_mmh:panda",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:panda"
@@ -20,7 +20,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:aggressive_panda_head",
+                    "name": "bt_dc_mmh:aggressive_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -33,7 +33,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:lazy_panda_head",
+                    "name": "bt_dc_mmh:lazy_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -46,7 +46,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:playful_panda_head",
+                    "name": "bt_dc_mmh:playful_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -59,7 +59,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:worried_panda_head",
+                    "name": "bt_dc_mmh:worried_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -72,7 +72,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_panda_head",
+                    "name": "bt_dc_mmh:brown_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -85,7 +85,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:weak_panda_head",
+                    "name": "bt_dc_mmh:weak_panda_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -98,7 +98,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:panda_head",
+                    "name": "bt_dc_mmh:panda_head",
                     "weight": 1
                   }
                 ],
@@ -130,7 +130,7 @@
     "name": "Allay Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:allay",
+        "id": "bt_dc_mmh:allay",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:allay"
@@ -156,7 +156,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:allay_head",
+                "name": "bt_dc_mmh:allay_head",
                 "weight": 1
               }
             ]
@@ -226,7 +226,7 @@
     "name": "Armadillo Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:armadillo",
+        "id": "bt_dc_mmh:armadillo",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:armadillo"
@@ -252,7 +252,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:armadillo_head",
+                "name": "bt_dc_mmh:armadillo_head",
                 "weight": 1
               }
             ]
@@ -267,7 +267,7 @@
     "name": "Armorer Villager Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:villager",
+        "id": "bt_dc_mmh:villager",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:villager_v2"
@@ -282,7 +282,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:armorer_villager_head",
+                    "name": "bt_dc_mmh:armorer_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -295,7 +295,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:butcher_villager_head",
+                    "name": "bt_dc_mmh:butcher_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -308,7 +308,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:cartographer_villager_head",
+                    "name": "bt_dc_mmh:cartographer_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -321,7 +321,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:cleric_villager_head",
+                    "name": "bt_dc_mmh:cleric_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -334,7 +334,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:farmer_villager_head",
+                    "name": "bt_dc_mmh:farmer_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -347,7 +347,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:fisherman_villager_head",
+                    "name": "bt_dc_mmh:fisherman_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -360,7 +360,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:fletcher_villager_head",
+                    "name": "bt_dc_mmh:fletcher_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -373,7 +373,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:leatherworker_villager_head",
+                    "name": "bt_dc_mmh:leatherworker_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -386,7 +386,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:librarian_villager_head",
+                    "name": "bt_dc_mmh:librarian_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -399,7 +399,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:mason_villager_head",
+                    "name": "bt_dc_mmh:mason_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -412,7 +412,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:nitwit_villager_head",
+                    "name": "bt_dc_mmh:nitwit_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -425,7 +425,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:villager_head",
+                    "name": "bt_dc_mmh:villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -438,7 +438,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:shepherd_villager_head",
+                    "name": "bt_dc_mmh:shepherd_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -451,7 +451,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:toolsmith_villager_head",
+                    "name": "bt_dc_mmh:toolsmith_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -464,7 +464,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:weaponsmith_villager_head",
+                    "name": "bt_dc_mmh:weaponsmith_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -494,7 +494,7 @@
     "name": "Ashen Wolf Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:wolf",
+        "id": "bt_dc_mmh:wolf",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:wolf"
@@ -515,14 +515,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:ashen_wolf_head",
+                            "name": "bt_dc_mmh:ashen_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -535,7 +535,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_ashen_wolf_head",
+                            "name": "bt_dc_mmh:angry_ashen_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -565,14 +565,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:black_wolf_head",
+                            "name": "bt_dc_mmh:black_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -585,7 +585,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_black_wolf_head",
+                            "name": "bt_dc_mmh:angry_black_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -615,14 +615,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:chestnut_wolf_head",
+                            "name": "bt_dc_mmh:chestnut_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -635,7 +635,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_chestnut_wolf_head",
+                            "name": "bt_dc_mmh:angry_chestnut_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -665,14 +665,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:pale_wolf_head",
+                            "name": "bt_dc_mmh:pale_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -685,7 +685,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_pale_wolf_head",
+                            "name": "bt_dc_mmh:angry_pale_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -715,14 +715,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:rusty_wolf_head",
+                            "name": "bt_dc_mmh:rusty_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -735,7 +735,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_rusty_wolf_head",
+                            "name": "bt_dc_mmh:angry_rusty_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -765,14 +765,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:snowy_wolf_head",
+                            "name": "bt_dc_mmh:snowy_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -785,7 +785,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_snowy_wolf_head",
+                            "name": "bt_dc_mmh:angry_snowy_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -815,14 +815,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:spotted_wolf_head",
+                            "name": "bt_dc_mmh:spotted_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -835,7 +835,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_spotted_wolf_head",
+                            "name": "bt_dc_mmh:angry_spotted_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -865,14 +865,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:striped_wolf_head",
+                            "name": "bt_dc_mmh:striped_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -885,7 +885,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_striped_wolf_head",
+                            "name": "bt_dc_mmh:angry_striped_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -915,14 +915,14 @@
                         "children": [
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:woods_wolf_head",
+                            "name": "bt_dc_mmh:woods_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
                                 "condition": "core:not",
                                 "term": {
                                   "condition": "core:entity_has_tag",
-                                  "tag": "bt_dc_mob_heads:angry"
+                                  "tag": "bt_dc_mmh:angry"
                                 }
                               },
                               {
@@ -935,7 +935,7 @@
                           },
                           {
                             "type": "item",
-                            "name": "bt_dc_mob_heads:angry_woods_wolf_head",
+                            "name": "bt_dc_mmh:angry_woods_wolf_head",
                             "weight": 1,
                             "conditions": [
                               {
@@ -972,21 +972,21 @@
                     "children": [
                       {
                         "type": "item",
-                        "name": "bt_dc_mob_heads:pale_wolf_head",
+                        "name": "bt_dc_mmh:pale_wolf_head",
                         "weight": 1,
                         "conditions": [
                           {
                             "condition": "core:not",
                             "term": {
                               "condition": "core:entity_has_tag",
-                              "tag": "bt_dc_mob_heads:angry"
+                              "tag": "bt_dc_mmh:angry"
                             }
                           }
                         ]
                       },
                       {
                         "type": "item",
-                        "name": "bt_dc_mob_heads:angry_pale_wolf_head",
+                        "name": "bt_dc_mmh:angry_pale_wolf_head",
                         "weight": 1
                       }
                     ],
@@ -1017,7 +1017,7 @@
     "name": "Bat Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:bat",
+        "id": "bt_dc_mmh:bat",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:bat"
@@ -1043,7 +1043,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:bat_head",
+                "name": "bt_dc_mmh:bat_head",
                 "weight": 1
               }
             ]
@@ -1058,7 +1058,7 @@
     "name": "Bee Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:bee",
+        "id": "bt_dc_mmh:bee",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:bee"
@@ -1073,14 +1073,14 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:bee_head",
+                    "name": "bt_dc_mmh:bee_head",
                     "weight": 1,
                     "conditions": [
                       {
                         "condition": "core:not",
                         "term": {
                           "condition": "core:entity_has_tag",
-                          "tag": "bt_dc_mob_heads:angry"
+                          "tag": "bt_dc_mmh:angry"
                         }
                       },
                       {
@@ -1093,14 +1093,14 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:pollinated_bee_head",
+                    "name": "bt_dc_mmh:pollinated_bee_head",
                     "weight": 1,
                     "conditions": [
                       {
                         "condition": "core:not",
                         "term": {
                           "condition": "core:entity_has_tag",
-                          "tag": "bt_dc_mob_heads:angry"
+                          "tag": "bt_dc_mmh:angry"
                         }
                       },
                       {
@@ -1113,7 +1113,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:angry_bee_head",
+                    "name": "bt_dc_mmh:angry_bee_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1126,7 +1126,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:angry_pollinated_bee_head",
+                    "name": "bt_dc_mmh:angry_pollinated_bee_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1196,7 +1196,7 @@
     "name": "Blaze Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:blaze",
+        "id": "bt_dc_mmh:blaze",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:blaze"
@@ -1222,7 +1222,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:blaze_head",
+                "name": "bt_dc_mmh:blaze_head",
                 "weight": 1
               }
             ]
@@ -1257,7 +1257,7 @@
     "name": "Bogged Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:bogged",
+        "id": "bt_dc_mmh:bogged",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:bogged"
@@ -1283,7 +1283,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:bogged_head",
+                "name": "bt_dc_mmh:bogged_head",
                 "weight": 1
               }
             ]
@@ -1298,7 +1298,7 @@
     "name": "Breeze Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:breeze",
+        "id": "bt_dc_mmh:breeze",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:breeze"
@@ -1324,7 +1324,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:breeze_head",
+                "name": "bt_dc_mmh:breeze_head",
                 "weight": 1
               }
             ]
@@ -1389,7 +1389,7 @@
     "name": "Camel Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:camel",
+        "id": "bt_dc_mmh:camel",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:camel"
@@ -1405,7 +1405,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:camel_head",
+                "name": "bt_dc_mmh:camel_head",
                 "weight": 1
               }
             ]
@@ -1420,7 +1420,7 @@
     "name": "Camel Husk Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:camel_husk",
+        "id": "bt_dc_mmh:camel_husk",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:camel_husk"
@@ -1436,7 +1436,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:camel_husk_head",
+                "name": "bt_dc_mmh:camel_husk_head",
                 "weight": 1
               }
             ]
@@ -1456,7 +1456,7 @@
     "name": "Cave Spider Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:cave_spider",
+        "id": "bt_dc_mmh:cave_spider",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:cave_spider"
@@ -1482,7 +1482,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:cave_spider_head",
+                "name": "bt_dc_mmh:cave_spider_head",
                 "weight": 1
               }
             ]
@@ -1497,7 +1497,7 @@
     "name": "Charged Creeper Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:creeper",
+        "id": "bt_dc_mmh:creeper",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:creeper"
@@ -1518,7 +1518,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:charged_creeper_head",
+                "name": "bt_dc_mmh:charged_creeper_head",
                 "weight": 1
               }
             ]
@@ -1548,7 +1548,7 @@
     "name": "Cod Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:cod",
+        "id": "bt_dc_mmh:cod",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:cod"
@@ -1574,7 +1574,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:cod_head",
+                "name": "bt_dc_mmh:cod_head",
                 "weight": 1
               }
             ]
@@ -1599,7 +1599,7 @@
     "name": "Cold Frog Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:frog",
+        "id": "bt_dc_mmh:frog",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:frog"
@@ -1614,7 +1614,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:cold_frog_head",
+                    "name": "bt_dc_mmh:cold_frog_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1637,7 +1637,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:temperate_frog_head",
+                    "name": "bt_dc_mmh:temperate_frog_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1660,7 +1660,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:warm_frog_head",
+                    "name": "bt_dc_mmh:warm_frog_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1710,7 +1710,7 @@
     "name": "Copper Golem Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:copper_golem",
+        "id": "bt_dc_mmh:copper_golem",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:copper_golem"
@@ -1736,12 +1736,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:copper_golem_head",
+                "name": "bt_dc_mmh:copper_golem_head",
                 "weight": 1,
                 "functions": [
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:exposed_copper_golem_head",
+                    "item": "bt_dc_mmh:exposed_copper_golem_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -1753,7 +1753,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:weathered_copper_golem_head",
+                    "item": "bt_dc_mmh:weathered_copper_golem_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -1765,7 +1765,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:oxidized_copper_golem_head",
+                    "item": "bt_dc_mmh:oxidized_copper_golem_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -1794,7 +1794,7 @@
     "name": "Creaking Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:creaking",
+        "id": "bt_dc_mmh:creaking",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:creaking"
@@ -1820,7 +1820,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:creaking_head",
+                "name": "bt_dc_mmh:creaking_head",
                 "weight": 1
               }
             ]
@@ -1840,7 +1840,7 @@
     "name": "Creamy Llama Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:llama",
+        "id": "bt_dc_mmh:llama",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:llama"
@@ -1855,7 +1855,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:creamy_llama_head",
+                    "name": "bt_dc_mmh:creamy_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1868,7 +1868,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_llama_head",
+                    "name": "bt_dc_mmh:white_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1881,7 +1881,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_llama_head",
+                    "name": "bt_dc_mmh:brown_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1894,7 +1894,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gray_llama_head",
+                    "name": "bt_dc_mmh:gray_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1934,7 +1934,7 @@
     "name": "Creamy Trader Llama Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:trader_llama",
+        "id": "bt_dc_mmh:trader_llama",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:trader_llama"
@@ -1949,7 +1949,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:creamy_trader_llama_head",
+                    "name": "bt_dc_mmh:creamy_trader_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1962,7 +1962,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_trader_llama_head",
+                    "name": "bt_dc_mmh:white_trader_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1975,7 +1975,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_trader_llama_head",
+                    "name": "bt_dc_mmh:brown_trader_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -1988,7 +1988,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gray_trader_llama_head",
+                    "name": "bt_dc_mmh:gray_trader_llama_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -2043,7 +2043,7 @@
     "name": "Dolphin Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:dolphin",
+        "id": "bt_dc_mmh:dolphin",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:dolphin"
@@ -2069,7 +2069,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:dolphin_head",
+                "name": "bt_dc_mmh:dolphin_head",
                 "weight": 1
               }
             ]
@@ -2084,7 +2084,7 @@
     "name": "Donkey Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:donkey",
+        "id": "bt_dc_mmh:donkey",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:donkey"
@@ -2110,7 +2110,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:donkey_head",
+                "name": "bt_dc_mmh:donkey_head",
                 "weight": 1
               }
             ]
@@ -2125,7 +2125,7 @@
     "name": "Drowned Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:drowned",
+        "id": "bt_dc_mmh:drowned",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:drowned"
@@ -2151,7 +2151,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:drowned_head",
+                "name": "bt_dc_mmh:drowned_head",
                 "weight": 1
               }
             ]
@@ -2166,7 +2166,7 @@
     "name": "Elder Guardian Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:elder_guardian",
+        "id": "bt_dc_mmh:elder_guardian",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:elder_guardian"
@@ -2182,7 +2182,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:elder_guardian_head",
+                "name": "bt_dc_mmh:elder_guardian_head",
                 "weight": 1
               }
             ]
@@ -2197,7 +2197,7 @@
     "name": "Enderman Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:enderman",
+        "id": "bt_dc_mmh:enderman",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:enderman"
@@ -2223,7 +2223,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:enderman_head",
+                "name": "bt_dc_mmh:enderman_head",
                 "weight": 1
               }
             ]
@@ -2238,7 +2238,7 @@
     "name": "Endermite Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:endermite",
+        "id": "bt_dc_mmh:endermite",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:endermite"
@@ -2264,7 +2264,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:endermite_head",
+                "name": "bt_dc_mmh:endermite_head",
                 "weight": 1
               }
             ]
@@ -2279,7 +2279,7 @@
     "name": "Evoker Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:evoker",
+        "id": "bt_dc_mmh:evoker",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:evocation_illager"
@@ -2305,7 +2305,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:evoker_head",
+                "name": "bt_dc_mmh:evoker_head",
                 "weight": 1
               }
             ]
@@ -2340,7 +2340,7 @@
     "name": "Fox Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:fox",
+        "id": "bt_dc_mmh:fox",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:fox"
@@ -2355,7 +2355,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:fox_head",
+                    "name": "bt_dc_mmh:fox_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -2378,7 +2378,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:snow_fox_head",
+                    "name": "bt_dc_mmh:snow_fox_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -2418,7 +2418,7 @@
     "name": "Ghast Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:ghast",
+        "id": "bt_dc_mmh:ghast",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:ghast"
@@ -2444,7 +2444,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:ghast_head",
+                "name": "bt_dc_mmh:ghast_head",
                 "weight": 1
               }
             ]
@@ -2464,7 +2464,7 @@
     "name": "Glow Squid Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:glow_squid",
+        "id": "bt_dc_mmh:glow_squid",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:glow_squid"
@@ -2490,7 +2490,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:glow_squid_head",
+                "name": "bt_dc_mmh:glow_squid_head",
                 "weight": 1
               }
             ]
@@ -2505,7 +2505,7 @@
     "name": "Goat Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:goat",
+        "id": "bt_dc_mmh:goat",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:goat"
@@ -2520,7 +2520,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:goat_head",
+                    "name": "bt_dc_mmh:goat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -2543,7 +2543,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:screaming_goat_head",
+                    "name": "bt_dc_mmh:screaming_goat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -2628,7 +2628,7 @@
     "name": "Guardian Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:guardian",
+        "id": "bt_dc_mmh:guardian",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:guardian"
@@ -2654,7 +2654,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:guardian_head",
+                "name": "bt_dc_mmh:guardian_head",
                 "weight": 1
               }
             ]
@@ -2669,7 +2669,7 @@
     "name": "Happy Ghast Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:happy_ghast",
+        "id": "bt_dc_mmh:happy_ghast",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:happy_ghast"
@@ -2695,7 +2695,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:happy_ghast_head",
+                "name": "bt_dc_mmh:happy_ghast_head",
                 "weight": 1
               }
             ]
@@ -3264,7 +3264,7 @@
     "name": "Hoglin Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:hoglin",
+        "id": "bt_dc_mmh:hoglin",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:hoglin"
@@ -3290,7 +3290,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:hoglin_head",
+                "name": "bt_dc_mmh:hoglin_head",
                 "weight": 1
               }
             ]
@@ -3305,7 +3305,7 @@
     "name": "Husk Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:husk",
+        "id": "bt_dc_mmh:husk",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:husk"
@@ -3331,7 +3331,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:husk_head",
+                "name": "bt_dc_mmh:husk_head",
                 "weight": 1
               }
             ]
@@ -3351,7 +3351,7 @@
     "name": "Iron Golem Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:iron_golem",
+        "id": "bt_dc_mmh:iron_golem",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:iron_golem"
@@ -3377,7 +3377,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:iron_golem_head",
+                "name": "bt_dc_mmh:iron_golem_head",
                 "weight": 1
               }
             ]
@@ -3392,7 +3392,7 @@
     "name": "jeb_ Sheep Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:sheep",
+        "id": "bt_dc_mmh:sheep",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:sheep"
@@ -3413,7 +3413,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:jeb_sheep_head",
+                "name": "bt_dc_mmh:jeb_sheep_head",
                 "weight": 1,
                 "functions": [
                   {
@@ -3464,7 +3464,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_sheep_head",
+                    "name": "bt_dc_mmh:white_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3502,7 +3502,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:orange_sheep_head",
+                    "name": "bt_dc_mmh:orange_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3540,7 +3540,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:magenta_sheep_head",
+                    "name": "bt_dc_mmh:magenta_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3578,7 +3578,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:light_blue_sheep_head",
+                    "name": "bt_dc_mmh:light_blue_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3616,7 +3616,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:yellow_sheep_head",
+                    "name": "bt_dc_mmh:yellow_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3654,7 +3654,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:lime_sheep_head",
+                    "name": "bt_dc_mmh:lime_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3692,7 +3692,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:pink_sheep_head",
+                    "name": "bt_dc_mmh:pink_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3730,7 +3730,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gray_sheep_head",
+                    "name": "bt_dc_mmh:gray_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3768,7 +3768,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:light_gray_sheep_head",
+                    "name": "bt_dc_mmh:light_gray_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3806,7 +3806,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:cyan_sheep_head",
+                    "name": "bt_dc_mmh:cyan_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3844,7 +3844,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:purple_sheep_head",
+                    "name": "bt_dc_mmh:purple_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3882,7 +3882,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:blue_sheep_head",
+                    "name": "bt_dc_mmh:blue_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3920,7 +3920,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_sheep_head",
+                    "name": "bt_dc_mmh:brown_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3958,7 +3958,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:green_sheep_head",
+                    "name": "bt_dc_mmh:green_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -3996,7 +3996,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:red_sheep_head",
+                    "name": "bt_dc_mmh:red_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -4034,7 +4034,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:black_sheep_head",
+                    "name": "bt_dc_mmh:black_sheep_head",
                     "weight": 1,
                     "functions": [
                       {
@@ -4124,7 +4124,7 @@
     "name": "Lucy Axolotl Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:axolotl",
+        "id": "bt_dc_mmh:axolotl",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:axolotl"
@@ -4139,7 +4139,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:lucy_axolotl_head",
+                    "name": "bt_dc_mmh:lucy_axolotl_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -4162,7 +4162,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:wild_axolotl_head",
+                    "name": "bt_dc_mmh:wild_axolotl_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -4185,7 +4185,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gold_axolotl_head",
+                    "name": "bt_dc_mmh:gold_axolotl_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -4208,7 +4208,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:cyan_axolotl_head",
+                    "name": "bt_dc_mmh:cyan_axolotl_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -4231,7 +4231,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:blue_axolotl_head",
+                    "name": "bt_dc_mmh:blue_axolotl_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -4276,7 +4276,7 @@
     "name": "Magma Cube Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:magma_cube",
+        "id": "bt_dc_mmh:magma_cube",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:magma_cube"
@@ -4302,7 +4302,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:magma_cube_head",
+                "name": "bt_dc_mmh:magma_cube_head",
                 "weight": 1
               }
             ]
@@ -9441,7 +9441,7 @@
     "name": "Mule Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:mule",
+        "id": "bt_dc_mmh:mule",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:mule"
@@ -9467,7 +9467,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:mule_head",
+                "name": "bt_dc_mmh:mule_head",
                 "weight": 1
               }
             ]
@@ -9482,7 +9482,7 @@
     "name": "Nautilus Shell",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:nautilus",
+        "id": "bt_dc_mmh:nautilus",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:nautilus"
@@ -9508,7 +9508,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:nautilus_shell",
+                "name": "bt_dc_mmh:nautilus_shell",
                 "weight": 1
               }
             ]
@@ -9528,7 +9528,7 @@
     "name": "Ocelot Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:ocelot",
+        "id": "bt_dc_mmh:ocelot",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:ocelot"
@@ -9554,7 +9554,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:ocelot_head",
+                "name": "bt_dc_mmh:ocelot_head",
                 "weight": 1
               }
             ]
@@ -9589,7 +9589,7 @@
     "name": "Parched Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:parched",
+        "id": "bt_dc_mmh:parched",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:parched"
@@ -9615,7 +9615,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:parched_head",
+                "name": "bt_dc_mmh:parched_head",
                 "weight": 1
               }
             ]
@@ -9635,7 +9635,7 @@
     "name": "Phantom Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:phantom",
+        "id": "bt_dc_mmh:phantom",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:phantom"
@@ -9661,7 +9661,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:phantom_head",
+                "name": "bt_dc_mmh:phantom_head",
                 "weight": 1
               }
             ]
@@ -9676,7 +9676,7 @@
     "name": "Piglin Brute Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:piglin_brute",
+        "id": "bt_dc_mmh:piglin_brute",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:piglin_brute"
@@ -9702,7 +9702,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:piglin_brute_head",
+                "name": "bt_dc_mmh:piglin_brute_head",
                 "weight": 1
               }
             ]
@@ -9717,7 +9717,7 @@
     "name": "Pillager Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:pillager",
+        "id": "bt_dc_mmh:pillager",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:pillager"
@@ -9743,7 +9743,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:pillager_head",
+                "name": "bt_dc_mmh:pillager_head",
                 "weight": 1
               }
             ]
@@ -9768,7 +9768,7 @@
     "name": "Polar Bear Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:polar_bear",
+        "id": "bt_dc_mmh:polar_bear",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:polar_bear"
@@ -9794,7 +9794,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:polar_bear_head",
+                "name": "bt_dc_mmh:polar_bear_head",
                 "weight": 1
               }
             ]
@@ -9814,7 +9814,7 @@
     "name": "Pufferfish Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:pufferfish",
+        "id": "bt_dc_mmh:pufferfish",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:pufferfish"
@@ -9840,7 +9840,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:pufferfish_head",
+                "name": "bt_dc_mmh:pufferfish_head",
                 "weight": 1
               }
             ]
@@ -9865,7 +9865,7 @@
     "name": "Ravager Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:ravager",
+        "id": "bt_dc_mmh:ravager",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:ravager"
@@ -9891,7 +9891,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:ravager_head",
+                "name": "bt_dc_mmh:ravager_head",
                 "weight": 1
               }
             ]
@@ -9906,7 +9906,7 @@
     "name": "Red Mooshroom Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:mooshroom",
+        "id": "bt_dc_mmh:mooshroom",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:mooshroom"
@@ -9921,7 +9921,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:red_mooshroom_head",
+                    "name": "bt_dc_mmh:red_mooshroom_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -9944,7 +9944,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_mooshroom_head",
+                    "name": "bt_dc_mmh:brown_mooshroom_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -9984,7 +9984,7 @@
     "name": "Red Parrot Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:parrot",
+        "id": "bt_dc_mmh:parrot",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:parrot"
@@ -9999,7 +9999,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:red_parrot_head",
+                    "name": "bt_dc_mmh:red_parrot_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10012,7 +10012,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:blue_parrot_head",
+                    "name": "bt_dc_mmh:blue_parrot_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10025,7 +10025,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:green_parrot_head",
+                    "name": "bt_dc_mmh:green_parrot_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10038,7 +10038,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:light_blue_parrot_head",
+                    "name": "bt_dc_mmh:light_blue_parrot_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10051,7 +10051,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gray_parrot_head",
+                    "name": "bt_dc_mmh:gray_parrot_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10101,7 +10101,7 @@
     "name": "Salmon Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:salmon",
+        "id": "bt_dc_mmh:salmon",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:salmon"
@@ -10127,7 +10127,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:salmon_head",
+                "name": "bt_dc_mmh:salmon_head",
                 "weight": 1
               }
             ]
@@ -10157,7 +10157,7 @@
     "name": "Shulker Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:shulker",
+        "id": "bt_dc_mmh:shulker",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:shulker"
@@ -10183,7 +10183,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:shulker_head",
+                "name": "bt_dc_mmh:shulker_head",
                 "weight": 1
               }
             ]
@@ -10203,7 +10203,7 @@
     "name": "Silverfish Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:silverfish",
+        "id": "bt_dc_mmh:silverfish",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:silverfish"
@@ -10229,7 +10229,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:silverfish_head",
+                "name": "bt_dc_mmh:silverfish_head",
                 "weight": 1
               }
             ]
@@ -10244,7 +10244,7 @@
     "name": "Skeleton Horse Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:skeleton_horse",
+        "id": "bt_dc_mmh:skeleton_horse",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:skeleton_horse"
@@ -10270,7 +10270,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:skeleton_horse_head",
+                "name": "bt_dc_mmh:skeleton_horse_head",
                 "weight": 1
               }
             ]
@@ -10285,7 +10285,7 @@
     "name": "Slime Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:slime",
+        "id": "bt_dc_mmh:slime",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:slime"
@@ -10311,7 +10311,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:slime_head",
+                "name": "bt_dc_mmh:slime_head",
                 "weight": 1
               }
             ]
@@ -10326,7 +10326,7 @@
     "name": "Sniffer Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:sniffer",
+        "id": "bt_dc_mmh:sniffer",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:sniffer"
@@ -10342,7 +10342,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:sniffer_head",
+                "name": "bt_dc_mmh:sniffer_head",
                 "weight": 1
               }
             ]
@@ -10362,7 +10362,7 @@
     "name": "Snow Golem Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:snow_golem",
+        "id": "bt_dc_mmh:snow_golem",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:snow_golem"
@@ -10388,7 +10388,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:snow_golem_head",
+                "name": "bt_dc_mmh:snow_golem_head",
                 "weight": 1
               }
             ]
@@ -10408,7 +10408,7 @@
     "name": "Spider Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:spider",
+        "id": "bt_dc_mmh:spider",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:spider"
@@ -10434,7 +10434,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:spider_head",
+                "name": "bt_dc_mmh:spider_head",
                 "weight": 1
               }
             ]
@@ -10454,7 +10454,7 @@
     "name": "Squid Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:squid",
+        "id": "bt_dc_mmh:squid",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:squid"
@@ -10480,7 +10480,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:squid_head",
+                "name": "bt_dc_mmh:squid_head",
                 "weight": 1
               }
             ]
@@ -10495,7 +10495,7 @@
     "name": "Stray Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:stray",
+        "id": "bt_dc_mmh:stray",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:stray"
@@ -10521,7 +10521,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:stray_head",
+                "name": "bt_dc_mmh:stray_head",
                 "weight": 1
               }
             ]
@@ -10536,7 +10536,7 @@
     "name": "Strider Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:strider",
+        "id": "bt_dc_mmh:strider",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:strider"
@@ -10562,12 +10562,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:strider_head",
+                "name": "bt_dc_mmh:strider_head",
                 "weight": 1
               },
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:cold_strider_head",
+                "name": "bt_dc_mmh:cold_strider_head",
                 "weight": 1
               }
             ]
@@ -10587,7 +10587,7 @@
     "name": "Tabby Cat Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:cat",
+        "id": "bt_dc_mmh:cat",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:cat"
@@ -10602,7 +10602,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:tabby_cat_head",
+                    "name": "bt_dc_mmh:tabby_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10615,7 +10615,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:tuxedo_cat_head",
+                    "name": "bt_dc_mmh:tuxedo_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10628,7 +10628,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:ginger_cat_head",
+                    "name": "bt_dc_mmh:ginger_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10641,7 +10641,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:siamese_cat_head",
+                    "name": "bt_dc_mmh:siamese_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10654,7 +10654,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:british_shorthair_cat_head",
+                    "name": "bt_dc_mmh:british_shorthair_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10667,7 +10667,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:calico_cat_head",
+                    "name": "bt_dc_mmh:calico_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10680,7 +10680,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:persian_cat_head",
+                    "name": "bt_dc_mmh:persian_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10693,7 +10693,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:ragdoll_cat_head",
+                    "name": "bt_dc_mmh:ragdoll_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10706,7 +10706,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_cat_head",
+                    "name": "bt_dc_mmh:white_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10719,7 +10719,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:jellie_cat_head",
+                    "name": "bt_dc_mmh:jellie_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10732,7 +10732,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:black_cat_head",
+                    "name": "bt_dc_mmh:black_cat_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -10772,7 +10772,7 @@
     "name": "Tadpole Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:tadpole",
+        "id": "bt_dc_mmh:tadpole",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:tadpole"
@@ -10798,7 +10798,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:tadpole_head",
+                "name": "bt_dc_mmh:tadpole_head",
                 "weight": 1
               }
             ]
@@ -10813,7 +10813,7 @@
     "name": "Temperate Chicken Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:chicken",
+        "id": "bt_dc_mmh:chicken",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:chicken"
@@ -10844,7 +10844,7 @@
                 "functions": [
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:temperate_chicken_head",
+                    "item": "bt_dc_mmh:temperate_chicken_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -10856,7 +10856,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:cold_chicken_head",
+                    "item": "bt_dc_mmh:cold_chicken_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -10868,7 +10868,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:warm_chicken_head",
+                    "item": "bt_dc_mmh:warm_chicken_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -10892,7 +10892,7 @@
     "name": "Temperate Cow Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:cow",
+        "id": "bt_dc_mmh:cow",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:cow"
@@ -10918,12 +10918,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:temperate_cow_head",
+                "name": "bt_dc_mmh:temperate_cow_head",
                 "weight": 1,
                 "functions": [
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:cold_cow_head",
+                    "item": "bt_dc_mmh:cold_cow_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -10935,7 +10935,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:warm_cow_head",
+                    "item": "bt_dc_mmh:warm_cow_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -10964,7 +10964,7 @@
     "name": "Temperate Pig Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:pig",
+        "id": "bt_dc_mmh:pig",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:pig"
@@ -10990,12 +10990,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:temperate_pig_head",
+                "name": "bt_dc_mmh:temperate_pig_head",
                 "weight": 1,
                 "functions": [
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:cold_pig_head",
+                    "item": "bt_dc_mmh:cold_pig_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -11007,7 +11007,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:warm_pig_head",
+                    "item": "bt_dc_mmh:warm_pig_head",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -11031,7 +11031,7 @@
     "name": "Temperate Zombie Nautilus Shell",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:zombie_nautilus",
+        "id": "bt_dc_mmh:zombie_nautilus",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:zombie_nautilus"
@@ -11062,7 +11062,7 @@
                 "functions": [
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:temperate_zombie_nautilus_shell",
+                    "item": "bt_dc_mmh:temperate_zombie_nautilus_shell",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -11074,7 +11074,7 @@
                   },
                   {
                     "function": "core:set_item",
-                    "item": "bt_dc_mob_heads:coral_zombie_nautilus_shell",
+                    "item": "bt_dc_mmh:coral_zombie_nautilus_shell",
                     "conditions": [
                       {
                         "condition": "core:entity_property",
@@ -11103,7 +11103,7 @@
     "name": "Toast Rabbit Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:rabbit",
+        "id": "bt_dc_mmh:rabbit",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:rabbit"
@@ -11124,7 +11124,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:toast_rabbit_head",
+                "name": "bt_dc_mmh:toast_rabbit_head",
                 "weight": 1,
                 "conditions": [
                   {
@@ -11162,7 +11162,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_rabbit_head",
+                    "name": "bt_dc_mmh:brown_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11185,7 +11185,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_rabbit_head",
+                    "name": "bt_dc_mmh:white_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11208,7 +11208,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:black_rabbit_head",
+                    "name": "bt_dc_mmh:black_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11231,7 +11231,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:black_and_white_rabbit_head",
+                    "name": "bt_dc_mmh:black_and_white_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11254,7 +11254,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gold_rabbit_head",
+                    "name": "bt_dc_mmh:gold_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11277,7 +11277,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:salt_and_pepper_rabbit_head",
+                    "name": "bt_dc_mmh:salt_and_pepper_rabbit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11300,7 +11300,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:the_killer_bunny_head",
+                    "name": "bt_dc_mmh:the_killer_bunny_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11338,7 +11338,7 @@
     "name": "Tropical Fish Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:tropical_fish",
+        "id": "bt_dc_mmh:tropical_fish",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:tropicalfish"
@@ -11364,7 +11364,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:tropical_fish_head",
+                "name": "bt_dc_mmh:tropical_fish_head",
                 "weight": 1
               }
             ]
@@ -11379,7 +11379,7 @@
     "name": "Turtle Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:turtle",
+        "id": "bt_dc_mmh:turtle",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:turtle"
@@ -11405,7 +11405,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:turtle_head",
+                "name": "bt_dc_mmh:turtle_head",
                 "weight": 1
               }
             ]
@@ -11425,7 +11425,7 @@
     "name": "Vex Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:vex",
+        "id": "bt_dc_mmh:vex",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:vex"
@@ -11451,12 +11451,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:vex_head",
+                "name": "bt_dc_mmh:vex_head",
                 "weight": 1
               },
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:vex_head_4a4e518e16e4",
+                "name": "bt_dc_mmh:vex_head_4a4e518e16e4",
                 "weight": 1
               }
             ]
@@ -11481,7 +11481,7 @@
     "name": "Vindicator Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:vindicator",
+        "id": "bt_dc_mmh:vindicator",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:vindicator"
@@ -11507,7 +11507,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:vindicator_head",
+                "name": "bt_dc_mmh:vindicator_head",
                 "weight": 1
               }
             ]
@@ -11522,7 +11522,7 @@
     "name": "Wandering Trader Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:wandering_trader",
+        "id": "bt_dc_mmh:wandering_trader",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:wandering_trader"
@@ -11538,7 +11538,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:wandering_trader_head",
+                "name": "bt_dc_mmh:wandering_trader_head",
                 "weight": 1
               }
             ]
@@ -11553,7 +11553,7 @@
     "name": "Warden Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:warden",
+        "id": "bt_dc_mmh:warden",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:warden"
@@ -11569,7 +11569,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:warden_head",
+                "name": "bt_dc_mmh:warden_head",
                 "weight": 1
               }
             ]
@@ -11624,7 +11624,7 @@
     "name": "White Horse Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:horse",
+        "id": "bt_dc_mmh:horse",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:horse"
@@ -11639,7 +11639,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:white_horse_head",
+                    "name": "bt_dc_mmh:white_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11652,7 +11652,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:creamy_horse_head",
+                    "name": "bt_dc_mmh:creamy_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11665,7 +11665,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:chestnut_horse_head",
+                    "name": "bt_dc_mmh:chestnut_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11678,7 +11678,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:brown_horse_head",
+                    "name": "bt_dc_mmh:brown_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11691,7 +11691,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:black_horse_head",
+                    "name": "bt_dc_mmh:black_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11704,7 +11704,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:gray_horse_head",
+                    "name": "bt_dc_mmh:gray_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11717,7 +11717,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:dark_brown_horse_head",
+                    "name": "bt_dc_mmh:dark_brown_horse_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11782,7 +11782,7 @@
     "name": "Witch Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:witch",
+        "id": "bt_dc_mmh:witch",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:witch"
@@ -11808,7 +11808,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:witch_head",
+                "name": "bt_dc_mmh:witch_head",
                 "weight": 1
               }
             ]
@@ -11823,7 +11823,7 @@
     "name": "Wither Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:wither",
+        "id": "bt_dc_mmh:wither",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:wither"
@@ -11839,7 +11839,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:wither_head",
+                "name": "bt_dc_mmh:wither_head",
                 "weight": 1
               }
             ]
@@ -11858,12 +11858,12 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:wither_projectile_head",
+                "name": "bt_dc_mmh:wither_projectile_head",
                 "weight": 1
               },
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:blue_wither_projectile_head",
+                "name": "bt_dc_mmh:blue_wither_projectile_head",
                 "weight": 1
               }
             ]
@@ -11898,7 +11898,7 @@
     "name": "Zoglin Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:zoglin",
+        "id": "bt_dc_mmh:zoglin",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:zoglin"
@@ -11924,7 +11924,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:zoglin_head",
+                "name": "bt_dc_mmh:zoglin_head",
                 "weight": 1
               }
             ]
@@ -11939,7 +11939,7 @@
     "name": "Zombie Armorer Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:zombie_villager",
+        "id": "bt_dc_mmh:zombie_villager",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:zombie_villager_v2"
@@ -11954,7 +11954,7 @@
                 "children": [
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_armorer_head",
+                    "name": "bt_dc_mmh:zombie_armorer_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11967,7 +11967,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_butcher_head",
+                    "name": "bt_dc_mmh:zombie_butcher_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11980,7 +11980,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_cartographer_head",
+                    "name": "bt_dc_mmh:zombie_cartographer_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -11993,7 +11993,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_cleric_head",
+                    "name": "bt_dc_mmh:zombie_cleric_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12006,7 +12006,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_farmer_head",
+                    "name": "bt_dc_mmh:zombie_farmer_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12019,7 +12019,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_fisherman_head",
+                    "name": "bt_dc_mmh:zombie_fisherman_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12032,7 +12032,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_fletcher_head",
+                    "name": "bt_dc_mmh:zombie_fletcher_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12045,7 +12045,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_leatherworker_head",
+                    "name": "bt_dc_mmh:zombie_leatherworker_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12058,7 +12058,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_librarian_head",
+                    "name": "bt_dc_mmh:zombie_librarian_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12071,7 +12071,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_mason_head",
+                    "name": "bt_dc_mmh:zombie_mason_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12084,7 +12084,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_nitwit_head",
+                    "name": "bt_dc_mmh:zombie_nitwit_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12097,7 +12097,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_villager_head",
+                    "name": "bt_dc_mmh:zombie_villager_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12110,7 +12110,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_shepherd_head",
+                    "name": "bt_dc_mmh:zombie_shepherd_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12123,7 +12123,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_toolsmith_head",
+                    "name": "bt_dc_mmh:zombie_toolsmith_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12136,7 +12136,7 @@
                   },
                   {
                     "type": "item",
-                    "name": "bt_dc_mob_heads:zombie_weaponsmith_head",
+                    "name": "bt_dc_mmh:zombie_weaponsmith_head",
                     "weight": 1,
                     "conditions": [
                       {
@@ -12206,7 +12206,7 @@
     "name": "Zombie Horse Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:zombie_horse",
+        "id": "bt_dc_mmh:zombie_horse",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:zombie_horse"
@@ -12222,7 +12222,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:zombie_horse_head",
+                "name": "bt_dc_mmh:zombie_horse_head",
                 "weight": 1
               }
             ]
@@ -12277,7 +12277,7 @@
     "name": "Zombified Piglin Head",
     "loot": [
       {
-        "id": "bt_dc_mob_heads:zombified_piglin",
+        "id": "bt_dc_mmh:zombified_piglin",
         "target": {
           "source": "entity_death",
           "entity": "minecraft:zombie_pigman"
@@ -12303,7 +12303,7 @@
             "entries": [
               {
                 "type": "item",
-                "name": "bt_dc_mob_heads:zombified_piglin_head",
+                "name": "bt_dc_mmh:zombified_piglin_head",
                 "weight": 1
               }
             ]

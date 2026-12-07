@@ -1,0 +1,42 @@
+{
+  "format_version": 3,
+  "namespace": "bt_dc_mmh",
+  "header": {
+    "name": "More Mob Heads",
+    "description": "Mob head drops.",
+    "uuid": "5023b0a9-636b-4b4a-ae30-6f4776dd7fb5",
+    "version": "0.1.0",
+    "pack_scope": "world"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "9b2f536a-2ba5-479b-8ced-b74f2a50a714",
+      "version": "0.1.0"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "45c22c9a-8b60-442b-a015-7955681fcb26",
+      "version": "0.1.0",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks",
+      "DrAv0011"
+    ],
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server"
+    },
+    {
+      "uuid": "0e2ec70e-4d0f-4e09-86cb-57c6e7832a26",
+      "version": "0.1.0"
+    }
+  ]
+}

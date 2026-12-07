@@ -6,7 +6,7 @@ One Bedrock Core workspace builds the Mini Blocks, More Mob Heads, Wandering Tra
 | --- | --- |
 | `mini_blocks_bp` + `mini_blocks_rp` | Miniblock definitions, placement, models, and textures |
 | `mini_blocks_recipes` | Miniblock stonecutter recipes |
-| `mob_heads_bp` + `mob_heads_rp` | Mob-head definitions, resources, and drops |
+| `more_mob_heads_bp` + `mob_heads_vt_rp` | Mob-head definitions, resources, and drops |
 | `hermit_heads_bp` + `hermit_heads_rp` | Hermit-head definitions and resources |
 | `wandering_trades` | Miniblock trader offers |
 | `hermit_trades` | Hermit-head trader offers |
@@ -35,7 +35,46 @@ The build writes individual packs to `build/library/`. The package command runs 
 
 Each pack declares its dependencies in `manifest.json`. Mini Blocks starts at the recipes pack, More Mob Heads starts at its behavior pack, and each trader pack depends on the content it offers. The add-on catalog declares `combined_trades_bp` as the combination for Wandering Trades and Hermit Trades.
 
-GameTest builds write to `build/test/` and use a separate manifest and entry point.
+GameTest builds write to `build/test/`. The test manifests extend their pack manifests and select the GameTest entry point.
+
+## Vanilla mob heads
+
+The regular build exports the optional `mob_heads_rp` resource pack.
+Activate it above the Vanilla Tweaks resource pack with the More Mob Heads behavior
+pack. Edit shared head models in `packs/mob_heads_rp/models/blocks/`.
+`data/mob-head-models.json` assigns head variants to models. Variants with the same
+shape and UV layout share a model; each head keeps its own texture override.
+The models preserve the samples' cube sizes, inflation, relative part positions,
+and local rotations. A shared translation places each head's base on the block
+floor; `head_root` controls whole-model rotation. Vanilla UVs are retained, with
+atlas coordinates for layered meshes. Texture overrides live in `textures/terrain_texture.json`;
+composed layers and dyed sheep textures live in `textures/mob_head/` inside the variant.
+
+Illusioner uses the evoker head as its Bedrock base. The Killer Bunny uses the
+white rabbit base, and the jeb_ sheep has a static white fleece.
+
+## Mob head gallery
+
+With More Mob Heads enabled, run `/mobheads:gallery` as an operator in a world
+with cheats and Normal difficulty. Fly above an empty area first: the command
+builds an elevated platform with 209 labeled displays, each containing a vanilla
+comparison mob and an armor stand wearing and holding the matching head.
+Each display's stone button replaces your helmet, main hand, and offhand with
+that head. The gallery reserves its space until removed.
+
+Use `/mobheads:gallery wolf` to build only matching heads,
+`/mobheads:gallerygoto blue_axolotl` to visit a display, and
+`/mobheads:galleryclear` to remove the gallery, its entities, and ticking areas.
+Clear the current gallery before building another. The full gallery occupies
+128 by 324 blocks. Cleanup clears the generated volume, including blocks added
+inside it after creation.
+
+Illusioner and Killer Bunny displays label their evoker and white rabbit
+references. Wither projectile heads use a labeled wither reference because
+Bedrock does not support summoning those projectiles as stationary specimens.
+
+Run `yarn test:gallery` for the native server gallery test. Regenerate the saved
+vanilla specimens with `yarn gallery:prepare "C:/path/to/bedrock-samples"`.
 
 ## Source data
 

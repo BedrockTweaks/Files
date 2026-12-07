@@ -35,8 +35,8 @@
       "@/mini_blocks_recipes/*": [
         "./packs/mini_blocks_recipes/*"
       ],
-      "@/mob_heads_bp/*": [
-        "./packs/mob_heads_bp/*"
+      "@/more_mob_heads_bp/*": [
+        "./packs/more_mob_heads_bp/*"
       ],
       "@/wandering_trades/*": [
         "./packs/wandering_trades/*"
@@ -46,6 +46,9 @@
       ],
       "@/mob_heads_rp/*": [
         "./packs/mob_heads_rp/*"
+      ],
+      "@/mob_heads_vt_rp/*": [
+        "./packs/mob_heads_vt_rp/*"
       ],
       "@/hermit_heads_bp/*": [
         "./packs/hermit_heads_bp/*"

@@ -1,0 +1,1052 @@
+{
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "aggressive_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_aggressive"
+      ]
+    },
+    "allay_head": {
+      "textures": [
+        "textures/entity/allay/allay"
+      ]
+    },
+    "angry_ashen_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_ashen_angry"
+      ]
+    },
+    "angry_bee_head": {
+      "textures": [
+        "textures/entity/bee/bee_angry"
+      ]
+    },
+    "angry_black_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_black_angry"
+      ]
+    },
+    "angry_chestnut_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_chestnut_angry"
+      ]
+    },
+    "angry_pale_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_angry"
+      ]
+    },
+    "angry_pollinated_bee_head": {
+      "textures": [
+        "textures/entity/bee/bee_angry_nectar"
+      ]
+    },
+    "angry_rusty_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_rusty_angry"
+      ]
+    },
+    "angry_snowy_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_snowy_angry"
+      ]
+    },
+    "angry_spotted_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_spotted_angry"
+      ]
+    },
+    "angry_striped_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_striped_angry"
+      ]
+    },
+    "angry_woods_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_woods_angry"
+      ]
+    },
+    "armadillo_head": {
+      "textures": [
+        "textures/entity/armadillo"
+      ]
+    },
+    "armorer_villager_head": {
+      "textures": [
+        "textures/mob_head/armorer_villager_head"
+      ]
+    },
+    "ashen_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_ashen"
+      ]
+    },
+    "bat_head": {
+      "textures": [
+        "textures/entity/bat_v2"
+      ]
+    },
+    "bee_head": {
+      "textures": [
+        "textures/entity/bee/bee"
+      ]
+    },
+    "black_and_white_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_white_splotched"
+      ]
+    },
+    "black_cat_head": {
+      "textures": [
+        "textures/entity/cat/allblackcat"
+      ]
+    },
+    "black_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_black"
+      ]
+    },
+    "black_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_black"
+      ]
+    },
+    "black_sheep_head": {
+      "textures": [
+        "textures/mob_head/black_sheep_head"
+      ]
+    },
+    "black_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_black"
+      ]
+    },
+    "blaze_head": {
+      "textures": [
+        "textures/entity/blaze"
+      ]
+    },
+    "blue_axolotl_head": {
+      "textures": [
+        "textures/entity/axolotl/axolotl_blue"
+      ]
+    },
+    "blue_parrot_head": {
+      "textures": [
+        "textures/entity/parrot/parrot_blue"
+      ]
+    },
+    "blue_sheep_head": {
+      "textures": [
+        "textures/mob_head/blue_sheep_head"
+      ]
+    },
+    "blue_wither_projectile_head": {
+      "textures": [
+        "textures/entity/wither_boss/wither_invulnerable"
+      ]
+    },
+    "bogged_head": {
+      "textures": [
+        "textures/mob_head/bogged_head"
+      ]
+    },
+    "breeze_head": {
+      "textures": [
+        "textures/mob_head/breeze_head"
+      ]
+    },
+    "british_shorthair_cat_head": {
+      "textures": [
+        "textures/entity/cat/britishshorthair"
+      ]
+    },
+    "brown_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_brown"
+      ]
+    },
+    "brown_llama_head": {
+      "textures": [
+        "textures/entity/llama/llama_brown"
+      ]
+    },
+    "brown_mooshroom_head": {
+      "textures": [
+        "textures/entity/cow/brown_mooshroom_v2"
+      ]
+    },
+    "brown_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_brown"
+      ]
+    },
+    "brown_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_brown"
+      ]
+    },
+    "brown_sheep_head": {
+      "textures": [
+        "textures/mob_head/brown_sheep_head"
+      ]
+    },
+    "brown_trader_llama_head": {
+      "textures": [
+        "textures/mob_head/brown_trader_llama_head"
+      ]
+    },
+    "butcher_villager_head": {
+      "textures": [
+        "textures/mob_head/butcher_villager_head"
+      ]
+    },
+    "calico_cat_head": {
+      "textures": [
+        "textures/entity/cat/calico"
+      ]
+    },
+    "camel_head": {
+      "textures": [
+        "textures/entity/camel/camel"
+      ]
+    },
+    "camel_husk_head": {
+      "textures": [
+        "textures/entity/camel_husk/camel_husk"
+      ]
+    },
+    "cartographer_villager_head": {
+      "textures": [
+        "textures/mob_head/cartographer_villager_head"
+      ]
+    },
+    "cave_spider_head": {
+      "textures": [
+        "textures/entity/spider/cave_spider"
+      ]
+    },
+    "charged_creeper_head": {
+      "textures": [
+        "textures/entity/creeper/creeper"
+      ]
+    },
+    "chestnut_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_chestnut"
+      ]
+    },
+    "chestnut_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_chestnut"
+      ]
+    },
+    "cleric_villager_head": {
+      "textures": [
+        "textures/mob_head/cleric_villager_head"
+      ]
+    },
+    "cod_head": {
+      "textures": [
+        "textures/entity/fish/cod"
+      ]
+    },
+    "cold_chicken_head": {
+      "textures": [
+        "textures/entity/chicken/chicken_cold"
+      ]
+    },
+    "cold_cow_head": {
+      "textures": [
+        "textures/entity/cow/cow_cold"
+      ]
+    },
+    "cold_frog_head": {
+      "textures": [
+        "textures/entity/frog/cold_frog"
+      ]
+    },
+    "cold_pig_head": {
+      "textures": [
+        "textures/entity/pig/pig_cold"
+      ]
+    },
+    "cold_strider_head": {
+      "textures": [
+        "textures/entity/strider/strider_suffocated"
+      ]
+    },
+    "copper_golem_head": {
+      "textures": [
+        "textures/entity/copper_golem/copper_golem"
+      ]
+    },
+    "coral_zombie_nautilus_shell": {
+      "textures": [
+        "textures/entity/nautilus/zombie_nautilus_coral"
+      ]
+    },
+    "creaking_head": {
+      "textures": [
+        "textures/entity/creaking/creaking"
+      ]
+    },
+    "creamy_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_creamy"
+      ]
+    },
+    "creamy_llama_head": {
+      "textures": [
+        "textures/entity/llama/llama_creamy"
+      ]
+    },
+    "creamy_trader_llama_head": {
+      "textures": [
+        "textures/mob_head/creamy_trader_llama_head"
+      ]
+    },
+    "cyan_axolotl_head": {
+      "textures": [
+        "textures/entity/axolotl/axolotl_cyan"
+      ]
+    },
+    "cyan_sheep_head": {
+      "textures": [
+        "textures/mob_head/cyan_sheep_head"
+      ]
+    },
+    "dark_brown_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_darkbrown"
+      ]
+    },
+    "dolphin_head": {
+      "textures": [
+        "textures/entity/dolphin"
+      ]
+    },
+    "donkey_head": {
+      "textures": [
+        "textures/entity/horse2/donkey"
+      ]
+    },
+    "drowned_head": {
+      "textures": [
+        "textures/entity/zombie/drowned"
+      ]
+    },
+    "elder_guardian_head": {
+      "textures": [
+        "textures/entity/guardian_elder"
+      ]
+    },
+    "enderman_head": {
+      "textures": [
+        "textures/entity/enderman/enderman"
+      ]
+    },
+    "endermite_head": {
+      "textures": [
+        "textures/entity/endermite"
+      ]
+    },
+    "evoker_head": {
+      "textures": [
+        "textures/entity/illager/evoker"
+      ]
+    },
+    "exposed_copper_golem_head": {
+      "textures": [
+        "textures/entity/copper_golem/copper_golem_exposed"
+      ]
+    },
+    "farmer_villager_head": {
+      "textures": [
+        "textures/mob_head/farmer_villager_head"
+      ]
+    },
+    "fisherman_villager_head": {
+      "textures": [
+        "textures/mob_head/fisherman_villager_head"
+      ]
+    },
+    "fletcher_villager_head": {
+      "textures": [
+        "textures/mob_head/fletcher_villager_head"
+      ]
+    },
+    "fox_head": {
+      "textures": [
+        "textures/entity/fox/fox"
+      ]
+    },
+    "ghast_head": {
+      "textures": [
+        "textures/entity/ghast/ghast"
+      ]
+    },
+    "ginger_cat_head": {
+      "textures": [
+        "textures/entity/cat/redtabby"
+      ]
+    },
+    "glow_squid_head": {
+      "textures": [
+        "textures/entity/glow_squid/glow_squid"
+      ]
+    },
+    "goat_head": {
+      "textures": [
+        "textures/entity/goat/goat"
+      ]
+    },
+    "gold_axolotl_head": {
+      "textures": [
+        "textures/entity/axolotl/axolotl_gold"
+      ]
+    },
+    "gold_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_gold"
+      ]
+    },
+    "gray_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_gray"
+      ]
+    },
+    "gray_llama_head": {
+      "textures": [
+        "textures/entity/llama/llama_gray"
+      ]
+    },
+    "gray_parrot_head": {
+      "textures": [
+        "textures/entity/parrot/parrot_grey"
+      ]
+    },
+    "gray_sheep_head": {
+      "textures": [
+        "textures/mob_head/gray_sheep_head"
+      ]
+    },
+    "gray_trader_llama_head": {
+      "textures": [
+        "textures/mob_head/gray_trader_llama_head"
+      ]
+    },
+    "green_parrot_head": {
+      "textures": [
+        "textures/entity/parrot/parrot_green"
+      ]
+    },
+    "green_sheep_head": {
+      "textures": [
+        "textures/mob_head/green_sheep_head"
+      ]
+    },
+    "guardian_head": {
+      "textures": [
+        "textures/entity/guardian"
+      ]
+    },
+    "happy_ghast_head": {
+      "textures": [
+        "textures/entity/happy_ghast/happy_ghast"
+      ]
+    },
+    "hoglin_head": {
+      "textures": [
+        "textures/entity/hoglin/hoglin"
+      ]
+    },
+    "husk_head": {
+      "textures": [
+        "textures/entity/zombie/husk"
+      ]
+    },
+    "illusioner_head": {
+      "textures": [
+        "textures/entity/illager/evoker"
+      ]
+    },
+    "iron_golem_head": {
+      "textures": [
+        "textures/entity/iron_golem"
+      ]
+    },
+    "jeb_sheep_head": {
+      "textures": [
+        "textures/mob_head/jeb_sheep_head"
+      ]
+    },
+    "jellie_cat_head": {
+      "textures": [
+        "textures/entity/cat/jellie"
+      ]
+    },
+    "lazy_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_lazy"
+      ]
+    },
+    "leatherworker_villager_head": {
+      "textures": [
+        "textures/mob_head/leatherworker_villager_head"
+      ]
+    },
+    "librarian_villager_head": {
+      "textures": [
+        "textures/mob_head/librarian_villager_head"
+      ]
+    },
+    "light_blue_parrot_head": {
+      "textures": [
+        "textures/entity/parrot/parrot_yellow_blue"
+      ]
+    },
+    "light_blue_sheep_head": {
+      "textures": [
+        "textures/mob_head/light_blue_sheep_head"
+      ]
+    },
+    "light_gray_sheep_head": {
+      "textures": [
+        "textures/mob_head/light_gray_sheep_head"
+      ]
+    },
+    "lime_sheep_head": {
+      "textures": [
+        "textures/mob_head/lime_sheep_head"
+      ]
+    },
+    "lucy_axolotl_head": {
+      "textures": [
+        "textures/entity/axolotl/axolotl_lucy"
+      ]
+    },
+    "magenta_sheep_head": {
+      "textures": [
+        "textures/mob_head/magenta_sheep_head"
+      ]
+    },
+    "magma_cube_head": {
+      "textures": [
+        "textures/mob_head/magma_cube_head"
+      ]
+    },
+    "mason_villager_head": {
+      "textures": [
+        "textures/mob_head/mason_villager_head"
+      ]
+    },
+    "mule_head": {
+      "textures": [
+        "textures/entity/horse2/mule"
+      ]
+    },
+    "nautilus_shell": {
+      "textures": [
+        "textures/entity/nautilus/nautilus"
+      ]
+    },
+    "nitwit_villager_head": {
+      "textures": [
+        "textures/mob_head/nitwit_villager_head"
+      ]
+    },
+    "ocelot_head": {
+      "textures": [
+        "textures/entity/cat/ocelot"
+      ]
+    },
+    "orange_sheep_head": {
+      "textures": [
+        "textures/mob_head/orange_sheep_head"
+      ]
+    },
+    "oxidized_copper_golem_head": {
+      "textures": [
+        "textures/entity/copper_golem/copper_golem_oxidized"
+      ]
+    },
+    "pale_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf"
+      ]
+    },
+    "panda_head": {
+      "textures": [
+        "textures/entity/panda/panda"
+      ]
+    },
+    "parched_head": {
+      "textures": [
+        "textures/entity/parched/parched"
+      ]
+    },
+    "persian_cat_head": {
+      "textures": [
+        "textures/entity/cat/persian"
+      ]
+    },
+    "phantom_head": {
+      "textures": [
+        "textures/entity/phantom"
+      ]
+    },
+    "piglin_brute_head": {
+      "textures": [
+        "textures/entity/piglin/piglin_brute"
+      ]
+    },
+    "pillager_head": {
+      "textures": [
+        "textures/entity/pillager"
+      ]
+    },
+    "pink_sheep_head": {
+      "textures": [
+        "textures/mob_head/pink_sheep_head"
+      ]
+    },
+    "playful_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_playful"
+      ]
+    },
+    "polar_bear_head": {
+      "textures": [
+        "textures/entity/polar_bear"
+      ]
+    },
+    "pollinated_bee_head": {
+      "textures": [
+        "textures/entity/bee/bee_nectar"
+      ]
+    },
+    "pufferfish_head": {
+      "textures": [
+        "textures/entity/fish/pufferfish"
+      ]
+    },
+    "purple_sheep_head": {
+      "textures": [
+        "textures/mob_head/purple_sheep_head"
+      ]
+    },
+    "ragdoll_cat_head": {
+      "textures": [
+        "textures/entity/cat/ragdoll"
+      ]
+    },
+    "ravager_head": {
+      "textures": [
+        "textures/entity/illager/ravager"
+      ]
+    },
+    "red_mooshroom_head": {
+      "textures": [
+        "textures/entity/cow/mooshroom_v2"
+      ]
+    },
+    "red_parrot_head": {
+      "textures": [
+        "textures/entity/parrot/parrot_red_blue"
+      ]
+    },
+    "red_sheep_head": {
+      "textures": [
+        "textures/mob_head/red_sheep_head"
+      ]
+    },
+    "rusty_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_rusty"
+      ]
+    },
+    "salmon_head": {
+      "textures": [
+        "textures/entity/fish/salmon"
+      ]
+    },
+    "salt_and_pepper_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_salt"
+      ]
+    },
+    "screaming_goat_head": {
+      "textures": [
+        "textures/entity/goat/goat"
+      ]
+    },
+    "shepherd_villager_head": {
+      "textures": [
+        "textures/mob_head/shepherd_villager_head"
+      ]
+    },
+    "shulker_head": {
+      "textures": [
+        "textures/entity/shulker/shulker_undyed"
+      ]
+    },
+    "siamese_cat_head": {
+      "textures": [
+        "textures/entity/cat/siamesecat"
+      ]
+    },
+    "silverfish_head": {
+      "textures": [
+        "textures/entity/silverfish"
+      ]
+    },
+    "skeleton_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_skeleton"
+      ]
+    },
+    "slime_head": {
+      "textures": [
+        "textures/mob_head/slime_head"
+      ]
+    },
+    "sniffer_head": {
+      "textures": [
+        "textures/entity/sniffer/sniffer"
+      ]
+    },
+    "snowy_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_snowy"
+      ]
+    },
+    "snow_fox_head": {
+      "textures": [
+        "textures/entity/fox/arctic_fox"
+      ]
+    },
+    "snow_golem_head": {
+      "textures": [
+        "textures/entity/snow_golem"
+      ]
+    },
+    "spider_head": {
+      "textures": [
+        "textures/entity/spider/spider"
+      ]
+    },
+    "spotted_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_spotted"
+      ]
+    },
+    "squid_head": {
+      "textures": [
+        "textures/entity/squid"
+      ]
+    },
+    "stray_head": {
+      "textures": [
+        "textures/mob_head/stray_head"
+      ]
+    },
+    "strider_head": {
+      "textures": [
+        "textures/entity/strider/strider"
+      ]
+    },
+    "striped_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_striped"
+      ]
+    },
+    "tabby_cat_head": {
+      "textures": [
+        "textures/entity/cat/tabby"
+      ]
+    },
+    "tadpole_head": {
+      "textures": [
+        "textures/entity/tadpole/tadpole"
+      ]
+    },
+    "temperate_chicken_head": {
+      "textures": [
+        "textures/entity/chicken/chicken"
+      ]
+    },
+    "temperate_cow_head": {
+      "textures": [
+        "textures/entity/cow/cow_v2"
+      ]
+    },
+    "temperate_frog_head": {
+      "textures": [
+        "textures/entity/frog/temperate_frog"
+      ]
+    },
+    "temperate_pig_head": {
+      "textures": [
+        "textures/entity/pig/pig_v3"
+      ]
+    },
+    "temperate_zombie_nautilus_shell": {
+      "textures": [
+        "textures/entity/nautilus/zombie_nautilus"
+      ]
+    },
+    "the_killer_bunny_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_white"
+      ]
+    },
+    "toast_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_toast"
+      ]
+    },
+    "toolsmith_villager_head": {
+      "textures": [
+        "textures/mob_head/toolsmith_villager_head"
+      ]
+    },
+    "tropical_fish_head": {
+      "textures": [
+        "textures/entity/fish/tropical_a"
+      ]
+    },
+    "turtle_head": {
+      "textures": [
+        "textures/entity/sea_turtle"
+      ]
+    },
+    "tuxedo_cat_head": {
+      "textures": [
+        "textures/entity/cat/tuxedo"
+      ]
+    },
+    "vex_head": {
+      "textures": [
+        "textures/entity/vex/vex"
+      ]
+    },
+    "vex_head_4a4e518e16e4": {
+      "textures": [
+        "textures/entity/vex/vex"
+      ]
+    },
+    "villager_head": {
+      "textures": [
+        "textures/mob_head/villager_head"
+      ]
+    },
+    "vindicator_head": {
+      "textures": [
+        "textures/entity/vindicator"
+      ]
+    },
+    "wandering_trader_head": {
+      "textures": [
+        "textures/entity/wandering_trader"
+      ]
+    },
+    "warden_head": {
+      "textures": [
+        "textures/entity/warden/warden"
+      ]
+    },
+    "warm_chicken_head": {
+      "textures": [
+        "textures/entity/chicken/chicken_warm"
+      ]
+    },
+    "warm_cow_head": {
+      "textures": [
+        "textures/entity/cow/cow_warm"
+      ]
+    },
+    "warm_frog_head": {
+      "textures": [
+        "textures/entity/frog/warm_frog"
+      ]
+    },
+    "warm_pig_head": {
+      "textures": [
+        "textures/entity/pig/pig_warm"
+      ]
+    },
+    "weak_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_sneezy"
+      ]
+    },
+    "weaponsmith_villager_head": {
+      "textures": [
+        "textures/mob_head/weaponsmith_villager_head"
+      ]
+    },
+    "weathered_copper_golem_head": {
+      "textures": [
+        "textures/entity/copper_golem/copper_golem_weathered"
+      ]
+    },
+    "white_cat_head": {
+      "textures": [
+        "textures/entity/cat/white"
+      ]
+    },
+    "white_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_white"
+      ]
+    },
+    "white_llama_head": {
+      "textures": [
+        "textures/entity/llama/llama_white"
+      ]
+    },
+    "white_rabbit_head": {
+      "textures": [
+        "textures/entity/rabbit/rabbit_white"
+      ]
+    },
+    "white_sheep_head": {
+      "textures": [
+        "textures/mob_head/white_sheep_head"
+      ]
+    },
+    "white_trader_llama_head": {
+      "textures": [
+        "textures/mob_head/white_trader_llama_head"
+      ]
+    },
+    "wild_axolotl_head": {
+      "textures": [
+        "textures/entity/axolotl/axolotl_wild"
+      ]
+    },
+    "witch_head": {
+      "textures": [
+        "textures/entity/witch"
+      ]
+    },
+    "wither_head": {
+      "textures": [
+        "textures/entity/wither_boss/wither"
+      ]
+    },
+    "wither_projectile_head": {
+      "textures": [
+        "textures/entity/wither_boss/wither"
+      ]
+    },
+    "woods_wolf_head": {
+      "textures": [
+        "textures/entity/wolf/wolf_woods"
+      ]
+    },
+    "worried_panda_head": {
+      "textures": [
+        "textures/entity/panda/panda_worried"
+      ]
+    },
+    "yellow_sheep_head": {
+      "textures": [
+        "textures/mob_head/yellow_sheep_head"
+      ]
+    },
+    "zoglin_head": {
+      "textures": [
+        "textures/entity/zoglin/zoglin"
+      ]
+    },
+    "zombie_armorer_head": {
+      "textures": [
+        "textures/mob_head/zombie_armorer_head"
+      ]
+    },
+    "zombie_butcher_head": {
+      "textures": [
+        "textures/mob_head/zombie_butcher_head"
+      ]
+    },
+    "zombie_cartographer_head": {
+      "textures": [
+        "textures/mob_head/zombie_cartographer_head"
+      ]
+    },
+    "zombie_cleric_head": {
+      "textures": [
+        "textures/mob_head/zombie_cleric_head"
+      ]
+    },
+    "zombie_farmer_head": {
+      "textures": [
+        "textures/mob_head/zombie_farmer_head"
+      ]
+    },
+    "zombie_fisherman_head": {
+      "textures": [
+        "textures/mob_head/zombie_fisherman_head"
+      ]
+    },
+    "zombie_fletcher_head": {
+      "textures": [
+        "textures/mob_head/zombie_fletcher_head"
+      ]
+    },
+    "zombie_horse_head": {
+      "textures": [
+        "textures/entity/horse2/horse_zombie"
+      ]
+    },
+    "zombie_leatherworker_head": {
+      "textures": [
+        "textures/mob_head/zombie_leatherworker_head"
+      ]
+    },
+    "zombie_librarian_head": {
+      "textures": [
+        "textures/mob_head/zombie_librarian_head"
+      ]
+    },
+    "zombie_mason_head": {
+      "textures": [
+        "textures/mob_head/zombie_mason_head"
+      ]
+    },
+    "zombie_nitwit_head": {
+      "textures": [
+        "textures/mob_head/zombie_nitwit_head"
+      ]
+    },
+    "zombie_shepherd_head": {
+      "textures": [
+        "textures/mob_head/zombie_shepherd_head"
+      ]
+    },
+    "zombie_toolsmith_head": {
+      "textures": [
+        "textures/mob_head/zombie_toolsmith_head"
+      ]
+    },
+    "zombie_villager_head": {
+      "textures": [
+        "textures/mob_head/zombie_villager_head"
+      ]
+    },
+    "zombie_weaponsmith_head": {
+      "textures": [
+        "textures/mob_head/zombie_weaponsmith_head"
+      ]
+    },
+    "zombified_piglin_head": {
+      "textures": [
+        "textures/entity/piglin/zombie_piglin"
+      ]
+    }
+  }
+}

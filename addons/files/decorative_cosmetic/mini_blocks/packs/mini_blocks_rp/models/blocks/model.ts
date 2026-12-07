@@ -1,15 +1,32 @@
 import type { GeometryDocument, ModelCube } from '@bedrock-core/bedrock-types';
+import mobHeadModels from '@/data/mob-head-models.json';
 import { catalog, type Decoration } from '@/mini_blocks_bp/lib/catalog';
 import { namespaceFor } from '@/mini_blocks_bp/lib/identifiers';
 
-function textureSize(entry: Decoration): string {
-  const { width, height } = entry.textureSize ?? { width: 64, height: 64 };
+const textureSize = (entry: Decoration): { width: number; height: number } =>
+  entry.textureSize ?? { width: 64, height: 64 };
 
-  return `${width}_${height}`;
+const mobHeadModelKeys = new Map(Object.entries(mobHeadModels).flatMap(
+  ([model, entries]) => entries.map(id => [id, model] as const),
+));
+
+export function modelKey(entry: Decoration): string {
+  const namespace = namespaceFor(entry.kind);
+
+  if (entry.kind === 'mob_head') {
+    const model = mobHeadModelKeys.get(entry.id);
+
+    if (!model) {
+      throw new Error(`Missing mob head model for ${entry.id}`);
+    }
+
+    return `geometry.${namespace}.${model}`;
+  }
+
+  const { width, height } = textureSize(entry);
+
+  return `geometry.${namespace}.head_${width}_${height}`;
 }
-
-export const modelKey = (entry: Decoration): string =>
-  `geometry.${namespaceFor(entry.kind)}.head_${textureSize(entry)}`;
 
 // Skin head layers share a layout, with the overlay 32 pixels to the right.
 function headCube(offset: number): ModelCube {
@@ -28,23 +45,18 @@ function headCube(offset: number): ModelCube {
 }
 
 export function geometry(kind: string): GeometryDocument {
-  const namespace = namespaceFor(kind);
-  const sizes = [...new Set(
-    catalog
-      .filter(entry => entry.kind === kind)
-      .map(textureSize),
-  )].sort();
+  const models = new Map(catalog.filter(entry => entry.kind === kind).map(
+    entry => [modelKey(entry), textureSize(entry)],
+  ));
 
   return {
     'format_version': '1.26.40',
-    'minecraft:geometry': sizes.map((size) => {
-      const [width, height] = size.split('_');
-
-      return {
+    'minecraft:geometry': [...models].sort(([a], [b]) => a.localeCompare(b))
+      .map(([identifier, { width, height }]) => ({
         description: {
-          identifier: `geometry.${namespace}.head_${size}`,
-          texture_width: Number(width),
-          texture_height: Number(height),
+          identifier,
+          texture_width: width,
+          texture_height: height,
         },
         item_display_transforms: {
           thirdperson_righthand: {
@@ -103,7 +115,6 @@ export function geometry(kind: string): GeometryDocument {
           pivot: [0, 0, 0],
           cubes: [headCube(0), { ...headCube(32), inflate: 0.5 }],
         }],
-      };
-    }),
+      })),
   };
 }

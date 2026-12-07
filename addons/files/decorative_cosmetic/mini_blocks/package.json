@@ -11,13 +11,15 @@
     "package": "yarn build && yarn run -T bc-bds optimize --packs ./build/library --out ./dist --mode brpak",
     "data:prepare": "node tools/prepare-catalog.ts",
     "assets:fetch": "node tools/fetch-textures.ts",
+    "gallery:prepare": "node tools/prepare-gallery.ts",
     "watch": "bc-builder watch config.json build",
     "plan": "bc-builder plan config.json",
     "typecheck": "tsc && tsc -p tools/tsconfig.json",
     "lint": "eslint .",
     "test": "node --test tests/*.test.mjs",
     "test:mc": "yarn build:test && yarn run -T bc-bds run --packs ./build/test --tag mini_blocks_base --expect-registered 7",
-    "audit:items": "node tools/audit-items.ts"
+    "audit:items": "node tools/audit-items.ts",
+    "test:gallery": "bc-builder build gallery-test.json test && yarn run -T bc-bds run --packs ./build/gallery --tag mob_heads_gallery --expect-registered 1"
   },
   "dependencies": {
     "@bedrock-core/server": "0.4.0",

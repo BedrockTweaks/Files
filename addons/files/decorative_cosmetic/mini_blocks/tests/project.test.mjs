@@ -12,6 +12,10 @@ import { compileHeadDrops, translateDrop } from '../tools/loot/head-drops.ts';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const read = async file => JSON.parse(await readFile(path.join(root, file), 'utf8'));
 const catalog = await read('data/catalog.json');
+const mobHeadModels = await read('data/mob-head-models.json');
+const mobHeadModelKeys = new Map(Object.entries(mobHeadModels).flatMap(
+  ([model, entries]) => entries.map(id => [id, model]),
+));
 const coverage = await read('data/drop-coverage.json');
 const { bedrockCore } = await read('config.json');
 const packs = bedrockCore.profiles.build.export;
@@ -27,7 +31,11 @@ const prepared = catalog.flatMap(({ id, loot }) => (loot ?? []).map(modifier => 
   pools: modifier.pools,
 })));
 const library = id => packs[id];
-const namespaces = { miniblock: 'bt_dc_mini_blocks', mob_head: 'bt_dc_mob_heads', hermit: 'bt_dc_hermit_heads' };
+const namespaces = {
+  miniblock: (await read('packs/mini_blocks_bp/manifest.json')).namespace,
+  mob_head: (await read('packs/more_mob_heads_bp/manifest.json')).namespace,
+  hermit: (await read('packs/hermit_heads_bp/manifest.json')).namespace,
+};
 
 test('the prepared catalog contains only pack inputs for each source entry', async () => {
   const textures = await read('data/upstream/textures.json');
@@ -59,7 +67,7 @@ test('each catalog is owned only by its content pack and resource pack', async (
       icon: `${namespaces.hermit}:hermit_grian`,
     },
   };
-  const owners = [['miniblock', 'mini_blocks_bp', 'mini_blocks_rp'], ['mob_head', 'mob_heads_bp', 'mob_heads_rp'], ['hermit', 'hermit_heads_bp', 'hermit_heads_rp']];
+  const owners = [['miniblock', 'mini_blocks_bp', 'mini_blocks_rp'], ['mob_head', 'more_mob_heads_bp', 'mob_heads_vt_rp'], ['hermit', 'hermit_heads_bp', 'hermit_heads_rp']];
   for (const [kind, behavior, resources] of owners) {
     const entries = catalog.filter(entry => entry.kind === kind);
     const group = customGroups[kind];
@@ -100,13 +108,17 @@ test('each catalog is owned only by its content pack and resource pack', async (
       assert.deepEqual(model.item_display_transforms.gui, {
         fit_to_frame: false,
         rotation: [30, 45, 0],
-        scale: [0.85, 0.85, 0.85],
+        scale: [1, 1, 1],
         translation: [0, 3, 0],
+        rotation_pivot: [0, 0, 0],
+        scale_pivot: [0, 0, 0],
       });
       assert.deepEqual(model.item_display_transforms.head, {
         rotation: [0, 180, 0],
         scale: [1.9, 1.9, 1.9],
         translation: [0, 8, 0],
+        rotation_pivot: [0, 0, 0],
+        scale_pivot: [0, 0, 0],
       });
     }
     for (const entry of entries) {
@@ -133,7 +145,10 @@ test('each catalog is owned only by its content pack and resource pack', async (
       assert.equal(item.components['minecraft:max_stack_size'], 64);
       const geometry = block.components['minecraft:geometry'];
       const { width, height } = entry.textureSize ?? { width: 64, height: 64 };
-      assert.equal(geometry.identifier, `geometry.${namespaces[kind]}.head_${width}_${height}`);
+      const model = kind === 'mob_head'
+        ? mobHeadModelKeys.get(entry.id)
+        : `head_${width}_${height}`;
+      assert.equal(geometry.identifier, `geometry.${namespaces[kind]}.${model}`);
       assert.deepEqual(geometry.n_way_visual_rotation, { y: 'minecraft:sixteen_way_rotation' });
       assert.deepEqual(block.description.traits['minecraft:placement_direction'], {
         enabled_states: ['minecraft:sixteen_way_rotation'],
@@ -180,7 +195,8 @@ test('manifests declare pack dependencies and the catalog declares the trader co
   const expectedDependencies = {
     mini_blocks_bp: ['mini_blocks_rp'],
     mini_blocks_recipes: ['mini_blocks_bp'],
-    mob_heads_bp: ['mob_heads_rp'],
+    more_mob_heads_bp: ['mob_heads_vt_rp'],
+    mob_heads_rp: ['mob_heads_vt_rp'],
     hermit_heads_bp: ['hermit_heads_rp'],
     wandering_trades: ['mini_blocks_bp'],
     hermit_trades: ['hermit_heads_bp'],
@@ -207,8 +223,8 @@ test('the published head modifiers preserve the Vanilla Tweaks pools, weights an
   const byEntity = (a, b) => a.entity.localeCompare(b.entity);
   assert.deepEqual(prepared.toSorted(byEntity), regenerated.modifiers.toSorted(byEntity));
   assert.deepEqual(coverage, regenerated.coverage);
-  const directory = path.join(root, library('mob_heads_bp'));
-  const manifest = await read(`${library('mob_heads_bp')}/manifest.json`);
+  const directory = path.join(root, library('more_mob_heads_bp'));
+  const manifest = await read(`${library('more_mob_heads_bp')}/manifest.json`);
   const entry = manifest.modules.find(module => module.type === 'script').entry;
   const script = await readFile(path.join(directory, entry), 'utf8');
 
@@ -216,7 +232,7 @@ test('the published head modifiers preserve the Vanilla Tweaks pools, weights an
   const syntax = ts.createSourceFile(entry, script, ts.ScriptTarget.Latest);
   function publishedModifiers(node) {
     if (ts.isStringLiteral(node) && node.text.startsWith('{')
-      && node.text.includes('"modifiers"') && node.text.includes('"bt_dc_mob_heads:')) {
+      && node.text.includes('"modifiers"') && node.text.includes(`"${namespaces.mob_head}:`)) {
       return JSON.parse(node.text).modifiers;
     }
     return ts.forEachChild(node, publishedModifiers);

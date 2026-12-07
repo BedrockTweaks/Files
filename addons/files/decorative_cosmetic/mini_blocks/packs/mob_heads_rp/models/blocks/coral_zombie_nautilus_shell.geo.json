@@ -1,0 +1,520 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "texture_width": 128,
+        "texture_height": 128,
+        "identifier": "geometry.coral_zombie_nautilus_shell"
+      },
+      "item_display_transforms": {
+        "thirdperson_righthand": {
+          "rotation": [
+            45,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_righthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_lefthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ground": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "gui": {
+          "rotation": [
+            30,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ],
+          "fit_to_frame": false
+        },
+        "head": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            8,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.9,
+            1.9
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            4,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "bones": [
+        {
+          "name": "head_root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "blue_coral",
+          "parent": "head",
+          "pivot": [
+            -6,
+            4.5,
+            -3.5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9.5,
+                0,
+                -3.5
+              ],
+              "size": [
+                5,
+                10,
+                0
+              ],
+              "pivot": [
+                -6,
+                4.5,
+                -3.5
+              ],
+              "rotation": [
+                0,
+                -45,
+                0
+              ],
+              "uv": [
+                0,
+                102
+              ]
+            },
+            {
+              "origin": [
+                -9.5,
+                0,
+                -5.5
+              ],
+              "size": [
+                5,
+                10,
+                0
+              ],
+              "pivot": [
+                -6,
+                4.5,
+                -5.5
+              ],
+              "rotation": [
+                0,
+                45,
+                0
+              ],
+              "uv": [
+                0,
+                102
+              ]
+            }
+          ]
+        },
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            9,
+            -1
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -7,
+                9,
+                -8
+              ],
+              "size": [
+                14,
+                10,
+                16
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                1,
+                -8
+              ],
+              "size": [
+                14,
+                8,
+                20
+              ],
+              "uv": [
+                0,
+                26
+              ]
+            },
+            {
+              "origin": [
+                -7,
+                1,
+                5
+              ],
+              "size": [
+                14,
+                8,
+                0
+              ],
+              "uv": [
+                48,
+                26
+              ]
+            }
+          ],
+          "parent": "head_root"
+        },
+        {
+          "name": "pink_coral",
+          "parent": "head",
+          "pivot": [
+            -4.5,
+            22.5,
+            2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -9,
+                18,
+                2
+              ],
+              "size": [
+                6,
+                0,
+                8
+              ],
+              "uv": [
+                -8,
+                94
+              ]
+            },
+            {
+              "origin": [
+                -9,
+                18,
+                2
+              ],
+              "size": [
+                6,
+                0,
+                8
+              ],
+              "pivot": [
+                -6,
+                18,
+                6
+              ],
+              "rotation": [
+                0,
+                0,
+                90
+              ],
+              "uv": [
+                -8,
+                94
+              ]
+            }
+          ]
+        },
+        {
+          "name": "red_coral",
+          "parent": "head",
+          "pivot": [
+            8,
+            4.5,
+            -9
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                0,
+                -9
+              ],
+              "size": [
+                6,
+                10,
+                0
+              ],
+              "pivot": [
+                8,
+                4.5,
+                -9
+              ],
+              "rotation": [
+                0,
+                45,
+                0
+              ],
+              "uv": [
+                0,
+                112
+              ]
+            },
+            {
+              "origin": [
+                5,
+                1,
+                -7.5
+              ],
+              "size": [
+                4,
+                10,
+                0
+              ],
+              "pivot": [
+                7.5,
+                5.5,
+                -7.5
+              ],
+              "rotation": [
+                0,
+                -47.5,
+                0
+              ],
+              "uv": [
+                0,
+                112
+              ]
+            }
+          ]
+        },
+        {
+          "name": "yellow_coral",
+          "parent": "head",
+          "pivot": [
+            8,
+            15.5,
+            2
+          ],
+          "cubes": [
+            {
+              "origin": [
+                3.5,
+                11,
+                2
+              ],
+              "size": [
+                6,
+                8,
+                0
+              ],
+              "pivot": [
+                8,
+                15.5,
+                2
+              ],
+              "rotation": [
+                0,
+                45,
+                0
+              ],
+              "uv": [
+                0,
+                85
+              ]
+            },
+            {
+              "origin": [
+                3.5,
+                11,
+                4
+              ],
+              "size": [
+                6,
+                8,
+                0
+              ],
+              "pivot": [
+                8,
+                15.5,
+                4
+              ],
+              "rotation": [
+                0,
+                -45,
+                0
+              ],
+              "uv": [
+                0,
+                85
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

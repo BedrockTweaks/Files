@@ -6,7 +6,7 @@ import { parseArgs } from 'node:util';
 import type { LootModifier } from '@bedrock-core/server-runtime/loot/types';
 import { MinecraftEntityTypes } from '@minecraft/vanilla-data';
 import vanillaTweaks from '../data/upstream/vanilla-tweaks.json' with { type: 'json' };
-import manifest from '../packs/mob_heads_bp/manifest.json' with { type: 'json' };
+import manifest from '../packs/more_mob_heads_bp/manifest.json' with { type: 'json' };
 import type { Decoration } from '../packs/mini_blocks_bp/lib/catalog.ts';
 import { bedrockItem } from './bedrock-items.ts';
 import { prepareTextureRecords } from './fetch-textures.ts';

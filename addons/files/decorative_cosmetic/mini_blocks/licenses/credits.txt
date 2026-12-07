@@ -6,6 +6,9 @@ Texture images are retrieved from textures.minecraft.net using the original Vani
 
 Mojang: https://github.com/Mojang/bedrock-samples
 Pinned Bedrock Wandering Trader trade table and entity definition.
+Vanilla head geometry, bones, texture paths, and UV layouts for the More Mob Heads vanilla variant.
+Vanilla entity definitions and appearance variants for the mob head gallery specimens.
+Bedrock samples 1.26.70.23, commit 430142679bb7daf3160671f06ab32ea433be1e1d.
 
 (c) Mojang AB. All rights reserved.
 

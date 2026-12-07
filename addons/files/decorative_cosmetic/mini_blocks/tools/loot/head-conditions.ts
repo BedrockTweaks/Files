@@ -1,3 +1,4 @@
+import manifest from '../../packs/more_mob_heads_bp/manifest.json' with { type: 'json' };
 import type { ScriptLootCondition } from '@bedrock-core/server-runtime/loot/types';
 
 export class UnmappedDrop extends Error {}
@@ -180,7 +181,7 @@ function componentCheck(
 function nbtChecks(entity: string, nbt: unknown): ScriptLootCondition[] {
   const calm: ScriptLootCondition = {
     condition: 'core:not',
-    term: { condition: 'core:entity_has_tag', tag: 'bt_dc_mob_heads:angry' },
+    term: { condition: 'core:entity_has_tag', tag: `${manifest.namespace}:angry` },
   };
 
   if (typeof nbt === 'string') {

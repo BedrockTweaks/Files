@@ -25,6 +25,7 @@ export function wearableBlock(entry: Decoration): ItemDocument {
         // The cosmetic head slot allows Curse of Binding and Curse of Vanishing.
         'minecraft:enchantable': { slot: 'cosmetic_head', value: 0 },
         'minecraft:max_stack_size': 64,
+        ...(entry.kind === 'mob_head' && { 'minecraft:allow_off_hand': true }),
         'minecraft:wearable': { hides_player_location: true, slot: 'slot.armor.head' },
       },
     },

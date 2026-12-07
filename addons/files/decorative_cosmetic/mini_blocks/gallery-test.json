@@ -1,0 +1,49 @@
+{
+  "$schema": "https://bedrock-core.drav.dev/schemas/builder/beta/config.schema.json",
+  "targetVersion": "1.26.50",
+  "name": "Mini Blocks",
+  "description": "Shared decorative content with optional stonecutting, mob drops, and wandering trades.",
+  "authors": [
+    "Bedrock Tweaks",
+    "Vanilla Tweaks",
+    "DrAv0011"
+  ],
+  "packs": {
+    "more_mob_heads_bp": "./packs/more_mob_heads_bp",
+    "mob_heads_vt_rp": "./packs/mob_heads_vt_rp",
+    "mob_heads_rp": "./packs/mob_heads_rp"
+  },
+  "bedrockCore": {
+    "formatVersion": "1.0.0",
+    "profiles": {
+      "test": {
+        "debug": true,
+        "pretty": {
+          "indent": "tab"
+        },
+        "stages": {
+          "generator": true,
+          "guides": false,
+          "i18n": false,
+          "ui-compiler": false,
+          "manifest": {
+            "manifestPath": "./packs/more_mob_heads_bp/manifest.test.json"
+          }
+        },
+        "export": {
+          "more_mob_heads_bp": "./build/gallery/more_mob_heads_bp",
+          "mob_heads_vt_rp": "./build/gallery/mob_heads_vt_rp",
+          "mob_heads_rp": "./build/gallery/mob_heads_rp"
+        }
+      }
+    },
+    "staging": {
+      "exclude": [
+        "build",
+        "dist",
+        ".cache",
+        "tests"
+      ]
+    }
+  }
+}

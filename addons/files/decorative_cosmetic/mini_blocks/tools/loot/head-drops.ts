@@ -7,7 +7,7 @@ import type {
   ScriptLootCondition,
   ScriptLootFunction,
 } from '@bedrock-core/server-runtime/loot/types';
-import manifest from '../../packs/mob_heads_bp/manifest.json' with { type: 'json' };
+import manifest from '../../packs/more_mob_heads_bp/manifest.json' with { type: 'json' };
 import type { SourceEntry } from '../import-vt.ts';
 import {
   conditions,

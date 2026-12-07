@@ -1,0 +1,1058 @@
+{
+  "source": {
+    "repository": "https://github.com/Mojang/bedrock-samples",
+    "commit": "430142679bb7daf3160671f06ab32ea433be1e1d",
+    "version": "1.26.70.23"
+  },
+  "models": {
+    "allay_head": {
+      "geometries": [
+        "geometry.allay"
+      ],
+      "files": [
+        "resource_pack/models/entity/allay.geo.json"
+      ],
+      "bones": [
+        "look_at"
+      ],
+      "sha256": "c82985a275c9b1e629daba4a7743385202860741c1997c34847b74290f2c07cb"
+    },
+    "armadillo_head": {
+      "geometries": [
+        "geometry.armadillo"
+      ],
+      "files": [
+        "resource_pack/models/entity/armadillo.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_ear",
+        "right_ear"
+      ],
+      "sha256": "42a0c19e4dc7afdc8820ba9e17a04eebc1c4088932a4b3b9bdf1b78836236af7"
+    },
+    "axolotl_head": {
+      "geometries": [
+        "geometry.axolotl"
+      ],
+      "files": [
+        "resource_pack/models/entity/axolotl.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_gills",
+        "right_gills",
+        "top_gills"
+      ],
+      "sha256": "79293b818752918d49acd0e815a22b52c0e3caec6d3062af0d717550d87c6ece"
+    },
+    "bat_head": {
+      "geometries": [
+        "geometry.bat_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/bat_v2.geo.json"
+      ],
+      "bones": [
+        "Head",
+        "leftEar",
+        "rightEar"
+      ],
+      "sha256": "2b49d0a02978f6f530ca945aa73742d5be21587a310a2e22394db1f77e8240f2"
+    },
+    "bee_head": {
+      "geometries": [
+        "geometry.bee"
+      ],
+      "files": [
+        "resource_pack/models/entity/bee.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "7ede3980e02fe88cd97c348205e09aeeecb850a153be87e5019d64e78416e69d"
+    },
+    "blaze_head": {
+      "geometries": [
+        "geometry.blaze"
+      ],
+      "files": [
+        "resource_pack/models/entity/blaze.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "13d3e04bb9b7baa18c7df7cbdc077fed6267a751bb83b45203d9c6f95b8d79f2"
+    },
+    "bogged_head": {
+      "geometries": [
+        "geometry.skeleton.bogged",
+        "geometry.bogged.armor"
+      ],
+      "files": [
+        "resource_pack/models/entity/bogged.geo.json",
+        "resource_pack/models/entity/bogged_armor.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "head",
+        "mushrooms",
+        "overlay_hat",
+        "overlay_head"
+      ],
+      "sha256": "40301ac373a2364c57e9233ffee5c575d5aa199ed333b07be30675f80820927e"
+    },
+    "breeze_head": {
+      "geometries": [
+        "geometry.breeze"
+      ],
+      "files": [
+        "resource_pack/models/entity/breeze.geo.json"
+      ],
+      "bones": [
+        "eyes",
+        "head"
+      ],
+      "sha256": "1e431caed37d0e04a316a1f8ed5e8b3fbfca96b06ae324be103bdc7a5d063c34"
+    },
+    "camel_head": {
+      "geometries": [
+        "geometry.camel"
+      ],
+      "files": [
+        "resource_pack/models/entity/camel.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_ear",
+        "right_ear"
+      ],
+      "sha256": "4cfc3049768c450e04ca8d75c954062f50d91c61742db0ba2965af6842f8efc5"
+    },
+    "cat_head": {
+      "geometries": [
+        "geometry.cat"
+      ],
+      "files": [
+        "resource_pack/models/entity/cat.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "5a3f40aac48066b642cfdd50bf8180c2e80b2a7f2c92aa5f9768e81603c4f80f"
+    },
+    "chicken_head": {
+      "geometries": [
+        "geometry.chicken.v1.12"
+      ],
+      "files": [
+        "resource_pack/models/entity/chicken.geo.json"
+      ],
+      "bones": [
+        "beak",
+        "comb",
+        "head"
+      ],
+      "sha256": "a270de5cf9b7251a535a8e8f8836e6f9503a9ad825598752f48fd73aadf65d6e"
+    },
+    "cod_head": {
+      "geometries": [
+        "geometry.cod"
+      ],
+      "files": [
+        "resource_pack/models/entity/cod.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "32b356618169b02432779b89683b90c1712fd829fde59744b173a18bb7378e3a"
+    },
+    "cold_chicken_head": {
+      "geometries": [
+        "geometry.chicken.cold"
+      ],
+      "files": [
+        "resource_pack/models/entity/chicken.cold.geo.json"
+      ],
+      "bones": [
+        "beak",
+        "comb",
+        "head"
+      ],
+      "sha256": "7a9fd4df3901d532daba0cbabe5af7ec10119da1731335d2329c4f3cc736276b"
+    },
+    "cold_cow_head": {
+      "geometries": [
+        "geometry.cow.cold"
+      ],
+      "files": [
+        "resource_pack/models/entity/cow.cold.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "0583b8a240d47a1489d4cbb6603532a890b5ecfd87bb7cfd616f899dc0c843a4"
+    },
+    "copper_golem_head": {
+      "geometries": [
+        "geometry.copper_golem"
+      ],
+      "files": [
+        "resource_pack/models/entity/copper_golem.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "1f505624aafab54bc11370b01bf7624eb1835d8d05f592dcade04527179e1246"
+    },
+    "coral_zombie_nautilus_shell": {
+      "geometries": [
+        "geometry.zombie_nautilus_coral"
+      ],
+      "files": [
+        "resource_pack/models/entity/zombie_nautilus_coral.geo.json"
+      ],
+      "bones": [
+        "blue_coral",
+        "head",
+        "pink_coral",
+        "red_coral",
+        "yellow_coral"
+      ],
+      "sha256": "d3e72885964de68466fb29a0ef4a2ce5ce73a12f93c8afb466ca689418911414"
+    },
+    "creaking_head": {
+      "geometries": [
+        "geometry.creaking"
+      ],
+      "files": [
+        "resource_pack/models/entity/creaking.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "1063c9b90f9c9f925dfe5401505ad49116dfeacb05b130e1c00f37ca62de13c1"
+    },
+    "creeper_head": {
+      "geometries": [
+        "geometry.creeper.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/creeper.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "a774090e7a3eae7ad167b238480c684d677aa9e53a96fca977a8fb5c886e6cda"
+    },
+    "dolphin_head": {
+      "geometries": [
+        "geometry.dolphin"
+      ],
+      "files": [
+        "resource_pack/models/entity/dolphin.geo.json"
+      ],
+      "bones": [
+        "head",
+        "nose"
+      ],
+      "sha256": "127e24bf75640465c2553e073d3f8962606c1453b62a09282eadcfc3bfa329d2"
+    },
+    "donkey_head": {
+      "geometries": [
+        "geometry.horse.v3"
+      ],
+      "files": [
+        "resource_pack/models/entity/horse_v3.geo.json"
+      ],
+      "bones": [
+        "Head",
+        "MuleEarL",
+        "MuleEarR",
+        "Muzzle"
+      ],
+      "sha256": "4fde51a3e9c315298444b9d848c7781993c9a9cd4ff460310748afa64f0020aa"
+    },
+    "drowned_head": {
+      "geometries": [
+        "geometry.zombie.drowned.v1.16"
+      ],
+      "files": [
+        "resource_pack/models/entity/drowned.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "head"
+      ],
+      "sha256": "723c02a1ba5fbad0384d60ecde33003200f34cf689f985d2ccc8e317f0a28459"
+    },
+    "enderman_head": {
+      "geometries": [
+        "geometry.enderman.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/enderman.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "head"
+      ],
+      "sha256": "f4773e6e995b4e06e60806048b1228a17e1ebf59ae77354b4cfa22f5d4b4a7e0"
+    },
+    "endermite_head": {
+      "geometries": [
+        "geometry.endermite"
+      ],
+      "files": [
+        "resource_pack/models/entity/endermite.geo.json"
+      ],
+      "bones": [
+        "section_0"
+      ],
+      "sha256": "3e499022c4860fcaf138903a882a347f09c13bd9e3bd3d45300ba4072bb668dd"
+    },
+    "fox_head": {
+      "geometries": [
+        "geometry.fox"
+      ],
+      "files": [
+        "resource_pack/models/entity/fox.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "381e571d9ce5c370dc34647adf9d5f171fcd99858f4573208a8f254f25641fbc"
+    },
+    "frog_head": {
+      "geometries": [
+        "geometry.frog"
+      ],
+      "files": [
+        "resource_pack/models/entity/frog.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_eye",
+        "right_eye"
+      ],
+      "sha256": "3e92ea6cd1f6df35d8b8a5a720de22f51240729386a05a6b1dfee68d35a2032e"
+    },
+    "ghast_head": {
+      "geometries": [
+        "geometry.ghast"
+      ],
+      "files": [
+        "resource_pack/models/entity/ghast.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "4ad784bcb174f55e260bc172ae38e187486c0cf9421ca155706d00c6467b8b33"
+    },
+    "goat_head": {
+      "geometries": [
+        "geometry.goat"
+      ],
+      "files": [
+        "resource_pack/models/entity/goat.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_horn",
+        "right_horn"
+      ],
+      "sha256": "8d12b7ecfbefc0d5f237481e9e5ea100653bb83c5adf261293a0f24fc1467d48"
+    },
+    "guardian_head": {
+      "geometries": [
+        "geometry.guardian.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/guardian.geo.json"
+      ],
+      "bones": [
+        "eye",
+        "head",
+        "spikepart0",
+        "spikepart1",
+        "spikepart10",
+        "spikepart11",
+        "spikepart2",
+        "spikepart3",
+        "spikepart4",
+        "spikepart5",
+        "spikepart6",
+        "spikepart7",
+        "spikepart8",
+        "spikepart9"
+      ],
+      "sha256": "d85198cf453a76e54b3aa0a9b99834f44c9b3864ea67169b315f94fe5eabc5e8"
+    },
+    "happy_ghast_head": {
+      "geometries": [
+        "geometry.happy_ghast"
+      ],
+      "files": [
+        "resource_pack/models/entity/happy_ghast.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "198e47ca33ffc2c8115765ed9082db6c1e3258923e560dd20965b162982ea3d5"
+    },
+    "hoglin_head": {
+      "geometries": [
+        "geometry.hoglin"
+      ],
+      "files": [
+        "resource_pack/models/entity/hoglin.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_ear",
+        "right_ear"
+      ],
+      "sha256": "0bb74fca17e0722df400aafdd36478c1b7d4cdc8f9fb204d92b7dc1eee1856c8"
+    },
+    "horse_head": {
+      "geometries": [
+        "geometry.horse.v3"
+      ],
+      "files": [
+        "resource_pack/models/entity/horse_v3.geo.json"
+      ],
+      "bones": [
+        "EarL",
+        "EarR",
+        "Head",
+        "Muzzle"
+      ],
+      "sha256": "45bc5547c677db4ce12dd2447006f68eeddb0716e25cb99fe277c34a33100af9"
+    },
+    "husk_head": {
+      "geometries": [
+        "geometry.zombie.husk.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/husk.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "head"
+      ],
+      "sha256": "128755a88f237143dbe0d7c2540252dadaf5246508498ee7bbb1486046e7bc4c"
+    },
+    "illager_head": {
+      "geometries": [
+        "geometry.evoker.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/evoker.geo.json"
+      ],
+      "bones": [
+        "head",
+        "nose"
+      ],
+      "sha256": "b2aea2152f51cc0212df4394061ae298b91ba325d5362b0d3e59e6261c12af6d"
+    },
+    "iron_golem_head": {
+      "geometries": [
+        "geometry.irongolem"
+      ],
+      "files": [
+        "resource_pack/models/entity/iron_golem.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "3cb04a06168a8b8c975539794906018b5fde038f6c8a4c137b9a0a45d0ce7b08"
+    },
+    "llama_head": {
+      "geometries": [
+        "geometry.llama.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/llama.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "766bee34dcf71eb2664b13f8d7181fcd0cb0e1368ebc52708ef28bc0bb3c7ed4"
+    },
+    "magma_cube_head": {
+      "geometries": [
+        "geometry.magma_cube_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/magma_cube_v2.geo.json"
+      ],
+      "bones": [
+        "bodyCube_0",
+        "bodyCube_1",
+        "bodyCube_2",
+        "bodyCube_3",
+        "bodyCube_4",
+        "bodyCube_5",
+        "bodyCube_6",
+        "bodyCube_7",
+        "insideCube"
+      ],
+      "sha256": "98b6974655f43f736270f475c073af0195a9e556dd9d4729d3ff1b31f71e1adf"
+    },
+    "mooshroom_head": {
+      "geometries": [
+        "geometry.mooshroom.v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/mooshroom.v2.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "7d8a082ec597b585d546c91b13a82152774f42915ff424a38303b7ac81ff9600"
+    },
+    "nautilus_shell": {
+      "geometries": [
+        "geometry.nautilus"
+      ],
+      "files": [
+        "resource_pack/models/entity/nautilus.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "2023ed1d361c58d4c96a90bb1d55901a206ac0f52ff2f4f07b27f607dacbc56c"
+    },
+    "panda_head": {
+      "geometries": [
+        "geometry.panda"
+      ],
+      "files": [
+        "resource_pack/models/entity/panda.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "8dc8ee6fb5430dd9ce74f25b2ed9b87ff14acd272c3b0e6a6f6413d488a4d834"
+    },
+    "parched_head": {
+      "geometries": [
+        "geometry.parched"
+      ],
+      "files": [
+        "resource_pack/models/entity/parched.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "b6ebc3e0affc26c994d6e8ba88c29480c0bb4100e64d0efd4240818e8a517e03"
+    },
+    "parrot_head": {
+      "geometries": [
+        "geometry.parrot"
+      ],
+      "files": [
+        "resource_pack/models/entity/parrot.geo.json"
+      ],
+      "bones": [
+        "beak1",
+        "beak2",
+        "feather",
+        "head",
+        "head2"
+      ],
+      "sha256": "f0c1eccc62caa58c567d8344d635a59ce472446a8e640e958dae25323e0a56fe"
+    },
+    "phantom_head": {
+      "geometries": [
+        "geometry.phantom"
+      ],
+      "files": [
+        "resource_pack/models/entity/phantom.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "3e2ee1e368152986460f4136e78ded13646dd1a2b06494380d3ac4a32d4fa299"
+    },
+    "pig_head": {
+      "geometries": [
+        "geometry.pig.v3"
+      ],
+      "files": [
+        "resource_pack/models/entity/pig.v3.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "b69fce139d81be7f6a6bfa80de6d3b911f94cba97f65ad1fb66b727ad6aed3de"
+    },
+    "piglin_head": {
+      "geometries": [
+        "geometry.piglin"
+      ],
+      "files": [
+        "resource_pack/models/entity/piglin.geo.json"
+      ],
+      "bones": [
+        "head",
+        "leftear",
+        "rightear"
+      ],
+      "sha256": "1a1946b97b9393be3391c2494ef5ab87a232a75ad69ff4696089a362aff1b3d0"
+    },
+    "polar_bear_head": {
+      "geometries": [
+        "geometry.polarbear"
+      ],
+      "files": [
+        "resource_pack/models/entity/polar_bear.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "30cf1395f3faaacd42d9938be8a880fc92dbc96aacafe3939d0e0b3ae7829a5e"
+    },
+    "pufferfish_head": {
+      "geometries": [
+        "geometry.pufferfish.large.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/pufferfish.geo.json"
+      ],
+      "bones": [
+        "body",
+        "leftFin",
+        "rightFin",
+        "spines_bottom_back",
+        "spines_bottom_front",
+        "spines_bottom_mid",
+        "spines_left_back",
+        "spines_left_front",
+        "spines_left_mid",
+        "spines_right_back",
+        "spines_right_front",
+        "spines_right_mid",
+        "spines_top_back",
+        "spines_top_front",
+        "spines_top_mid"
+      ],
+      "sha256": "e8c442b909edccf62abd35e16c2b22af8cea8ba1ea567d54fde9751b18b51882"
+    },
+    "rabbit_head": {
+      "geometries": [
+        "geometry.rabbit.v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/rabbit.v2.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_ear",
+        "right_ear"
+      ],
+      "sha256": "5d2df629298c2241bf74cc6aa2b8fc3e7ef8e6a1be74c9f58d3456a8bf806c54"
+    },
+    "ravager_head": {
+      "geometries": [
+        "geometry.ravager"
+      ],
+      "files": [
+        "resource_pack/models/entity/ravager.geo.json"
+      ],
+      "bones": [
+        "head",
+        "horns",
+        "mouth"
+      ],
+      "sha256": "54bab73c6f65551aa6ec515de6417dae181f8c20696b472affa109a4f500f302"
+    },
+    "salmon_head": {
+      "geometries": [
+        "geometry.salmon"
+      ],
+      "files": [
+        "resource_pack/models/entity/salmon.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "50991fab4fd7a0992e49c205a643ba134742d614dfaa16dd00c545dad3299395"
+    },
+    "sheep_head": {
+      "geometries": [
+        "geometry.sheep.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/sheep.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "332edaad252f553aef2d6a849c93b51c5f098a464b750036fb3ff523dc9802b6"
+    },
+    "shulker_head": {
+      "geometries": [
+        "geometry.shulker.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/shulker.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "82aee13978cb7ee9bcab0826cddff3633bf13ce34e1ab201ee6ce2e38c4db913"
+    },
+    "silverfish_head": {
+      "geometries": [
+        "geometry.silverfish"
+      ],
+      "files": [
+        "resource_pack/models/entity/silverfish.geo.json"
+      ],
+      "bones": [
+        "bodyPart_0"
+      ],
+      "sha256": "4513252f9a8d1bca0eceea319d961ecba2273a803f26dced4247fe226c850e66"
+    },
+    "slime_head": {
+      "geometries": [
+        "geometry.slime",
+        "geometry.slime.armor"
+      ],
+      "files": [
+        "resource_pack/models/entity/slime.geo.json",
+        "resource_pack/models/entity/slime_armor.geo.json"
+      ],
+      "bones": [
+        "cube",
+        "eye0",
+        "eye1",
+        "mouth",
+        "overlay_cube"
+      ],
+      "sha256": "5b3edaa596326149e4dd7ad4843ddae51640d0fd7f047f7c031f40ddd9158f5c"
+    },
+    "sniffer_head": {
+      "geometries": [
+        "geometry.sniffer"
+      ],
+      "files": [
+        "resource_pack/models/entity/sniffer.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_ear",
+        "lower_beak",
+        "nose",
+        "right_ear"
+      ],
+      "sha256": "f7a5ce93cfe9575cd54be53af942358328581b46b6385f2e808aade39603d28b"
+    },
+    "snow_golem_head": {
+      "geometries": [
+        "geometry.snowgolem.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/snow_golem.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "3029270fb0dc1f4edb379d953063e110b5d5f5fd8d8058903f4a5ea61fc253d8"
+    },
+    "spider_head": {
+      "geometries": [
+        "geometry.spider.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/spider.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "b21809b24db2bc85fe1d9f35af8198bd8514570a0a0502a924131d854a807d48"
+    },
+    "squid_head": {
+      "geometries": [
+        "geometry.squid"
+      ],
+      "files": [
+        "resource_pack/models/entity/squid.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "4af9958601a40b8a9fef0c5f26ed487af646eb626839d46653fd4e62a13b34ca"
+    },
+    "stray_head": {
+      "geometries": [
+        "geometry.skeleton.stray.v1.8",
+        "geometry.stray.armor.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/stray.geo.json",
+        "resource_pack/models/entity/stray_armor.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "head",
+        "overlay_hat",
+        "overlay_head"
+      ],
+      "sha256": "188ab4c4ee7567b537eec048b90bcc6d77aab04bcde1ec0d3a3da0134210fd94"
+    },
+    "strider_head": {
+      "geometries": [
+        "geometry.strider"
+      ],
+      "files": [
+        "resource_pack/models/entity/strider.geo.json"
+      ],
+      "bones": [
+        "body",
+        "bristle0",
+        "bristle1",
+        "bristle2",
+        "bristle3",
+        "bristle4",
+        "bristle5"
+      ],
+      "sha256": "025970fdf90de9ff0f3bcd3deefc8a5379b4150e534aff5356cf02134d3ff7f0"
+    },
+    "tadpole_head": {
+      "geometries": [
+        "geometry.tadpole"
+      ],
+      "files": [
+        "resource_pack/models/entity/tadpole.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "bfcdc020c5d8caf285348dedb1ddb1c1dc1e6a94997e7e46d8d6b2e5880084e3"
+    },
+    "temperate_cow_head": {
+      "geometries": [
+        "geometry.cow.v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/cow.v2.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "216c64e7a2cee65382f7ba6a566511b6b4033ccf5a9b9fa4233871645a38975b"
+    },
+    "tropical_fish_head": {
+      "geometries": [
+        "geometry.tropicalfish_a"
+      ],
+      "files": [
+        "resource_pack/models/entity/tropical_fish.geo.json"
+      ],
+      "bones": [
+        "body"
+      ],
+      "sha256": "a1c6e23e9abaa00d25c225f0dbbec80fa46e23b7f9583c598f208b10927c1c85"
+    },
+    "turtle_head": {
+      "geometries": [
+        "geometry.turtle"
+      ],
+      "files": [
+        "resource_pack/models/entity/turtle.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "56361c662f5d4161ed30ccb9f7b5a51320ac72b2e818105b101ec85b366db3d3"
+    },
+    "vex_head": {
+      "geometries": [
+        "geometry.vex.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/vex.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "b4302b5e8501d35405d2d04b1a40b3532d4b983579fce2449277f1d24fef9628"
+    },
+    "villager_brim_head": {
+      "geometries": [
+        "geometry.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/villager_v2.geo.json"
+      ],
+      "bones": [
+        "brim",
+        "head",
+        "helmet",
+        "nose"
+      ],
+      "sha256": "cf4c915365c2d8ee6d687090bd706b5cf9321540bcc15986f1ac60cea3d2e625"
+    },
+    "villager_hat_head": {
+      "geometries": [
+        "geometry.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/villager_v2.geo.json"
+      ],
+      "bones": [
+        "head",
+        "helmet",
+        "nose"
+      ],
+      "sha256": "281e62d7f5ce1ddb1fc2a5f78fbc225a31420202ea52567ed0e3ab96c2ee1b2b"
+    },
+    "villager_head": {
+      "geometries": [
+        "geometry.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/villager_v2.geo.json"
+      ],
+      "bones": [
+        "head",
+        "nose"
+      ],
+      "sha256": "ce06a5ab1a994bab4196a691dd8b325bdfed0d2a34fe9bc745545e0961a9b774"
+    },
+    "wandering_trader_head": {
+      "geometries": [
+        "geometry.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/villager_v2.geo.json"
+      ],
+      "bones": [
+        "head",
+        "helmet",
+        "nose"
+      ],
+      "sha256": "8c197bb7f470dc794d34eb9d5eb0d7ffed1cb662557075950b9c3e497d7695c5"
+    },
+    "warden_head": {
+      "geometries": [
+        "geometry.warden"
+      ],
+      "files": [
+        "resource_pack/models/entity/warden.geo.json"
+      ],
+      "bones": [
+        "head",
+        "left_tendril",
+        "right_tendril"
+      ],
+      "sha256": "20cf98aca7eec510f331cf16229a4587b9470d10b5ee376af2383df916e458fa"
+    },
+    "warm_cow_head": {
+      "geometries": [
+        "geometry.cow.warm"
+      ],
+      "files": [
+        "resource_pack/models/entity/cow.warm.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "a9e0dbf3d17274f99a3a1c59542d007292aa047ed5c16c3a02e8f0996e001817"
+    },
+    "witch_head": {
+      "geometries": [
+        "geometry.villager.witch.v1.8"
+      ],
+      "files": [
+        "resource_pack/models/entity/witch.geo.json"
+      ],
+      "bones": [
+        "hat",
+        "hat2",
+        "hat3",
+        "hat4",
+        "head",
+        "nose"
+      ],
+      "sha256": "25bf97de4d57184efe19a5d44179993d5cb23f398ed6f55c60fa84348054d7eb"
+    },
+    "wither_head": {
+      "geometries": [
+        "geometry.witherBoss"
+      ],
+      "files": [
+        "resource_pack/models/entity/wither_boss.geo.json"
+      ],
+      "bones": [
+        "head1"
+      ],
+      "sha256": "837192b330f358071275d2f35240eff2cb4684d776d92e0d86a09bef8adeace5"
+    },
+    "wither_projectile_head": {
+      "geometries": [
+        "geometry.wither_skull"
+      ],
+      "files": [
+        "resource_pack/models/entity/wither_skull.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "a774090e7a3eae7ad167b238480c684d677aa9e53a96fca977a8fb5c886e6cda"
+    },
+    "wolf_head": {
+      "geometries": [
+        "geometry.wolf"
+      ],
+      "files": [
+        "resource_pack/models/entity/wolf.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "78b9cc5161c6c30b434324031a106f11b71f1cf00cae99da2be80b8adb4218cd"
+    },
+    "zombie_villager_brim_head": {
+      "geometries": [
+        "geometry.zombie.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/zombie_villager_v2.geo.json"
+      ],
+      "bones": [
+        "brim",
+        "head",
+        "helmet"
+      ],
+      "sha256": "a6a316e483d124b74b778a0f2636bfd8727e113f9119eefcd7f739f707651a5b"
+    },
+    "zombie_villager_hat_head": {
+      "geometries": [
+        "geometry.zombie.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/zombie_villager_v2.geo.json"
+      ],
+      "bones": [
+        "head",
+        "helmet"
+      ],
+      "sha256": "c5fa697650a6b7de464a34af4289ece9d9573a6be0ed9dd6d4ebb4aaf8a00308"
+    },
+    "zombie_villager_head": {
+      "geometries": [
+        "geometry.zombie.villager_v2"
+      ],
+      "files": [
+        "resource_pack/models/entity/zombie_villager_v2.geo.json"
+      ],
+      "bones": [
+        "head"
+      ],
+      "sha256": "d18364a05a717fdbee9ca896196bf479a1ffe1c5b666cb8a9dbeb8d9ad0aab9e"
+    }
+  }
+}

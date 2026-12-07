@@ -14,7 +14,8 @@ import {
 } from '@minecraft/server';
 import * as gametest from '@minecraft/server-gametest';
 import { catalog, identifier, namespace } from '@/mini_blocks_bp/lib/catalog';
-import { headModifiers } from '@/mob_heads_bp/loot_tables/modifiers/heads';
+import manifest from '@/more_mob_heads_bp/manifest.json';
+import { headModifiers } from '@/more_mob_heads_bp/loot_tables/modifiers/heads';
 
 gametest.register('mini_blocks', 'content_registry', (test) => {
   for (const entry of catalog) {
@@ -75,7 +76,7 @@ gametest.registerAsync('mini_blocks', 'mob_head_drop', async (test) => {
   const location = test.worldLocation({ x: 1, y: 1, z: 1 });
   const standing = { ...location, x: location.x + 6 };
   const nearby = { type: 'minecraft:item', location, maxDistance: 4 };
-  const head = 'bt_dc_mob_heads:elder_guardian_head';
+  const head = `${manifest.namespace}:elder_guardian_head`;
   const sponge = 'minecraft:wet_sponge';
   const difficulty = world.getDifficulty();
   const count = (id: string): number => dimension.getEntities(nearby)
@@ -124,7 +125,7 @@ gametest.registerAsync('mini_blocks', 'creeper_head_looting', async (test) => {
   const dimension = test.getDimension();
   const spot = test.worldLocation({ x: 1, y: 1, z: 1 });
   const standing = { ...spot, x: spot.x + 6 };
-  const head = 'bt_dc_mob_heads:charged_creeper_head';
+  const head = `${manifest.namespace}:charged_creeper_head`;
   const markers = ['minecraft:paper', 'minecraft:brick', 'minecraft:stick',
     'minecraft:flint'];
   const tag = 'mini_blocks_looting_test';
@@ -462,10 +463,10 @@ gametest
 
           if (
             stack?.nameTag === mark
-            || stack?.typeId.startsWith('bt_dc_mob_heads:')
+            || stack?.typeId.startsWith(`${manifest.namespace}:`)
           ) {
             test.assert(
-              stack.typeId === `bt_dc_mob_heads:${sample.head}`,
+              stack.typeId === `${manifest.namespace}:${sample.head}`,
               `Expected ${sample.head}, got ${stack.typeId}`,
             );
 

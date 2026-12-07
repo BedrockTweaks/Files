@@ -1,11 +1,15 @@
-export const namespace = 'bt_dc_mini_blocks';
+import miniBlocks from '../manifest.json' with { type: 'json' };
+import moreMobHeads from '../../more_mob_heads_bp/manifest.json' with { type: 'json' };
+import hermitHeads from '../../hermit_heads_bp/manifest.json' with { type: 'json' };
+
+export const namespace = miniBlocks.namespace;
 export type ContentKind = 'miniblock' | 'mob_head' | 'hermit';
 
 export function namespaceFor(kind: string): string {
   switch (kind) {
     case 'miniblock': return namespace;
-    case 'mob_head': return 'bt_dc_mob_heads';
-    case 'hermit': return 'bt_dc_hermit_heads';
+    case 'mob_head': return moreMobHeads.namespace;
+    case 'hermit': return hermitHeads.namespace;
     default: throw new Error('Unknown content kind: ' + kind);
   }
 }
