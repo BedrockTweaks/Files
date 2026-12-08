@@ -56,29 +56,12 @@ composed layers and dyed sheep textures live in `textures/mob_head/` inside the 
 Illusioner uses the evoker head as its Bedrock base. The Killer Bunny uses the
 white rabbit base, and the jeb_ sheep has a static white fleece.
 
-## Mob head gallery
+## Mob head test chests
 
-Run `yarn build:test` to enable the gallery commands in
-`build/test/more_mob_heads_bp`. Use that behavior pack and one More Mob Heads
-resource pack in a test world with cheats and Normal difficulty.
-
-Fly above an empty area and run `/mobheads:gallery` as an operator. The command
-spawns vanilla comparison mobs and armor stands wearing and holding the catalog
-heads. Each display has a stone button that equips the head in all three slots.
-
-Use `/mobheads:gallery wolf` to build only matching heads,
-`/mobheads:gallerygoto blue_axolotl` to visit a display, and
-`/mobheads:galleryclear` to remove the gallery, its entities, and ticking areas.
-Clear the current gallery before building another. The full gallery occupies
-140 by 135 blocks. Cleanup clears the generated volume, including blocks added
-inside it after creation.
-
-Illusioner and Killer Bunny displays label their evoker and white rabbit
-references. Wither projectile heads use a labeled wither reference because
-Bedrock does not support summoning those projectiles as stationary specimens.
-The gallery labels a reference when its spawn events produce a different variant.
-
-Refresh the vanilla spawn data with `yarn gallery:prepare "C:/path/to/bedrock-samples"`.
+Run `yarn build:test` and use the behavior pack in
+`build/test/more_mob_heads_bp` with a More Mob Heads resource pack.
+Face an open area and run `/mobheads:chests` as an operator to place
+one of each More Mob Heads item in chests in front of you.
 
 ## Source data
 

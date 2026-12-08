@@ -11,7 +11,6 @@
     "package": "yarn build && yarn run -T bc-bds optimize --packs ./build/library --out ./dist --mode brpak",
     "data:prepare": "node tools/prepare-catalog.ts",
     "assets:fetch": "node tools/fetch-textures.ts",
-    "gallery:prepare": "node tools/prepare-gallery.ts",
     "watch": "bc-builder watch config.json build",
     "plan": "bc-builder plan config.json",
     "typecheck": "tsc && tsc -p tools/tsconfig.json",
