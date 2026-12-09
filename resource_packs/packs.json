@@ -359,6 +359,11 @@
 					"id": "whiter_snow",
 					"name": "Whiter Snow",
 					"description": "Removes the blue tint from snow"
+				},
+				{
+					"id": "crownless_icicles",
+					"name": "Crownless Icicles",
+					"description": "Removes the 'crown' from the base of Icicles."
 				}
 			]
 		},
