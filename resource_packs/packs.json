@@ -3082,6 +3082,11 @@
 					"description": "Recolors Endermen to have the same palette as they do in 'Super Smash Bros Ultimate' and makes them shorter!"
 				},
 				{
+					"id": "legacy_console_widget_sounds",
+					"name": "Legacy Console Widget Sounds",
+					"description": "Gives the UI buttons and widgets their sounds from old legacy console editions of Minecraft."
+				},
+				{
 					"id": "legacy_console_emerald",
 					"name": "Legacy Console Emerald",
 					"description": "Gives the Emerald its texture from old legacy console editions of Minecraft"
