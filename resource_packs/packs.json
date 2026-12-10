@@ -2195,6 +2195,11 @@
 					"description": "Replaces the default Minecraft menu panorama with a 360° view of sulfur cubes in a sulfur cave! (from 26.30)"
 				},
 				{
+					"id": "dappled_forest_panorama",
+					"name": "Dappled Forest Panorama",
+					"description": "Replaces the default Minecraft menu panorama with a 360° view of a dappled forest campsite! (from 26.50)"
+				},
+				{
 					"id": "the_end_panorama",
 					"incompatibilities": [
 						"retro/dirt_background"
