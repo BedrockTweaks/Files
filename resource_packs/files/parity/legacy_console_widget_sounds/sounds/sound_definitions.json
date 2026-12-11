@@ -2,17 +2,21 @@
     "format_version": "1.26.70",
     "sound_definitions": {
         "ui.loom.select_pattern": {
-            "__use_legacy_max_distance": "true",
-            "category": "block",
-            "max_distance": null,
-            "min_distance": null,
             "sounds": [
                 {
                     "name": "sounds/ui/loom/select_pattern",
                     "volume": 1
                 }
-            ],
-            "subtitle": "subtitles.ui.loom.take_result"
+            ]
+        },
+        "random.click": {
+            "sounds": [
+                {
+                    "load_on_low_memory": true,
+                    "name": "sounds/random/legacy_console_click",
+                    "volume": 0.2
+                }
+            ]
         }
     }
 }
