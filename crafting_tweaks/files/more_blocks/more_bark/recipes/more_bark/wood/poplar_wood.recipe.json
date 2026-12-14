@@ -1,0 +1,31 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:mb.poplar_wood"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "wood",
+		"pattern": [
+			"##",
+			"##"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:poplar_log"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:poplar_log"
+			}
+		],
+		"result": {
+			"item": "minecraft:poplar_wood",
+			"count": 4
+		},
+		"priority": -1
+	}
+}

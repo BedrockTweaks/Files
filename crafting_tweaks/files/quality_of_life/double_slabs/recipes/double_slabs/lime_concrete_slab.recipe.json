@@ -1,0 +1,26 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "bt:ds.lime_concrete_slab"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"priority": -1,
+		"ingredients": [
+			{
+				"item": "minecraft:lime_concrete"
+			}
+		],
+		"unlock": [
+			{
+				"item": "minecraft:lime_concrete"
+			}
+		],
+		"result": {
+			"item": "minecraft:lime_concrete_slab",
+			"count": 2
+		}
+	}
+}
