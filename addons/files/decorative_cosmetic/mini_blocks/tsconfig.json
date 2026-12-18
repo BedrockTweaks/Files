@@ -1,12 +1,17 @@
 {
   "compilerOptions": {
     "target": "esnext",
+    "types": [
+      "node"
+    ],
     "module": "esnext",
     "declaration": false,
     "declarationMap": false,
     "sourceMap": true,
     "stripInternal": true,
     "strict": true,
+    "jsx": "react-jsx",
+    "jsxImportSource": "@bedrock-core/ui",
     "moduleResolution": "bundler",
     "noEmit": true,
     "allowImportingTsExtensions": true,
@@ -32,20 +37,17 @@
       "@/mini_blocks_rp/*": [
         "./packs/mini_blocks_rp/*"
       ],
-      "@/mini_blocks_recipes/*": [
-        "./packs/mini_blocks_recipes/*"
+      "@/mini_blocks_recipes_bp/*": [
+        "./packs/mini_blocks_recipes_bp/*"
       ],
       "@/more_mob_heads_bp/*": [
         "./packs/more_mob_heads_bp/*"
       ],
-      "@/wandering_trades/*": [
-        "./packs/wandering_trades/*"
+      "@/wandering_trades_bp/*": [
+        "./packs/wandering_trades_bp/*"
       ],
-      "@/hermit_trades/*": [
-        "./packs/hermit_trades/*"
-      ],
-      "@/mmh_v2/*": [
-        "./packs/mmh_v2/*"
+      "@/hermit_trades_bp/*": [
+        "./packs/hermit_trades_bp/*"
       ],
       "@/more_mob_heads_rp/*": [
         "./packs/more_mob_heads_rp/*"
@@ -56,8 +58,8 @@
       "@/hermit_heads_rp/*": [
         "./packs/hermit_heads_rp/*"
       ],
-      "@/combined_trades/*": [
-        "./packs/combined_trades/*"
+      "@/combined_trades_bp/*": [
+        "./packs/combined_trades_bp/*"
       ]
     }
   },
@@ -65,7 +67,10 @@
     "packs/mini_blocks_bp/scripts/main.ts"
   ],
   "include": [
-    "packs/**/*.ts"
+    "config.mts",
+    "packs/**/*.ts",
+    "tests/**/*.ts",
+    ".bedrock-core/generated/**/*.d.ts"
   ],
   "exclude": [
     "node_modules",

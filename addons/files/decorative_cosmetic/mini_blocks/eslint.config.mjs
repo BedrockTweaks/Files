@@ -20,6 +20,7 @@ export default defineConfig([
       '**/*.*js',
       'filters/**',
       'build/**',
+      'dist/**',
       'package-lock.json',
       'npm-shrinkwrap.json',
     ],

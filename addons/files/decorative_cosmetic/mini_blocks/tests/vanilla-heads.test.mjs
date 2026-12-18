@@ -6,8 +6,8 @@ import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const source = path.join(root, 'packs/mmh_v2');
-const output = path.join(root, 'build/library/mmh_v2');
+const source = path.join(root, 'packs/more_mob_heads_rp/subpacks/vanilla');
+const output = path.join(root, 'build/more_mob_heads_rp/subpacks/vanilla');
 const read = async file => JSON.parse(await readFile(file, 'utf8'));
 const catalog = await read(path.join(root, 'data/catalog.json'));
 const { namespace } = await read(path.join(root, 'packs/more_mob_heads_bp/manifest.json'));
@@ -56,10 +56,10 @@ function nativeShapeHash(bones) {
   return createHash('sha256').update(JSON.stringify(shape)).digest('hex');
 }
 
-test('both resource packs provide models and textures for every shared head ID', async () => {
+test('both visual subpacks provide models and textures for every shared head ID', async () => {
   const sourceAtlas = await read(path.join(source, 'textures/terrain_texture.json'));
   const atlas = await read(path.join(output, 'textures/terrain_texture.json'));
-  const resourcePack = await read(path.join(source, 'manifest.json'));
+  const resourcePack = await read(path.join(source, '../../manifest.json'));
   assert.deepEqual(atlas, {
     ...sourceAtlas,
     resource_pack_name: resourcePack.namespace,
@@ -120,13 +120,13 @@ test('both resource packs provide models and textures for every shared head ID',
     }
   }
   const defaultModels = new Map((await read(path.join(root,
-    'build/library/more_mob_heads_rp/models/blocks/head.geo.json')))['minecraft:geometry']
+    'build/more_mob_heads_rp/subpacks/classic/models/blocks/head.geo.json')))['minecraft:geometry']
     .map(model => [model.description.identifier, model]));
   const geometryIds = heads.map(({ id }) => `geometry.${namespace}.${id}`).sort();
   assert.deepEqual([...defaultModels.keys()].sort(), geometryIds);
   assert.deepEqual([...models.keys()].sort(), geometryIds);
   const classicAtlas = await read(path.join(root,
-    'build/library/more_mob_heads_rp/textures/terrain_texture.json'));
+    'build/more_mob_heads_rp/subpacks/classic/textures/terrain_texture.json'));
   assert.deepEqual(Object.keys(classicAtlas.texture_data).sort(),
     Object.keys(atlas.texture_data).sort());
   for (const { id } of heads) {
@@ -138,7 +138,7 @@ test('both resource packs provide models and textures for every shared head ID',
       [`textures/mob_head/${id}`]);
     const { texture_width: width, texture_height: height } = model.description;
     const { 'minecraft:block': block } = await read(path.join(root,
-      `build/library/more_mob_heads_bp/blocks/${id}.json`));
+      `build/more_mob_heads_bp/blocks/${id}.json`));
     assert.equal(block.components['minecraft:geometry'].identifier, model.description.identifier);
     for (const permutation of block.permutations) {
       const geometry = permutation.components['minecraft:geometry'];

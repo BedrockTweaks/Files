@@ -18,6 +18,16 @@ import manifest from '@/more_mob_heads_bp/manifest.json';
 import { headModifiers } from '@/more_mob_heads_bp/loot_tables/modifiers/heads';
 
 gametest.register('mini_blocks', 'content_registry', (test) => {
+  const tables = world.getLootTableManager();
+
+  for (const marker of [
+    'bt_dc_mini_blocks/recipes', 'bt_dc_mini_blocks/trades', 'bt_dc_hermit_heads/trades',
+  ]) {
+    const table = tables.getLootTable(marker);
+
+    test.assert(table !== undefined, 'Missing guide marker ' + marker);
+  }
+
   for (const entry of catalog) {
     const id = identifier(entry);
 
@@ -359,6 +369,11 @@ gametest
         mob: 'bee',
         head: 'angry_pollinated_bee_head',
         events: ['collected_nectar', 'attacked'],
+      },
+      {
+        mob: 'wolf',
+        head: 'angry_ashen_wolf_head',
+        events: ['minecraft:spawn_wild_ashen', 'minecraft:become_angry'],
       },
       {
         mob: 'wolf',

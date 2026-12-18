@@ -112,10 +112,17 @@ for (const preset of ['full', 'script', 'resource'] as const) void test(`publish
   assert.equal(pkg.private, true);
   assert.match(pkg.scripts.build, /^bc-builder/);
   assert.equal(pkg.devDependencies['@bedrock-core/bds-runner'], undefined);
-  assert.match(pkg.scripts['build:optimized'], /yarn run -T bc-bds optimize/);
+  assert.equal(pkg.scripts['build:optimized'], 'yarn package');
+  assert.match(pkg.scripts.package, /yarn run -T bc-bds optimize .*--packs .\/build --out .\/dist --mode brpak/);
+  const runner = pkg.scripts.package.match(/--config (\S+)/)?.[1];
+  assert.ok(runner);
+  assert.equal(path.resolve(result.targetDir, runner), path.join(base, 'tools/addons/bds-runner.json'));
+  assert.equal(config.bedrockCore.profiles['build-optimized'], undefined);
   if (preset !== 'resource') {
     assert.equal(pkg.scripts.typecheck, 'tsc --noEmit');
     assert.match(pkg.scripts['test:mc'], /yarn run -T bc-bds run/);
+    assert.match(pkg.scripts['test:mc'], /\.cache\/test/);
+    assert.match(JSON.stringify(config.bedrockCore.profiles['build-test']), /\.cache\/test/);
     const manifest = json<PackManifest>(path.join(result.targetDir, 'packs/BP/manifest.json'));
     const testManifest = json<PackManifest>(path.join(result.targetDir, 'packs/BP/manifest.test.json'));
     assert.equal(manifest.modules.find(module => module.type === 'script')?.entry, 'scripts/main.ts');

@@ -52,7 +52,7 @@ const root = join(import.meta.dirname, '..');
 const texturesPath = join(root, 'data', 'upstream', 'textures.json');
 const owners = new Map([
   ['miniblock', 'mini_blocks_rp'],
-  ['mob_head', 'more_mob_heads_rp'],
+  ['mob_head', 'more_mob_heads_rp/subpacks/classic'],
   ['hermit', 'hermit_heads_rp'],
 ]);
 

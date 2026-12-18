@@ -1,11 +1,13 @@
-import './main.ts';
 import {
   BlockPermutation, CommandPermissionLevel, CustomCommandStatus, ItemStack,
   Player, system,
 } from '@minecraft/server';
 import catalog from '@/data/catalog.json' with { type: 'json' };
 import manifest from '../manifest.json';
+import { registerMobHeads } from './register.ts';
 
+const guides = registerMobHeads(false);
+const testCommandNamespace = 'mobheads';
 const headIds = catalog.filter(entry => entry.kind === 'mob_head')
   .map(entry => `${manifest.namespace}:${entry.id}`);
 const chestSlots = 27;
@@ -78,7 +80,27 @@ function placeHeadChests(player: Player): void {
 
 system.beforeEvents.startup.subscribe(({ customCommandRegistry }) => {
   customCommandRegistry.registerCommand({
-    name: 'mobheads:chests',
+    name: `${testCommandNamespace}:guide`,
+    description: 'Open the More Mob Heads guide.',
+    permissionLevel: CommandPermissionLevel.Any,
+    cheatsRequired: false,
+  }, ({ sourceEntity }) => {
+    if (!(sourceEntity instanceof Player)) {
+      return {
+        status: CustomCommandStatus.Failure,
+        message: 'Run this command as a player.',
+      };
+    }
+
+    system.run(() => {
+      void guides.open(sourceEntity);
+    });
+
+    return { status: CustomCommandStatus.Success };
+  });
+
+  customCommandRegistry.registerCommand({
+    name: `${testCommandNamespace}:chests`,
     description: 'Place chests containing every More Mob Heads item.',
     permissionLevel: CommandPermissionLevel.GameDirectors,
   }, ({ sourceEntity }) => {

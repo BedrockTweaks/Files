@@ -1,30 +1,23 @@
 {
-	"$schema": "../schemas/packs.schema.json",
+	"$schema": "../schemas/addons.schema.json",
 	"section": "addons",
-	"version": [
-		1,
-		21,
-		0
-	],
 	"categories": [
 		{
 			"id": "decorative_cosmetic",
 			"name": "Decorative & Cosmetic",
 			"packs": [
 				{
-					"id": "mini_blocks",
-					"name": "Mini Blocks",
-					"description": "Craft decorative mini blocks with a stonecutter."
+					"path": "mini_blocks/mini_blocks_recipes_bp",
+					"name": "Mini Blocks"
 				},
 				{
-					"id": "more_mob_heads",
-					"name": "More Mob Heads",
-					"description": "Collect decorative heads from mobs."
+					"path": "mini_blocks/more_mob_heads_bp"
 				},
 				{
-					"id": "wandering_trades",
-					"name": "Wandering Trades",
-					"description": "Buy decorative mini blocks from wandering traders."
+					"path": "mini_blocks/wandering_trades_bp"
+				},
+				{
+					"path": "mini_blocks/hermit_trades_bp"
 				}
 			]
 		},
@@ -33,9 +26,7 @@
 			"name": "Gameplay Changes",
 			"packs": [
 				{
-					"id": "graves",
-					"name": "Graves",
-					"description": "When you die, it places a grave to save all your drops. Open a grave to retrieve your items. Type /bt_gc_graves:config to configure.",
+					"path": "graves/gc_graves_bp",
 					"disabled": true,
 					"message": {
 						"text": "Work in progress. Downloads are not available yet.",
@@ -47,10 +38,10 @@
 	],
 	"combinations": [
 		{
-			"id": "decorative_cosmetic/combined_trades_bp",
+			"id": "decorative_cosmetic/mini_blocks/combined_trades_bp",
 			"combines": [
-				"decorative_cosmetic/wandering_trades",
-				"decorative_cosmetic/hermit_trades"
+				"decorative_cosmetic/mini_blocks/wandering_trades_bp",
+				"decorative_cosmetic/mini_blocks/hermit_trades_bp"
 			]
 		}
 	]

@@ -3,22 +3,23 @@
   "namespace": "bt_dc_hermit_heads",
   "header": {
     "name": "Hermit Heads",
-    "description": "Adds the hermit heads as wereable blocks to the world",
+    "description": "Adds Hermit Heads as wearable blocks to the world.",
     "uuid": "247405c4-2635-45e7-b71c-35340dbe1968",
-    "version": "0.1.0",
-    "pack_scope": "world"
+    "version": "0.1.1",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.50"
   },
   "modules": [
     {
       "type": "data",
       "uuid": "ce000480-11bc-4412-aaeb-99e3012a3367",
-      "version": "0.1.0"
+      "version": "0.1.1"
     },
     {
       "type": "script",
       "language": "javascript",
       "uuid": "6935de99-371c-4f00-84fd-496678a06fe5",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "entry": "scripts/main.ts"
     }
   ],
@@ -36,7 +37,14 @@
     },
     {
       "uuid": "9deac446-7764-4000-8238-562309387c3c",
-      "version": "0.1.0"
+      "version": "0.1.1"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.16.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui"
     }
   ]
 }

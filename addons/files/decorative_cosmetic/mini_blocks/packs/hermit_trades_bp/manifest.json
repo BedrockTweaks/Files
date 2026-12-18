@@ -1,0 +1,33 @@
+{
+  "format_version": 3,
+  "namespace": "bt_dc_hermit_trades",
+  "header": {
+    "name": "Hermit Trades",
+    "description": "Adds Hermit Heads to the Wandering Trader's trades.",
+    "uuid": "2443b4ec-23d7-4ed7-a0be-0e3113939a51",
+    "version": "0.1.1",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.50"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "404f6087-b17b-4c68-8888-27e19fc643f2",
+      "version": "0.1.1"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks",
+      "DrAv0011"
+    ],
+    "product_type": "addon"
+  },
+  "dependencies": [
+    {
+      "uuid": "247405c4-2635-45e7-b71c-35340dbe1968",
+      "version": "0.1.1"
+    }
+  ]
+}
