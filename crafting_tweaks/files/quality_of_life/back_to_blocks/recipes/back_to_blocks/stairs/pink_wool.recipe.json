@@ -1,0 +1,31 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:bb.stairs.pink_wool"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "stairs_to_blocks",
+		"priority": -1,
+		"pattern": [
+			"##",
+			"##"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:pink_wool_stairs"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:pink_wool_stairs"
+			}
+		],
+		"result": {
+			"item": "minecraft:pink_wool",
+			"count": 3
+		}
+	}
+}

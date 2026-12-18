@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:ms.light_blue_concrete_stairs"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "concrete_stairs",
+		"priority": -1,
+		"pattern": [
+			"#",
+			"##",
+			"###"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:light_blue_concrete"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:light_blue_concrete"
+			}
+		],
+		"result": {
+			"item": "minecraft:light_blue_concrete_stairs",
+			"count": 8
+		}
+	}
+}

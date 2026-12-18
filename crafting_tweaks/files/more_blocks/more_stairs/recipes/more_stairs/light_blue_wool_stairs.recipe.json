@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:ms.light_blue_wool_stairs"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "wool_stairs",
+		"priority": -1,
+		"pattern": [
+			"#",
+			"##",
+			"###"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:light_blue_wool"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:light_blue_wool"
+			}
+		],
+		"result": {
+			"item": "minecraft:light_blue_wool_stairs",
+			"count": 8
+		}
+	}
+}
