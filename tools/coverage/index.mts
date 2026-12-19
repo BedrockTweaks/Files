@@ -9,8 +9,8 @@ interface CatalogPack {
 }
 
 interface Catalog {
-  version: number[];
-  categories: { id: string; packs: CatalogPack[] }[];
+  version?: number[];
+  categories: { id: string; packs: (CatalogPack | { path: string; disabled?: boolean })[] }[];
 }
 
 interface VanillaPack {
@@ -38,7 +38,7 @@ interface SectionComparison {
   name: ComparisonSection['name'];
   coverage: {
     vanillaTweaksCatalog: string;
-    bedrockCatalogVersion: string;
+    bedrockCatalogVersion?: string;
     vanillaTweaksCount: number;
     matchedVanillaTweaksCount: number;
     coveragePercent: number;
@@ -59,14 +59,30 @@ async function readCatalog(section: string): Promise<{
   total: number;
 }> {
   const catalog: Catalog = JSON.parse(await readFile(join(root, section, 'packs.json'), 'utf8'));
-  const packs = catalog.categories.flatMap(category => category.packs.map(pack => ({
-    ...pack,
-    path: `${category.id}/${pack.id}`,
-  })));
-  const available = packs.filter(pack => !pack.disabled
-    && statSync(join(root, section, 'files', pack.path), { throwIfNoEntry: false })?.isDirectory());
+  const available: (CatalogPack & { path: string })[] = [];
+  let total = 0;
 
-  return { catalog, available, total: packs.length };
+  for (const category of catalog.categories) {
+    total += category.packs.length;
+
+    for (const pack of category.packs) {
+      if (pack.disabled) { continue; }
+
+      const directory = join(root, section, 'files', category.id);
+
+      if ('path' in pack) {
+        const [project, id] = pack.path.split('/');
+        const file = join(directory, project, 'build', id, 'manifest.json');
+        const { header } = JSON.parse(await readFile(file, 'utf8'));
+
+        available.push({ id, path: `${category.id}/${pack.path}`, name: header.name });
+      } else if (statSync(join(directory, pack.id), { throwIfNoEntry: false })?.isDirectory()) {
+        available.push({ ...pack, path: `${category.id}/${pack.id}` });
+      }
+    }
+  }
+
+  return { catalog, available, total };
 }
 
 function flattenVanillaPacks(categories: VanillaCategory[]): VanillaPack[] {
@@ -133,7 +149,7 @@ async function compare({ id, name, kind }: ComparisonSection): Promise<SectionCo
     name,
     coverage: {
       vanillaTweaksCatalog: url,
-      bedrockCatalogVersion: bedrock.catalog.version.join('.'),
+      bedrockCatalogVersion: bedrock.catalog.version?.join('.'),
       vanillaTweaksCount: packs.length,
       matchedVanillaTweaksCount,
       coveragePercent: Number((100 * matchedVanillaTweaksCount / packs.length).toFixed(1)),

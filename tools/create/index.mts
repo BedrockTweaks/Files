@@ -251,9 +251,14 @@ export function scaffold(
 
   for (const script of ['loopback', 'loopback:preview', 'bds:fetch', 'bds:where']) { delete scripts[script]; }
 
-  if (typeof scripts['test:mc'] === 'string') { scripts['test:mc'] = scripts['test:mc'].replace('bc-bds run', 'yarn run -T bc-bds run'); }
+  if (typeof scripts['test:mc'] === 'string') {
+    scripts['test:mc'] = scripts['test:mc'].replace('bc-bds run', 'yarn run -T bc-bds run').replace('build/test', '.cache/test');
+  }
 
-  if (typeof scripts['build:optimized'] === 'string') { scripts['build:optimized'] = scripts['build:optimized'].replace('bc-bds optimize', 'yarn run -T bc-bds optimize'); }
+  const runner = path.relative(targetDir, path.join(base, 'tools/addons/bds-runner.json')).split(path.sep).join('/');
+
+  scripts.package = `yarn build && yarn run -T bc-bds optimize --config ${runner} --packs ./build --out ./dist --mode brpak`;
+  scripts['build:optimized'] = 'yarn package';
 
   if (isRecord(pkg.devDependencies)) { delete pkg.devDependencies['@bedrock-core/bds-runner']; }
 
@@ -262,6 +267,21 @@ export function scaffold(
   const configPath = path.join(targetDir, 'config.json');
   const config = readJsonObject(configPath);
   const authors = [...new Set([BRAND, author])];
+
+  if (!isRecord(config.bedrockCore) || !isRecord(config.bedrockCore.profiles)) {
+    throw new Error(`Expected Builder profiles in ${configPath}.`);
+  }
+
+  const profiles = config.bedrockCore.profiles;
+  const test = profiles['build-test'];
+
+  delete profiles['build-optimized'];
+
+  if (isRecord(test) && isRecord(test.export)) {
+    for (const [pack, target] of Object.entries(test.export)) {
+      if (typeof target === 'string') { test.export[pack] = target.replace('build/test/', '.cache/test/'); }
+    }
+  }
 
   config.authors = authors;
   writeFileSync(configPath, `${JSON.stringify(config, null, '\t')}\n`);
@@ -338,7 +358,7 @@ async function main(): Promise<void> {
   const next = options.install ? 1 : 2;
 
   console.info(`${next}. Run yarn workspace ${result.packageName} build.`);
-  console.info(`${next + 1}. Add '${options.name}' to addons/packs.json under '${options.category}'.`);
+  console.info(`${next + 1}. Add path '${options.name}/<built_pack>' to addons/packs.json under '${options.category}'.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

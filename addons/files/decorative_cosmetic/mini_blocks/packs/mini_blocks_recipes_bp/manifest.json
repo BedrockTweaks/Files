@@ -1,0 +1,33 @@
+{
+	"format_version": 3,
+	"namespace": "bt_dc_mini_blocks_recipes",
+	"header": {
+		"name": "Mini Blocks Recipes",
+		"description": "Craft decorative wearable Mini Blocks with a stonecutter.",
+		"uuid": "c6892073-5458-4816-8cc8-f9a9c25ec801",
+		"version": "0.1.1",
+		"pack_scope": "world",
+		"min_engine_version": "1.26.50"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "bed781da-1304-4aee-b23e-d688ba1a4ea7",
+			"version": "0.1.1"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	},
+	"dependencies": [
+		{
+			"uuid": "eb3bf8bb-66b1-4826-8535-f633ad780a67",
+			"version": "0.1.1"
+		}
+	]
+}

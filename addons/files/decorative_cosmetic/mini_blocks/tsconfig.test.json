@@ -1,0 +1,10 @@
+{
+	"extends": "./tsconfig.json",
+	"files": [
+		"packs/mini_blocks_bp/scripts/gametest.ts"
+	],
+	"exclude": [
+		"node_modules",
+		"eslint.config.mjs"
+	]
+}

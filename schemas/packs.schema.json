@@ -6,7 +6,7 @@
 	"additionalProperties": false,
 	"properties": {
 		"$schema": { "type": "string" },
-		"section": { "enum": ["resource_packs", "addons", "crafting_tweaks"] },
+		"section": { "enum": ["resource_packs", "crafting_tweaks"] },
 		"version": {
 			"description": "Minimum Minecraft version for the catalog.",
 			"type": "array",

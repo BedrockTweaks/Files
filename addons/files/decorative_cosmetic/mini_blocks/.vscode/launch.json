@@ -1,0 +1,16 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "minecraft-js",
+			"request": "attach",
+			"sourceMapRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/dc_mini_blocks/scripts/",
+			"generatedSourceRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/dc_mini_blocks/scripts/",
+			"localRoot": "${workspaceFolder}/packs/mini_blocks_bp/scripts/",
+			"name": "Debug with Minecraft",
+			"mode": "listen",
+			"port": 19144,
+			"targetModuleUuid": "6b3cc8b7-aaab-4d3a-bdac-158dcaf0b86b"
+		}
+	]
+}

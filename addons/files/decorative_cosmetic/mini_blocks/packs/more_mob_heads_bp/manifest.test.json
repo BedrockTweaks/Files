@@ -1,0 +1,17 @@
+{
+  "extends": "./manifest.json",
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "9b2f536a-2ba5-479b-8ced-b74f2a50a714",
+      "version": "0.1.1"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "45c22c9a-8b60-442b-a015-7955681fcb26",
+      "version": "0.1.1",
+      "entry": "scripts/test.ts"
+    }
+  ]
+}

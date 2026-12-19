@@ -44,6 +44,7 @@ The root `package.json` configures the Yarn 4 workspaces and shared commands. Ea
 | Path | Contents |
 | --- | --- |
 | `addons/files/<category>/<addon>/` | Addon workspaces |
+| `addons/dependencies/` | Ready-to-use shared Minecraft packs, one `.mcpack` file per dependency |
 | `resource_packs/files/` and `crafting_tweaks/files/` | Static pack files |
 | `packs.json` inside each section | The catalog for that section |
 | `tools/` and `out/` | Repository scripts and generated reports |
@@ -127,14 +128,7 @@ Repository tools use two spaces in JS and TS files to match their ESLint config.
 
 ### Addons (Yarn Monorepo Packages)
 
-Addons are managed as Yarn workspace packages. To start working in addons you will need to have the following:
-
-- Node.js 26.13.0+ (<https://nodejs.org/en/>)
-- Yarn 4.10+ (automatically available after `yarn install`)
-- `@bedrock-core/builder` (installed with the workspace dependencies)
-
-It is recommended to use VSCode with the suggested extensions. On opening the project you will be prompted to install them at the bottom
-right of the IDE.
+Use Node.js 26.15.1 or later and Yarn 4.14.1. From the repository root, run `git lfs pull` for textures and icons and `yarn install --immutable` for workspace dependencies, including `@bedrock-core`.
 
 **Creating a new addon:**
 
@@ -143,22 +137,22 @@ Addons are built on the [bedrock-core](https://bedrock-core.drav.dev/) stack. Sc
 1. Run `yarn run create` from the repo root for interactive category, name, author, description, preset and installation prompts. For command-line use, run `yarn run create <category> <addon_name> [--author <name>] [description...] --yes` (example: `yarn run create gameplay_changes my_addon When you die, a grave saves all your drops. --yes`)
 2. It scaffolds `addons/files/<category>/<addon_name>/` with creator `bt` and namespace `bt_<category_initials>_<addon_name>` (example: `bt_gc_graves`), credits you as the author (your git user.name, or `--author`) in `config.json`, the manifests and the bedrock-core addon list (`Bedrock Tweaks, <author>`), adapts the package to the monorepo (`@bedrock-tweaks/<addon_name>`, private, no addon-local yarn files) and registers it in the category workspaces
 3. Run `yarn install` at the root, then build the addon from its directory
-4. Add the pack entry to `addons/packs.json` with id `<addon_name>` under its category (the `bt_<category_initials>_<addon_name>` namespace is only for commands, tags and identifiers inside the addon)
+4. Add `{ "path": "<addon_name>/<built_pack>" }` to the category in `addons/packs.json`. Choose a built folder under `build/` for each selectable option. Keep dependencies in the pack manifests.
 5. Use the latest stable Minecraft module versions and `min_engine_version`; experimental/beta APIs are not accepted
 
 **Development workflow:**
 
-Install the monorepo with `yarn install`. Builder dependencies are managed by Yarn.
+Run these commands from the addon directory.
 
-Then, **open each addon as a standalone VSCode instance** and run commands from that directory:
-
-- **Watch mode** (live recompilation): `yarn run watch` (runs `bc-builder watch config.json default`)
-- **Build once**: `yarn run build` (runs `bc-builder build config.json build`)
+- **Watch mode** (live recompilation): `yarn run watch`
+- **Build once**: `yarn run build`
 - **Lint addon**: `yarn run lint` (runs `eslint .`)
 
 From the root directory, use these commands to manage the entire monorepo:
 
 - **Build all addons**: `yarn build`
+- **Prepare the local API catalog**: `yarn package:addons`
+- **Check an existing build**: `yarn verify:addons`
 - **Lint all addons**: `yarn lint`
 - **Typecheck all addons**: `yarn typecheck`
 - **Test all packages**: `yarn test`
@@ -166,12 +160,24 @@ From the root directory, use these commands to manage the entire monorepo:
 **Before submitting PR:**
 
 - Lint the addon from its directory: `yarn run lint`
-- Bump the addon version in its `package.json` and BP/RP `manifest.json` (individual addon versions come from their manifests)
+- Bump the addon version in its `package.json` and BP/RP `manifest.json` (addons do not set versions in `addons/packs.json` — the version is inferred from the pack itself)
 - Test the addon in-game on at least 1 device
+
+#### Addon packaging
+
+`yarn package:addons` runs each addon's `package` script and verifies the results. Builder writes loose production files into `build/<pack>/` and BDS Runner writes `dist/<pack>/<pack>.brpak`. Keep test outputs under `.cache/`.
+
+Place shared packs directly in `addons/dependencies/` as finished `.mcpack` files. Each archive needs a root `manifest.json`. For example, `bedrock_core_ui_rp.mcpack` supplies the shared UI textures. The API matches the UUID and version in that manifest against the dependencies declared by other packs. Use the archive filename without the extension as a unique folder name. The API includes the contents once under that folder when a selection requires the pack. Shared packs have no entry in `addons/packs.json`.
+
+The root command shares the BDS cache in `.bds/` unless `BC_BDS_HOME` selects another location. The BRPAK optimizer uses stable Bedrock Dedicated Server 1.26.70.3. Use a client that supports BRPAK for import tests.
+
+Run `yarn package:addons --stage <new-directory>` to prepare a deployment. The parent directory must exist. The verifier checks the catalog, BRPAK manifests and UUID/version dependencies before copying only the catalog, loose manifests, icons and archives.
+
+The deploy workflow builds and syncs addons when `FILES_BUILD_ADDONS` is `true`. Resource packs and crafting tweaks sync independently.
 
 #### GameTests
 
-The repository pins the shared Bedrock Dedicated Server build in `bds-runner.json`. The server cache, worlds, and logs live under `.bds/`.
+The nearest `bds-runner.json` pins the Bedrock Dedicated Server build. The server cache, worlds, and logs live under `.bds/`.
 
 Run these commands from the repository root to inspect or cache the server and run an addon's GameTests.
 
@@ -199,7 +205,7 @@ Run these commands from the repository root after `yarn install`.
 | Command | Purpose |
 | --- | --- |
 | `yarn run create` | Scaffold an addon and register its workspaces. See [addon setup](#addons-yarn-monorepo-packages). |
-| `yarn coverage` | Refresh the README badges and write `out/coverage.json` with Vanilla Tweaks matches, missing packs, and Bedrock-only packs. |
+| `yarn coverage` | Read built addon names, refresh the README badges and write `out/coverage.json` with Vanilla Tweaks matches, missing packs, and Bedrock-only packs. Run `yarn package:addons` first. |
 | `yarn incompatibilities` | Report overlapping resource pack PNGs and write `out/incompatibilities.json`. |
 | `yarn lint:tools`, `yarn typecheck:tools`, `yarn test:tools` | Lint, typecheck, and test the tools. |
 
@@ -273,8 +279,12 @@ Must be one of the following:
 
 ##### Scope tag
 
-The scope will always be (files). It indicates this is a commit to
-the [Bedrock Tweaks Files](https://github.com/Bedrock-Tweaks/Bedrock-Tweaks-Files) repository.
+Prefer the scope that matches the affected section.
+
+- `rp` for resource packs
+- `addons` for addons
+- `ct` for crafting tweaks
+- `files` for shared tooling, repository-wide changes or changes across sections
 
 ##### Title tag
 
@@ -297,7 +307,7 @@ feat/bedrock_edition_title
 ```
 
 ```md
-feat(files): Bedrock Edition Title
+feat(rp): Bedrock Edition Title
 
 Add a Bedrock Edition Logo to the Minecraft Title.
 ```
@@ -307,7 +317,7 @@ update/alternate_bedrock
 ```
 
 ```md
-update(files): Alternate Bedrock
+update(rp): Alternate Bedrock
 
 Updated pack to 1.21.0
 ```
@@ -317,7 +327,7 @@ update/terrain
 ```
 
 ```md
-update(files): Terrain
+update(rp): Terrain
 
 Updated all terrain packs to 1.21.0
 ```
@@ -327,9 +337,29 @@ fix/clearer_water
 ```
 
 ```md
-fix(files): Clearer water
+fix(rp): Clearer water
 
 Fixed pack making end sky bright
+```
+
+```md
+update/mini_blocks
+```
+
+```md
+update(addons): Mini Blocks
+
+Refresh the Mini Blocks catalog and stonecutter recipes.
+```
+
+```md
+feat/unpackable_magma
+```
+
+```md
+feat(ct): Unpackable Magma
+
+Allow magma blocks to be crafted back into magma creams.
 ```
 
 ```md
@@ -346,9 +376,13 @@ updated pull_request_template.md
 
 ## packs.json
 
-The three section catalogs use the [local JSON schema](schemas/packs.schema.json) for editor validation. The API validates them against the [shared Zod schemas](https://github.com/BedrockTweaks/codebase/blob/main/packages/types/src/schemas.ts).
+Resource packs and crafting tweaks use the [pack schema](schemas/packs.schema.json). Addons use the [addon schema](schemas/addons.schema.json).
 
-Omit `combinations` and `deepMergeFiles` when they are unused. Addon dependencies come from their pack manifests.
+An addon entry under `decorative_cosmetic` with `"path": "mini_blocks/mini_blocks_recipes_bp"` points to `addons/files/decorative_cosmetic/mini_blocks/build/mini_blocks_recipes_bp/manifest.json`. Its header supplies the default name, description, version and minimum engine version. Use literal text for selectable packs. The API follows UUID/version dependencies and ignores script module dependencies.
+
+Set an optional `name` to change the catalog title. For example, `{ "path": "mini_blocks/mini_blocks_recipes_bp", "name": "Mini Blocks" }` lists Mini Blocks and includes the stonecutter recipes in the download.
+
+Use the full `category/project/pack` path in incompatibilities and combinations. When the player selects both trader packs, the download replaces them with `decorative_cosmetic/mini_blocks/combined_trades_bp` and follows that pack's dependencies.
 
 ```ts
 export interface PacksJSON {
@@ -360,7 +394,17 @@ export interface PacksJSON {
   deepMergeFiles?: string[]; // Paths inside the pack, such as /textures/terrain_texture.json
 }
 
-export type Section = 'resource_packs' | 'addons' | 'crafting_tweaks';
+export type Section = 'resource_packs' | 'crafting_tweaks';
+
+export interface AddonsJSON {
+  section: 'addons';
+  categories: (Omit<Category, 'packs'> & { packs: AddonEntry[] })[];
+  combinations?: Combination[];
+}
+
+export type AddonEntry = Pick<Pack, 'message' | 'priority' | 'disabled' | 'incompatibilities'> & {
+  path: string;
+};
 
 export interface Category {
   id: string;

@@ -1,0 +1,352 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "texture_width": 64,
+        "texture_height": 64,
+        "identifier": "geometry.horse_head"
+      },
+      "item_display_transforms": {
+        "thirdperson_righthand": {
+          "rotation": [
+            45,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_righthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_lefthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ground": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "gui": {
+          "rotation": [
+            30,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ],
+          "fit_to_frame": false
+        },
+        "head": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            8,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.9,
+            1.9
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            4,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "bones": [
+        {
+          "name": "head_root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "EarL",
+          "parent": "Head",
+          "pivot": [
+            0,
+            -5.526279441628827,
+            6.3169872981077795
+          ],
+          "rotation": [
+            0,
+            0,
+            5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -0.5,
+                9.473720558371173,
+                9.30698729810778
+              ],
+              "size": [
+                2,
+                3,
+                1
+              ],
+              "uv": [
+                19,
+                16
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "EarR",
+          "parent": "Head",
+          "pivot": [
+            0,
+            -5.526279441628827,
+            6.3169872981077795
+          ],
+          "rotation": [
+            0,
+            0,
+            -5
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -1.5,
+                9.473720558371173,
+                9.30698729810778
+              ],
+              "size": [
+                2,
+                3,
+                1
+              ],
+              "uv": [
+                19,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Head",
+          "parent": "Neck",
+          "pivot": [
+            0,
+            5.473720558371173,
+            3.3169872981077795
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -3,
+                5.473720558371173,
+                3.3169872981077795
+              ],
+              "size": [
+                6,
+                5,
+                7
+              ],
+              "uv": [
+                0,
+                13
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Muzzle",
+          "parent": "Head",
+          "pivot": [
+            0,
+            5.473720558371173,
+            3.3169872981077795
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -2,
+                5.473720558371173,
+                -1.6830127018922205
+              ],
+              "size": [
+                4,
+                5,
+                5
+              ],
+              "uv": [
+                0,
+                25
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Neck",
+          "pivot": [
+            0,
+            -5.526279441628827,
+            6.3169872981077795
+          ],
+          "rotation": [
+            30,
+            0,
+            0
+          ],
+          "parent": "head_root"
+        }
+      ]
+    }
+  ]
+}

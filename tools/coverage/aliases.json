@@ -9,6 +9,10 @@
 		"DirtPanoramaOverlay": "retro/dirt_background",
 		"SGAToEnglish": "fun/english_enchanting_table_translation"
 	},
+	"addons": {
+		"mini blocks": "decorative_cosmetic/mini_blocks/mini_blocks_recipes_bp",
+		"wandering trades hermit edition": "decorative_cosmetic/mini_blocks/hermit_trades_bp"
+	},
 	"crafting_tweaks": {
 		"blackstone cobblestone": "quality_of_life/alternate_cobblestone",
 		"craftable notch apples": "craftables/craftable_enchanted_golden_apple"

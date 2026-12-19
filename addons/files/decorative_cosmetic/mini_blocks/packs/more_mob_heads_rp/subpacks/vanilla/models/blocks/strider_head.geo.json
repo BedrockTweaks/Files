@@ -1,0 +1,471 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "texture_width": 64,
+        "texture_height": 128,
+        "identifier": "geometry.strider_head"
+      },
+      "item_display_transforms": {
+        "thirdperson_righthand": {
+          "rotation": [
+            45,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_righthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_lefthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ground": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "gui": {
+          "rotation": [
+            30,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ],
+          "fit_to_frame": false
+        },
+        "head": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            8,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.9,
+            1.9
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            4,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "bones": [
+        {
+          "name": "head_root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "body",
+          "pivot": [
+            0,
+            8.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -8,
+                6.276311449430899,
+                -8
+              ],
+              "size": [
+                16,
+                14,
+                16
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            }
+          ],
+          "parent": "head_root"
+        },
+        {
+          "name": "bristle0",
+          "parent": "body",
+          "pivot": [
+            -8,
+            11.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -20,
+                11.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                -8,
+                11.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -70
+              ],
+              "uv": [
+                16,
+                65
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "bristle1",
+          "parent": "body",
+          "pivot": [
+            -8,
+            16.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -20,
+                16.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                -8,
+                16.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -65
+              ],
+              "uv": [
+                16,
+                49
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "bristle2",
+          "parent": "body",
+          "pivot": [
+            -8,
+            20.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -20,
+                20.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                -8,
+                20.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                -50
+              ],
+              "uv": [
+                16,
+                33
+              ],
+              "mirror": true
+            }
+          ]
+        },
+        {
+          "name": "bristle3",
+          "parent": "body",
+          "pivot": [
+            8,
+            20.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                20.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                8,
+                20.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                50
+              ],
+              "uv": [
+                16,
+                33
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bristle4",
+          "parent": "body",
+          "pivot": [
+            8,
+            16.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                16.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                8,
+                16.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                65
+              ],
+              "uv": [
+                16,
+                49
+              ]
+            }
+          ]
+        },
+        {
+          "name": "bristle5",
+          "parent": "body",
+          "pivot": [
+            8,
+            11.2763114494309,
+            0
+          ],
+          "cubes": [
+            {
+              "origin": [
+                8,
+                11.2763114494309,
+                -8
+              ],
+              "size": [
+                12,
+                0,
+                16
+              ],
+              "pivot": [
+                8,
+                11.2763114494309,
+                0
+              ],
+              "rotation": [
+                0,
+                0,
+                70
+              ],
+              "uv": [
+                16,
+                65
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
