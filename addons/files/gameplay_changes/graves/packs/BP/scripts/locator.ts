@@ -100,7 +100,7 @@ const drop = (bar: LocatorBar, entry: Tracked): void => {
 
 /** Which graves this player should currently see marked. */
 const wanted = (player: Player): GraveRecord[] => {
-  if (!config.server.access.allowLocating.get()) {
+  if (!config.world.access.allowLocating.get()) {
     return [];
   }
 
@@ -275,7 +275,7 @@ export function initLocator(): void {
   });
 
   // The server-wide switch moves every bar at once.
-  config.server.access.allowLocating.subscribe(() => {
+  config.world.access.allowLocating.subscribe(() => {
     system.run(syncAll);
   });
 }

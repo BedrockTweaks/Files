@@ -5,17 +5,6 @@ __metadata:
   version: 9
   cacheKey: 10c0
 
-"@apidevtools/json-schema-ref-parser@npm:^11.5.5":
-  version: 11.9.3
-  resolution: "@apidevtools/json-schema-ref-parser@npm:11.9.3"
-  dependencies:
-    "@jsdevtools/ono": "npm:^7.1.3"
-    "@types/json-schema": "npm:^7.0.15"
-    js-yaml: "npm:^4.1.0"
-  checksum: 10c0/5745813b3d964279f387677b7a903ba6634cdeaf879ff3a331a694392cbc923763f398506df190be114f2574b8b570baab3e367c2194bb35f50147ff6cf27d7a
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/bds-runner@npm:1.0.1":
   version: 1.0.1
   resolution: "@bedrock-core/bds-runner@npm:1.0.1"
@@ -35,132 +24,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-bundler@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-bundler@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-manifest": "npm:0.2.0"
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    esbuild: "npm:0.25.12"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/61814f7b859c5691a6fba0f1b43e7c82e155863c2ceb5ca06589329dc01e2eb7c8915a2f46f1995ecbdeac0ab575f38208901d3a8cea23ea5d57284d8e3ea676
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-generator@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-generator@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-bundler": "npm:0.2.0"
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    json-schema-to-typescript: "npm:15.0.4"
-    prettier: "npm:^3.2.5"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/bd6340acabaaf4f49dcc8c19ffc60b61f99507075e7844ad81eb1f3388fa6247cb4c6a583a8173f5f0832eed9ca198d543ea7a2a563e5bb11ac7d890d275e13f
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/builder-generator@npm:1.0.0-beta.1":
   version: 1.0.0-beta.1
   resolution: "@bedrock-core/builder-generator@npm:1.0.0-beta.1"
   peerDependencies:
     "@bedrock-core/builder": ^1.0.0-beta.1
   checksum: 10c0/f5ecd535a8db094d963ee9317adfa0ce4ef61a8473b77af1db8b3b00f0aaacfb89717bcbb7d61bf9600df2d147b36eef4c819b692f1d3db741eff352727a29c5
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-guides@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-guides@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    "@types/mdast": "npm:^4.0.4"
-    mdast-util-definitions: "npm:^6.0.0"
-    mdast-util-to-string: "npm:^4.0.0"
-    picomatch: "npm:^4.0.2"
-    remark-directive: "npm:^4.0.0"
-    remark-frontmatter: "npm:^5.0.0"
-    remark-gfm: "npm:^4.0.1"
-    remark-mdx: "npm:^3.1.0"
-    remark-parse: "npm:^11.0.0"
-    unified: "npm:^11.0.5"
-    yaml: "npm:^2.8.0"
-  checksum: 10c0/455d1edcd165569d847af28b21708af4965dc190f5dd9f55ae5284f1c10f563a5ac88c462ab4892344b3f3729060c21851cf7357790df126f2a0dc9f787f2cb0
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-i18n@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-i18n@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-bundler": "npm:0.2.0"
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/2e7e1eaf141bf0de33f59703eebd6c021a0119253d1cdfb1893a7743c970df3ad417a089c1ce8c6a3dea4fea3a49b7f9d50e6476c0161137652689ff9093d306
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-manifest@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-manifest@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-  checksum: 10c0/10623a402c453a8d788ce953f27be0a03b1742f7b8f057876c7e2546a061dda5486ed81b495cd587368744c168a304e0ab4f23afcbbb6aec8eb7ec237aecf00d
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-plugin@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-plugin@npm:0.2.0"
-  dependencies:
-    esbuild: "npm:0.25.12"
-  checksum: 10c0/86bb6f8bb84fbe8501f1d739bf063484a48fe20904180209a61e84359949dcbe74fc1e846673188b242c797488738864e5dfe7f54e203acb01c067a963b50e2f
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-ui@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/builder-ui@npm:0.3.0"
-  dependencies:
-    "@bedrock-core/builder-bundler": "npm:0.2.0"
-    "@bedrock-core/builder-manifest": "npm:0.2.0"
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    esbuild: "npm:0.25.12"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  checksum: 10c0/97ab0bd4598cbb8406e7e4827e73019356e7024cfeea535ed2da4872aaad5d19235e6d75c249dc0ebbedf7807cecfcc53ecf577b0687197324f883bf73343abe
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder-validation@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder-validation@npm:0.2.0"
-  dependencies:
-    "@minecraft/bedrock-schemas": "npm:1.26.50"
-    ajv: "npm:8.17.1"
-    jsonc-parser: "npm:3.3.1"
-    picomatch: "npm:^4.0.2"
-  checksum: 10c0/defe3bb9c225702b28de4afbb94cd48242944c837692e7fa58fd4d93bcb19328fcfba1d6e784f54c8e867e3d78a9fd61dfb4463eebd2e9cf98c21ce164c222a5
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/builder@npm:0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/builder@npm:0.2.0"
-  dependencies:
-    "@bedrock-core/builder-bundler": "npm:0.2.0"
-    "@bedrock-core/builder-generator": "npm:0.2.0"
-    "@bedrock-core/builder-guides": "npm:0.2.0"
-    "@bedrock-core/builder-i18n": "npm:0.2.0"
-    "@bedrock-core/builder-manifest": "npm:0.2.0"
-    "@bedrock-core/builder-plugin": "npm:0.2.0"
-    "@bedrock-core/builder-ui": "npm:0.3.0"
-    "@bedrock-core/builder-validation": "npm:0.2.0"
-    "@types/node": "npm:25.9.9"
-    ajv: "npm:8.17.1"
-    typescript-native: "npm:typescript@7.1.0-beta"
-  bin:
-    bc-builder: dist/bin/builder.js
-  checksum: 10c0/f752d55c7e9d12b7cd98f2639e31d95b4aa3c00a0776f679a06d35de56a855eb13d66f8d8824ac4623db02e72af03a219925079498d0fa22b8459dc2275874e6
   languageName: node
   linkType: hard
 
@@ -175,40 +44,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/catalog@npm:0.3.1":
-  version: 0.3.1
-  resolution: "@bedrock-core/catalog@npm:0.3.1"
+"@bedrock-core/builder@npm:1.0.0-beta.2":
+  version: 1.0.0-beta.2
+  resolution: "@bedrock-core/builder@npm:1.0.0-beta.2"
   dependencies:
-    "@bedrock-core/guides": "npm:0.4.1"
-  peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@bedrock-core/navigation": ^0.14.0
-    "@bedrock-core/observable": ^1.1.0
-    "@bedrock-core/ore-styled": ^0.11.3
-    "@bedrock-core/server-runtime": ^0.3.0
-    "@bedrock-core/ui": ^0.15.0
-    "@bedrock-core/ui-runtime": ^0.15.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  peerDependenciesMeta:
-    "@bedrock-core/i18n":
-      optional: true
-    "@bedrock-core/navigation":
-      optional: true
-    "@bedrock-core/ore-styled":
-      optional: true
-    "@bedrock-core/server-runtime":
-      optional: true
-    "@bedrock-core/ui":
-      optional: true
-    "@bedrock-core/ui-runtime":
-      optional: true
-  checksum: 10c0/1341de8a3d4711266aab769c1a32faa152218572de83a5ec768a68ba640fab30f17d91cda81b7333ec9bb835bd66624ce954d6281f252795d0b0d76bf089c1cc
+    rolldown: "npm:1.4.0"
+  bin:
+    bc-builder: dist/src/cli.js
+  checksum: 10c0/243ed85f7108514a87939a9245a4b671b4aecc5c85fe34031fdd7e1197fdae9c86ca508c34bdabdd43ae05ed0d8f56d53bcb5cd36945b73003cbcfda597ccdb8
   languageName: node
   linkType: hard
 
-"@bedrock-core/cli@npm:0.13.1":
-  version: 0.13.1
-  resolution: "@bedrock-core/cli@npm:0.13.1"
+"@bedrock-core/cli@npm:0.13.2":
+  version: 0.13.2
+  resolution: "@bedrock-core/cli@npm:0.13.2"
   dependencies:
     chalk: "npm:^5.6.2"
     commander: "npm:^14.0.3"
@@ -218,25 +67,30 @@ __metadata:
     validate-npm-package-name: "npm:^7.0.2"
   bin:
     cli: dist/index.js
-  checksum: 10c0/db192073044f8878f0c66576b6b3790749a98cbbd6e9306479dcbbfc571af5b5bbb45409c0c1472ab1918e3745766faf086e9d48dcaf0bad3536497617765f42
+  checksum: 10c0/c2020fd33c0ce5973a390e49cf6904101bd6e67dafb3cec6859aa1c7fd4d2e090ad0e38bbbd0873faf7c7090033e50875952f7cf98da173d23bb7063cdd8a7c0
   languageName: node
   linkType: hard
 
-"@bedrock-core/config@npm:0.5.1":
-  version: 0.5.1
-  resolution: "@bedrock-core/config@npm:0.5.1"
+"@bedrock-core/config@npm:0.6.2":
+  version: 0.6.2
+  resolution: "@bedrock-core/config@npm:0.6.2"
   dependencies:
-    "@bedrock-core/db": "npm:^0.2.0"
+    "@bedrock-core/db": "npm:^0.3.0"
+    typescript: "npm:^6.0.3"
   peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@bedrock-core/navigation": ^0.14.0
+    "@bedrock-core/builder": ^1.0.0-beta.2
+    "@bedrock-core/i18n": ^0.3.0 || ^0.4.0
+    "@bedrock-core/navigation": ^0.14.0 || ^0.15.0 || ^0.16.0
     "@bedrock-core/observable": ^1.1.0
-    "@bedrock-core/ore-styled": ^0.11.3
-    "@bedrock-core/server-runtime": ^0.3.0
-    "@bedrock-core/ui": ^0.15.0
-    "@bedrock-core/ui-runtime": ^0.15.0
+    "@bedrock-core/ore-styled": ^0.11.3 || ^0.12.0 || ^0.13.0
+    "@bedrock-core/server-runtime": ^0.3.0 || ^0.4.0 || ^0.5.0
+    "@bedrock-core/ui": ^0.15.0 || ^0.16.0 || ^0.17.0
+    "@bedrock-core/ui-runtime": ^0.15.0 || ^0.16.0 || ^0.17.0
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
   peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
     "@bedrock-core/i18n":
       optional: true
     "@bedrock-core/navigation":
@@ -251,18 +105,19 @@ __metadata:
       optional: true
     "@bedrock-core/ui-runtime":
       optional: true
-  checksum: 10c0/a2797d2dcc4db9e604b907c46e5463ef034f80e607f9c60f490eba6c6864c8bb955ba3dd29e0cb2a259460e95b5ef6e46664195aacd4b471b41dbc4a56b93a5c
+  checksum: 10c0/274453046e5f647c5cdf690bd03aa7b8475044db92ffc6bc4a2d4c529643658222da536893e2732286f90c524a4af7834e745f94d4626611f566075544596084
   languageName: node
   linkType: hard
 
-"@bedrock-core/db@npm:0.2.0, @bedrock-core/db@npm:^0.2.0":
-  version: 0.2.0
-  resolution: "@bedrock-core/db@npm:0.2.0"
+"@bedrock-core/db@npm:0.3.0, @bedrock-core/db@npm:^0.3.0":
+  version: 0.3.0
+  resolution: "@bedrock-core/db@npm:0.3.0"
   dependencies:
     "@bedrock-core/observable": "npm:^1.1.0"
   peerDependencies:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  checksum: 10c0/7b2358c0c8b90605fd3b3e2f56b97db6533f5997256c1b224c822b88087a5a55c0106d2b7113cdb9f44ad57aae42248bd3abc853dd8003e24223e8afec85fdee
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  checksum: 10c0/1f28244db7b4933115dd1b1aed09ac36eb7ba9d2d85149bb7ada1f01daace12adfcaa9941da2f3588bb13b71610e7507697799ebbc2c9d77a335ef9e348e5f0b
   languageName: node
   linkType: hard
 
@@ -270,34 +125,6 @@ __metadata:
   version: 1.0.3
   resolution: "@bedrock-core/flexbox@npm:1.0.3"
   checksum: 10c0/eae326487be00a975bfa6e987758245489bffcdc61ed39aa2b226ca7ff60197577144067cf5752483f793db158f22c2933a80ddf5cddb8f8c5874d0f9dca9a5d
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/guides@npm:0.4.1":
-  version: 0.4.1
-  resolution: "@bedrock-core/guides@npm:0.4.1"
-  peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@bedrock-core/navigation": ^0.14.0
-    "@bedrock-core/ore-styled": ^0.11.3
-    "@bedrock-core/server-runtime": ^0.3.0
-    "@bedrock-core/ui": ^0.15.0
-    "@bedrock-core/ui-runtime": ^0.15.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  peerDependenciesMeta:
-    "@bedrock-core/i18n":
-      optional: true
-    "@bedrock-core/navigation":
-      optional: true
-    "@bedrock-core/ore-styled":
-      optional: true
-    "@bedrock-core/server-runtime":
-      optional: true
-    "@bedrock-core/ui":
-      optional: true
-    "@bedrock-core/ui-runtime":
-      optional: true
-  checksum: 10c0/5930b7cff79a364ef931b909debd205634abf4bbfd8c0dc725ea4a1f56b567bf9301c2bb8d5ec1dbc064361d8b9bb80ec4b77e49778f566f450b4190bdde4c5b
   languageName: node
   linkType: hard
 
@@ -347,15 +174,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/i18n@npm:0.3.0, @bedrock-core/i18n@npm:^0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/i18n@npm:0.3.0"
-  peerDependencies:
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  checksum: 10c0/c026ab308bec5452234ad2feecadad18b9ee6d9b7896e87a7e837f8245266888574a4e60cd092f6d23230a57e46caf613862424f77c2bc05bd8070b13539a122
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/i18n@npm:0.4.0, @bedrock-core/i18n@npm:^0.4.0":
   version: 0.4.0
   resolution: "@bedrock-core/i18n@npm:0.4.0"
@@ -367,26 +185,6 @@ __metadata:
     "@bedrock-core/builder":
       optional: true
   checksum: 10c0/29f0d60a1791a8b7fdb34c94f2713a958b7887e512424c429f322e5e43279b2876da89a9aa612af726c9fb904f4c4ffd08e0eed8b3b452ea79ee848f39fdb725
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/navigation@npm:0.14.0":
-  version: 0.14.0
-  resolution: "@bedrock-core/navigation@npm:0.14.0"
-  dependencies:
-    "@bedrock-core/observable": "npm:^1.1.0"
-    "@bedrock-core/ui-runtime": "npm:0.15.0"
-  peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@bedrock-core/server-runtime": ^0.3.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-    "@minecraft/server-ui": "*"
-  peerDependenciesMeta:
-    "@bedrock-core/i18n":
-      optional: true
-    "@bedrock-core/server-runtime":
-      optional: true
-  checksum: 10c0/58788d6c536aaffdf4b9117c2931d3d1997f3ad01ab0b7605fd546aab572d25034cb9b3fef41157c3abf489a62c070fd84b9be384f5587823408ac56e3d3a920
   languageName: node
   linkType: hard
 
@@ -411,6 +209,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@bedrock-core/navigation@npm:0.16.1":
+  version: 0.16.1
+  resolution: "@bedrock-core/navigation@npm:0.16.1"
+  dependencies:
+    "@bedrock-core/observable": "npm:^1.1.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.1"
+  peerDependencies:
+    "@bedrock-core/i18n": ^0.3.0 || ^0.4.0
+    "@bedrock-core/server-runtime": ^0.3.0 || ^0.4.0 || ^0.5.0
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  peerDependenciesMeta:
+    "@bedrock-core/i18n":
+      optional: true
+    "@bedrock-core/server-runtime":
+      optional: true
+  checksum: 10c0/349d043eb7e947300ef835c3dcc9588f2c7ab6bbde4e329175f71b71663427392db60a9186300811d3dbd8c3c522c01400bba3b9ef99a14c78867d6f3815b611
+  languageName: node
+  linkType: hard
+
 "@bedrock-core/observable@npm:1.1.0, @bedrock-core/observable@npm:^1.1.0":
   version: 1.1.0
   resolution: "@bedrock-core/observable@npm:1.1.0"
@@ -423,17 +242,6 @@ __metadata:
     "@minecraft/server-ui":
       optional: true
   checksum: 10c0/d848686b371282c48c77bfece18471a7f195e454e7982d22e261eff6d3870f1651e3f9e51fe76147489e7b6c880026cce6d723090f8cf440eaa499a6651be831
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/ore-styled@npm:0.11.3":
-  version: 0.11.3
-  resolution: "@bedrock-core/ore-styled@npm:0.11.3"
-  peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@bedrock-core/navigation": ^0.14.0
-    "@bedrock-core/ui-runtime": ^0.15.0
-  checksum: 10c0/f58c84585b7af9ccfaa3e389337d54f293bd47866500540d8fc1160c141311b66edb436466f552ebacd31a0f193528ce2566126c14e30e765548d39fcaafe71f
   languageName: node
   linkType: hard
 
@@ -461,19 +269,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/server-runtime@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/server-runtime@npm:0.3.0"
-  dependencies:
-    "@bedrock-core/i18n": "npm:^0.3.0"
-    "@bedrock-core/observable": "npm:^1.1.0"
-    "@bedrock-core/sync": "npm:^2.0.0"
-  peerDependencies:
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  checksum: 10c0/58777c6a3bcb2b62e7f545fa76ab4c3751b5051810dd787e7ec4309365436791e6ba46985741754dce1748a3d73e88d93a67d2e7397050a01ce9ec0ec7cb1470
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/server-runtime@npm:0.5.0":
   version: 0.5.0
   resolution: "@bedrock-core/server-runtime@npm:0.5.0"
@@ -485,17 +280,6 @@ __metadata:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
     "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
   checksum: 10c0/ca50015ab54c52f6d19fe4c3339df40ace1e6a9c130d44ab02547e0fd265a3780a7d14f64a5152624ca39c771c57e3757962a55ac4c57b6f21d492c6721a7aff
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/server@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/server@npm:0.3.0"
-  dependencies:
-    "@bedrock-core/server-runtime": "npm:0.3.0"
-  peerDependencies:
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  checksum: 10c0/f14f5fdc2ba7e5b7e093b17376487c11455de8005b5effbd3bbf8871866d2dcd19d12312f9196277e734f7bdb10bb8bae9dcf11365b732fc4f3ac5152dd2e821
   languageName: node
   linkType: hard
 
@@ -516,17 +300,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/sync@npm:^2.0.0":
-  version: 2.0.0
-  resolution: "@bedrock-core/sync@npm:2.0.0"
-  dependencies:
-    "@bedrock-core/observable": "npm:^1.1.0"
-  peerDependencies:
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-  checksum: 10c0/1d959e4fc63abfe4653d136fc301e13cee20f32eaa1ae6accd32ff402b4ffe19d50329a4895fae10a355813ce769e7af5d26a3d17bb21b2713f474606c70846f
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/sync@npm:^2.1.1":
   version: 2.1.1
   resolution: "@bedrock-core/sync@npm:2.1.1"
@@ -536,23 +309,6 @@ __metadata:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
     "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
   checksum: 10c0/d0b07808facc2bace0c5e015a24cab2a048bc2e5ee7e566229ab14659958404591234bb5be0bbed0e5b6a665d09f4fca05cf0e788d7e547b4a29435de34cc5c4
-  languageName: node
-  linkType: hard
-
-"@bedrock-core/ui-compiler@npm:0.3.2":
-  version: 0.3.2
-  resolution: "@bedrock-core/ui-compiler@npm:0.3.2"
-  dependencies:
-    "@bedrock-core/flexbox": "npm:1.0.3"
-    "@bedrock-core/ui-runtime": "npm:0.15.0"
-  peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
-    "@minecraft/server-ui": "*"
-  peerDependenciesMeta:
-    "@bedrock-core/i18n":
-      optional: true
-  checksum: 10c0/70200698dd48d808a2a95e6d48b0d1ae20cde54cffabf328858b655bcb80c2edbfa0ee8bf52697d6a453d6256f85151102cf627d585b29ca540681198c798d71
   languageName: node
   linkType: hard
 
@@ -573,23 +329,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ui-runtime@npm:0.15.0":
-  version: 0.15.0
-  resolution: "@bedrock-core/ui-runtime@npm:0.15.0"
+"@bedrock-core/ui-compiler@npm:0.5.1":
+  version: 0.5.1
+  resolution: "@bedrock-core/ui-compiler@npm:0.5.1"
   dependencies:
     "@bedrock-core/flexbox": "npm:1.0.3"
-    "@bedrock-core/observable": "npm:^1.1.0"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.1"
+    typescript-native: "npm:typescript@7.1.0-beta"
   peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@bedrock-core/builder": ^1.0.0-beta.2
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
     "@minecraft/server-ui": "*"
-    vitest: ^4.1.5
-  peerDependenciesMeta:
-    "@bedrock-core/i18n":
-      optional: true
-    vitest:
-      optional: true
-  checksum: 10c0/9e68e24223c2629be3eee74764b152ec20744c424f415a4298d4a9c82dcc4750dcf3502b0e94cbc7bcf5e4a6eb6da794147cc2cb17790539a874c3abc05db7ed
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  checksum: 10c0/57fbe3f01393e8f5f4030817739f4635350e6f2113e8e5807ba6576e8d3f2bafaee57b5a262fbff17bca8177010e34757800df2791045443745c7a6abe24ffae
   languageName: node
   linkType: hard
 
@@ -612,29 +365,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ui@npm:0.15.0":
-  version: 0.15.0
-  resolution: "@bedrock-core/ui@npm:0.15.0"
+"@bedrock-core/ui-runtime@npm:0.17.1":
+  version: 0.17.1
+  resolution: "@bedrock-core/ui-runtime@npm:0.17.1"
   dependencies:
     "@bedrock-core/flexbox": "npm:1.0.3"
-    "@bedrock-core/navigation": "npm:0.14.0"
-    "@bedrock-core/ore-styled": "npm:0.11.3"
-    "@bedrock-core/ui-compiler": "npm:0.3.2"
-    "@bedrock-core/ui-runtime": "npm:0.15.0"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/observable": "npm:^1.1.0"
   peerDependencies:
-    "@bedrock-core/i18n": ^0.3.0
-    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
     "@minecraft/server-ui": "*"
-    eslint: ^10.3.0
-    eslint-plugin-react-hooks: 7.1.1
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+    vitest: ^4.1.5
   peerDependenciesMeta:
-    "@bedrock-core/i18n":
+    vitest:
       optional: true
-    eslint:
-      optional: true
-    eslint-plugin-react-hooks:
-      optional: true
-  checksum: 10c0/95717b7186becbcc789007008c3415ebc9e676b1eb393c957b3d128c027b65bd3f7776415d0cb8f3cd156884b721451d92cbe78b260167670f4ce2878377c710
+  checksum: 10c0/1d175edf26db8179e76be07afe2388c9dacd063bb77942db63c35d1c7f80f8fb1eb4598bc6f222f490ae133aac111eacf5c7ab442ebe92ce88cf4e76cbc90d1f
   languageName: node
   linkType: hard
 
@@ -666,20 +412,53 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@bedrock-core/ui@npm:0.17.1":
+  version: 0.17.1
+  resolution: "@bedrock-core/ui@npm:0.17.1"
+  dependencies:
+    "@bedrock-core/flexbox": "npm:1.0.3"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/navigation": "npm:0.16.1"
+    "@bedrock-core/ore-styled": "npm:0.13.0"
+    "@bedrock-core/ui-compiler": "npm:0.5.1"
+    "@bedrock-core/ui-runtime": "npm:0.17.1"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.2
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+    eslint: ^10.3.0
+    eslint-plugin-react-hooks: 7.1.1
+  peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
+    eslint:
+      optional: true
+    eslint-plugin-react-hooks:
+      optional: true
+  checksum: 10c0/d7f2607e28313df84b8dde411327b1c08e18371412bb635a4a8f7146924a4ea3417ba012756d60669674bc183b57e496d6b65d1d809bb783df75227213b6c040
+  languageName: node
+  linkType: hard
+
 "@bedrock-tweaks/graves@workspace:addons/files/gameplay_changes/graves":
   version: 0.0.0-use.local
   resolution: "@bedrock-tweaks/graves@workspace:addons/files/gameplay_changes/graves"
   dependencies:
-    "@bedrock-core/builder": "npm:0.2.0"
-    "@bedrock-core/catalog": "npm:0.3.1"
-    "@bedrock-core/config": "npm:0.5.1"
-    "@bedrock-core/db": "npm:0.2.0"
-    "@bedrock-core/guides": "npm:0.4.1"
-    "@bedrock-core/i18n": "npm:0.3.0"
+    "@bedrock-core/bedrock-types": "npm:26.50.5"
+    "@bedrock-core/builder": "npm:1.0.0-beta.2"
+    "@bedrock-core/builder-generator": "npm:1.0.0-beta.1"
+    "@bedrock-core/config": "npm:0.6.2"
+    "@bedrock-core/db": "npm:0.3.0"
+    "@bedrock-core/guides": "npm:0.5.0"
+    "@bedrock-core/i18n": "npm:0.4.0"
+    "@bedrock-core/navigation": "npm:0.16.1"
     "@bedrock-core/observable": "npm:1.1.0"
-    "@bedrock-core/server": "npm:0.3.0"
-    "@bedrock-core/server-runtime": "npm:0.3.0"
-    "@bedrock-core/ui": "npm:0.15.0"
+    "@bedrock-core/ore-styled": "npm:0.13.0"
+    "@bedrock-core/server": "npm:0.5.0"
+    "@bedrock-core/server-runtime": "npm:0.5.0"
+    "@bedrock-core/ui": "npm:0.17.1"
+    "@bedrock-core/ui-compiler": "npm:0.5.1"
+    "@bedrock-core/ui-runtime": "npm:0.17.1"
     "@eslint/js": "npm:^10.0.1"
     "@eslint/json": "npm:^2.0.0"
     "@minecraft/common": "npm:1.3.0"
@@ -688,6 +467,7 @@ __metadata:
     "@minecraft/server-ui": "npm:2.2.0"
     "@minecraft/vanilla-data": "npm:1.26.50"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
+    "@types/picomatch": "npm:^4.0.2"
     eslint: "npm:^10.4.1"
     eslint-plugin-minecraft-linting: "npm:^2.0.12"
     typescript: "npm:^6.0.3"
@@ -728,188 +508,6 @@ __metadata:
     typescript-eslint: "npm:^8.60.1"
   languageName: unknown
   linkType: soft
-
-"@esbuild/aix-ppc64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/aix-ppc64@npm:0.25.12"
-  conditions: os=aix & cpu=ppc64
-  languageName: node
-  linkType: hard
-
-"@esbuild/android-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/android-arm64@npm:0.25.12"
-  conditions: os=android & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/android-arm@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/android-arm@npm:0.25.12"
-  conditions: os=android & cpu=arm
-  languageName: node
-  linkType: hard
-
-"@esbuild/android-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/android-x64@npm:0.25.12"
-  conditions: os=android & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/darwin-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/darwin-arm64@npm:0.25.12"
-  conditions: os=darwin & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/darwin-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/darwin-x64@npm:0.25.12"
-  conditions: os=darwin & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/freebsd-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/freebsd-arm64@npm:0.25.12"
-  conditions: os=freebsd & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/freebsd-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/freebsd-x64@npm:0.25.12"
-  conditions: os=freebsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-arm64@npm:0.25.12"
-  conditions: os=linux & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-arm@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-arm@npm:0.25.12"
-  conditions: os=linux & cpu=arm
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-ia32@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-ia32@npm:0.25.12"
-  conditions: os=linux & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-loong64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-loong64@npm:0.25.12"
-  conditions: os=linux & cpu=loong64
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-mips64el@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-mips64el@npm:0.25.12"
-  conditions: os=linux & cpu=mips64el
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-ppc64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-ppc64@npm:0.25.12"
-  conditions: os=linux & cpu=ppc64
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-riscv64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-riscv64@npm:0.25.12"
-  conditions: os=linux & cpu=riscv64
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-s390x@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-s390x@npm:0.25.12"
-  conditions: os=linux & cpu=s390x
-  languageName: node
-  linkType: hard
-
-"@esbuild/linux-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/linux-x64@npm:0.25.12"
-  conditions: os=linux & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/netbsd-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/netbsd-arm64@npm:0.25.12"
-  conditions: os=netbsd & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/netbsd-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/netbsd-x64@npm:0.25.12"
-  conditions: os=netbsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/openbsd-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/openbsd-arm64@npm:0.25.12"
-  conditions: os=openbsd & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/openbsd-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/openbsd-x64@npm:0.25.12"
-  conditions: os=openbsd & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/openharmony-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/openharmony-arm64@npm:0.25.12"
-  conditions: os=openharmony & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/sunos-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/sunos-x64@npm:0.25.12"
-  conditions: os=sunos & cpu=x64
-  languageName: node
-  linkType: hard
-
-"@esbuild/win32-arm64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/win32-arm64@npm:0.25.12"
-  conditions: os=win32 & cpu=arm64
-  languageName: node
-  linkType: hard
-
-"@esbuild/win32-ia32@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/win32-ia32@npm:0.25.12"
-  conditions: os=win32 & cpu=ia32
-  languageName: node
-  linkType: hard
-
-"@esbuild/win32-x64@npm:0.25.12":
-  version: 0.25.12
-  resolution: "@esbuild/win32-x64@npm:0.25.12"
-  conditions: os=win32 & cpu=x64
-  languageName: node
-  linkType: hard
 
 "@eslint-community/eslint-utils@npm:^4.8.0":
   version: 4.9.0
@@ -1115,20 +713,6 @@ __metadata:
   version: 0.4.3
   resolution: "@humanwhocodes/retry@npm:0.4.3"
   checksum: 10c0/3775bb30087d4440b3f7406d5a057777d90e4b9f435af488a4923ef249e93615fb78565a85f173a186a076c7706a81d0d57d563a2624e4de2c5c9c66c486ce42
-  languageName: node
-  linkType: hard
-
-"@jsdevtools/ono@npm:^7.1.3":
-  version: 7.1.3
-  resolution: "@jsdevtools/ono@npm:7.1.3"
-  checksum: 10c0/a9f7e3e8e3bc315a34959934a5e2f874c423cf4eae64377d3fc9de0400ed9f36cb5fd5ebce3300d2e8f4085f557c4a8b591427a583729a87841fda46e6c216b9
-  languageName: node
-  linkType: hard
-
-"@minecraft/bedrock-schemas@npm:1.26.50":
-  version: 1.26.50
-  resolution: "@minecraft/bedrock-schemas@npm:1.26.50"
-  checksum: 10c0/d98241130a466837567d0a7b2a67f719af735f4c4056888578759efb60a9f0c23a1f3ef3507717312dba605a690a97b5415f9e28798e3a6d81c477529f77f45f
   languageName: node
   linkType: hard
 
@@ -1382,14 +966,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/lodash@npm:^4.17.7":
-  version: 4.17.27
-  resolution: "@types/lodash@npm:4.17.27"
-  checksum: 10c0/3769c022437664352a78234b8d9f6ba24693893552ef4192e507bbc7412dc621098afad0bc36f9d03855f629b143c01f3574afb2f818abcb447ebba066ad16bf
-  languageName: node
-  linkType: hard
-
-"@types/mdast@npm:^4.0.0, @types/mdast@npm:^4.0.4":
+"@types/mdast@npm:^4.0.0":
   version: 4.0.4
   resolution: "@types/mdast@npm:4.0.4"
   dependencies:
@@ -1905,18 +1482,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"ajv@npm:8.17.1":
-  version: 8.17.1
-  resolution: "ajv@npm:8.17.1"
-  dependencies:
-    fast-deep-equal: "npm:^3.1.3"
-    fast-uri: "npm:^3.0.1"
-    json-schema-traverse: "npm:^1.0.0"
-    require-from-string: "npm:^2.0.2"
-  checksum: 10c0/ec3ba10a573c6b60f94639ffc53526275917a2df6810e4ab5a6b959d87459f9ef3f00d5e7865b82677cb7d21590355b34da14d1d0b9c32d75f95a187e76fff35
-  languageName: node
-  linkType: hard
-
 "ajv@npm:^6.12.6, ajv@npm:^6.14.0, ajv@npm:^6.5.4":
   version: 6.15.0
   resolution: "ajv@npm:6.15.0"
@@ -1985,7 +1550,7 @@ __metadata:
   resolution: "bedrock-tweaks@workspace:."
   dependencies:
     "@bedrock-core/bds-runner": "npm:1.0.1"
-    "@bedrock-core/cli": "npm:0.13.1"
+    "@bedrock-core/cli": "npm:0.13.2"
     "@eslint/js": "npm:^10.0.1"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@types/node": "npm:25.9.9"
@@ -2201,95 +1766,6 @@ __metadata:
   dependencies:
     dequal: "npm:^2.0.0"
   checksum: 10c0/e0928ab8f94c59417a2b8389c45c55ce0a02d9ac7fd74ef62d01ba48060129e1d594501b77de01f3eeafc7cb00773819b0df74d96251cf20b31c5b3071f45c0e
-  languageName: node
-  linkType: hard
-
-"esbuild@npm:0.25.12":
-  version: 0.25.12
-  resolution: "esbuild@npm:0.25.12"
-  dependencies:
-    "@esbuild/aix-ppc64": "npm:0.25.12"
-    "@esbuild/android-arm": "npm:0.25.12"
-    "@esbuild/android-arm64": "npm:0.25.12"
-    "@esbuild/android-x64": "npm:0.25.12"
-    "@esbuild/darwin-arm64": "npm:0.25.12"
-    "@esbuild/darwin-x64": "npm:0.25.12"
-    "@esbuild/freebsd-arm64": "npm:0.25.12"
-    "@esbuild/freebsd-x64": "npm:0.25.12"
-    "@esbuild/linux-arm": "npm:0.25.12"
-    "@esbuild/linux-arm64": "npm:0.25.12"
-    "@esbuild/linux-ia32": "npm:0.25.12"
-    "@esbuild/linux-loong64": "npm:0.25.12"
-    "@esbuild/linux-mips64el": "npm:0.25.12"
-    "@esbuild/linux-ppc64": "npm:0.25.12"
-    "@esbuild/linux-riscv64": "npm:0.25.12"
-    "@esbuild/linux-s390x": "npm:0.25.12"
-    "@esbuild/linux-x64": "npm:0.25.12"
-    "@esbuild/netbsd-arm64": "npm:0.25.12"
-    "@esbuild/netbsd-x64": "npm:0.25.12"
-    "@esbuild/openbsd-arm64": "npm:0.25.12"
-    "@esbuild/openbsd-x64": "npm:0.25.12"
-    "@esbuild/openharmony-arm64": "npm:0.25.12"
-    "@esbuild/sunos-x64": "npm:0.25.12"
-    "@esbuild/win32-arm64": "npm:0.25.12"
-    "@esbuild/win32-ia32": "npm:0.25.12"
-    "@esbuild/win32-x64": "npm:0.25.12"
-  dependenciesMeta:
-    "@esbuild/aix-ppc64":
-      optional: true
-    "@esbuild/android-arm":
-      optional: true
-    "@esbuild/android-arm64":
-      optional: true
-    "@esbuild/android-x64":
-      optional: true
-    "@esbuild/darwin-arm64":
-      optional: true
-    "@esbuild/darwin-x64":
-      optional: true
-    "@esbuild/freebsd-arm64":
-      optional: true
-    "@esbuild/freebsd-x64":
-      optional: true
-    "@esbuild/linux-arm":
-      optional: true
-    "@esbuild/linux-arm64":
-      optional: true
-    "@esbuild/linux-ia32":
-      optional: true
-    "@esbuild/linux-loong64":
-      optional: true
-    "@esbuild/linux-mips64el":
-      optional: true
-    "@esbuild/linux-ppc64":
-      optional: true
-    "@esbuild/linux-riscv64":
-      optional: true
-    "@esbuild/linux-s390x":
-      optional: true
-    "@esbuild/linux-x64":
-      optional: true
-    "@esbuild/netbsd-arm64":
-      optional: true
-    "@esbuild/netbsd-x64":
-      optional: true
-    "@esbuild/openbsd-arm64":
-      optional: true
-    "@esbuild/openbsd-x64":
-      optional: true
-    "@esbuild/openharmony-arm64":
-      optional: true
-    "@esbuild/sunos-x64":
-      optional: true
-    "@esbuild/win32-arm64":
-      optional: true
-    "@esbuild/win32-ia32":
-      optional: true
-    "@esbuild/win32-x64":
-      optional: true
-  bin:
-    esbuild: bin/esbuild
-  checksum: 10c0/c205357531423220a9de8e1e6c6514242bc9b1666e762cd67ccdf8fdfdc3f1d0bd76f8d9383958b97ad4c953efdb7b6e8c1f9ca5951cd2b7c5235e8755b34a6b
   languageName: node
   linkType: hard
 
@@ -2569,13 +2045,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fast-uri@npm:^3.0.1":
-  version: 3.1.9
-  resolution: "fast-uri@npm:3.1.9"
-  checksum: 10c0/052757540d8c0bbc16bb124a45b8f5cb5d0932f9b89f019221ee41cdb3cafc1db44b2e809d6b888b87922af3e5560a863124454e9d9193e1fc955887357b5add
-  languageName: node
-  linkType: hard
-
 "fault@npm:^2.0.0":
   version: 2.0.1
   resolution: "fault@npm:2.0.1"
@@ -2814,17 +2283,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^4.1.0":
-  version: 4.1.0
-  resolution: "js-yaml@npm:4.1.0"
-  dependencies:
-    argparse: "npm:^2.0.1"
-  bin:
-    js-yaml: bin/js-yaml.js
-  checksum: 10c0/184a24b4eaacfce40ad9074c64fd42ac83cf74d8c8cd137718d456ced75051229e5061b8633c3366b8aada17945a7a356b337828c19da92b51ae62126575018f
-  languageName: node
-  linkType: hard
-
 "js-yaml@npm:^4.3.2":
   version: 4.3.2
   resolution: "js-yaml@npm:4.3.2"
@@ -2843,36 +2301,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"json-schema-to-typescript@npm:15.0.4":
-  version: 15.0.4
-  resolution: "json-schema-to-typescript@npm:15.0.4"
-  dependencies:
-    "@apidevtools/json-schema-ref-parser": "npm:^11.5.5"
-    "@types/json-schema": "npm:^7.0.15"
-    "@types/lodash": "npm:^4.17.7"
-    is-glob: "npm:^4.0.3"
-    js-yaml: "npm:^4.1.0"
-    lodash: "npm:^4.17.21"
-    minimist: "npm:^1.2.8"
-    prettier: "npm:^3.2.5"
-    tinyglobby: "npm:^0.2.9"
-  bin:
-    json2ts: dist/src/cli.js
-  checksum: 10c0/1af8a68d5121710f6f2b9998eea062b751ffc45166b0272a17068e64443010b3c6b02360d3446ca696fcb77102bcb82abd717be0869299d1e12bab437287331b
-  languageName: node
-  linkType: hard
-
 "json-schema-traverse@npm:^0.4.1":
   version: 0.4.1
   resolution: "json-schema-traverse@npm:0.4.1"
   checksum: 10c0/108fa90d4cc6f08243aedc6da16c408daf81793bf903e9fd5ab21983cda433d5d2da49e40711da016289465ec2e62e0324dcdfbc06275a607fe3233fde4942ce
-  languageName: node
-  linkType: hard
-
-"json-schema-traverse@npm:^1.0.0":
-  version: 1.0.0
-  resolution: "json-schema-traverse@npm:1.0.0"
-  checksum: 10c0/71e30015d7f3d6dc1c316d6298047c8ef98a06d31ad064919976583eb61e1018a60a0067338f0f79cabc00d84af3fcc489bd48ce8a46ea165d9541ba17fb30c6
   languageName: node
   linkType: hard
 
@@ -2949,13 +2381,6 @@ __metadata:
   version: 4.6.0
   resolution: "lodash.reduce@npm:4.6.0"
   checksum: 10c0/5d2dab823523a1a7f81eb5f4c1edcc03aab55504b1299a2385737389644ba6d2ad219169dfc5c16632a67a345d925ef6a5e8816b4e18a36f94ed66f8e7740b36
-  languageName: node
-  linkType: hard
-
-"lodash@npm:^4.17.21":
-  version: 4.18.1
-  resolution: "lodash@npm:4.18.1"
-  checksum: 10c0/757228fc68805c59789e82185135cf85f05d0b2d3d54631d680ca79ec21944ec8314d4533639a14b8bcfbd97a517e78960933041a5af17ecb693ec6eecb99a27
   languageName: node
   linkType: hard
 
@@ -3743,13 +3168,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"minimist@npm:^1.2.8":
-  version: 1.2.8
-  resolution: "minimist@npm:1.2.8"
-  checksum: 10c0/19d3fcdca050087b84c2029841a093691a91259a47def2f18222f41e7645a0b7c44ef4b40e88a1e58a40c84d2ef0ee6047c55594d298146d0eb3f6b737c20ce6
-  languageName: node
-  linkType: hard
-
 "ms@npm:^2.1.3":
   version: 2.1.3
   resolution: "ms@npm:2.1.3"
@@ -3894,15 +3312,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"prettier@npm:^3.2.5":
-  version: 3.9.10
-  resolution: "prettier@npm:3.9.10"
-  bin:
-    prettier: bin/prettier.cjs
-  checksum: 10c0/0b3531593aa6fb36ac6baf629cb058bda472c59a6938774f931fe55283a07c62e6f56e621b043a82d8a3e21fc284c08c34f9e539fc70072635f79b7bae1a1067
-  languageName: node
-  linkType: hard
-
 "prismarine-nbt@npm:^2.7.0":
   version: 2.8.0
   resolution: "prismarine-nbt@npm:2.8.0"
@@ -4039,13 +3448,6 @@ __metadata:
     mdast-util-to-markdown: "npm:^2.0.0"
     unified: "npm:^11.0.0"
   checksum: 10c0/0cdb37ce1217578f6f847c7ec9f50cbab35df5b9e3903d543e74b405404e67c07defcb23cd260a567b41b769400f6de03c2c3d9cd6ae7a6707d5c8d89ead489f
-  languageName: node
-  linkType: hard
-
-"require-from-string@npm:^2.0.2":
-  version: 2.0.2
-  resolution: "require-from-string@npm:2.0.2"
-  checksum: 10c0/aaa267e0c5b022fc5fd4eef49d8285086b15f2a1c54b28240fdf03599cbd9c26049fee3eab894f2e1f6ca65e513b030a7c264201e3f005601e80c49fb2937ce2
   languageName: node
   linkType: hard
 
@@ -4241,16 +3643,6 @@ __metadata:
     fdir: "npm:^6.5.0"
     picomatch: "npm:^4.0.4"
   checksum: 10c0/f2e09fd93dd95c41e522113b686ff6f7c13020962f8698a864a257f3d7737599afc47722b7ab726e12f8a813f779906187911ff8ee6701ede65072671a7e934b
-  languageName: node
-  linkType: hard
-
-"tinyglobby@npm:^0.2.9":
-  version: 0.2.17
-  resolution: "tinyglobby@npm:0.2.17"
-  dependencies:
-    fdir: "npm:^6.5.0"
-    picomatch: "npm:^4.0.4"
-  checksum: 10c0/7f7bb0f197c88bc4b20c231e0deca4240ca3bf313a88f5a7fee93a872b84966a4d50220947c0455ad07a60b3b360961c5b7fd979222aeb716a9f99b412002e4c
   languageName: node
   linkType: hard
 

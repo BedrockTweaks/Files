@@ -29,10 +29,10 @@ export const addRuntimeRepelling = (ids: readonly string[], from: string): numbe
 };
 
 export const initRepelling = (): void => {
-  config.server.extraRepellingEntities.subscribe((next) => {
+  config.world.extraRepellingEntities.subscribe((next) => {
     configIds = new Set(next.map(normalize));
   });
   system.run(() => {
-    configIds = new Set(config.server.extraRepellingEntities.get().map(normalize));
+    configIds = new Set(config.world.extraRepellingEntities.get().map(normalize));
   });
 };

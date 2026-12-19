@@ -33,6 +33,7 @@ server-wide and a per-player toggle).
 ```bash
 yarn run watch  # live recompilation
 yarn run build
+yarn run package # build BRPAK archives in dist/
 yarn run lint
 yarn run typecheck
 yarn run test   # the GameTest suite, headless on a dedicated server
@@ -44,12 +45,12 @@ yarn run test   # the GameTest suite, headless on a dedicated server
   network. `yarn gametest --tag graves_placement` runs one group; add
   `--keep-alive` to join the server and inspect the plots. See
   `packs/BP/scripts/tests/index.ts` for the tags.
-- Install `core-ui-0.15.0.mcpack` in your test world to see the custom UI.
-  Download it from the matching [UI release](https://github.com/bedrock-core/ui/releases/tag/%40bedrock-core%2Fui%400.15.0).
-- `config.json` defines builder profiles: `build` exports to `build/gc_graves_bp`
-  and `build/gc_graves_rp`; `build-test` exports to `build/test/BP` and `build/test/RP`.
+- Install the shared [Core UI resource pack](../../../dependencies/bedrock_core_ui_rp.mcpack) (1.17.0) in your test world.
+- `config.mts` defines Builder profiles. Production packs go to `build/gc_graves_bp`
+  and `build/gc_graves_rp`. The test build writes to `.cache/test/`.
   Development profiles export to Minecraft development pack directories.
-- Translations and their shared instance live in `packs/BP/i18n/`; guides live in `packs/BP/guides/`.
+  The generated cross-addon API package is written to `.cache/api/`.
+- Screen sources live in `packs/RP/ui/`, translations in `packs/RP/texts/`, and guides in `packs/RP/guides/`.
   Builder generates editor declarations and caches under `.bedrock-core/`.
 - The grave entity is unkillable by design; the only removal path is
   `entity.remove()` — never `/kill`, never `runCommand('kill ...')`.

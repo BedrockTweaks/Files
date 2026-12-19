@@ -59,7 +59,7 @@ export const retrieveAvailableItems = ({ host, container, player }: PressEvent):
 
   let moved = 0;
 
-  if (config.server.contents.restoreToOriginalSlots.get()) {
+  if (config.world.contents.restoreToOriginalSlots.get()) {
     // Reserve original slots before packing displaced stacks into free space.
     for (let slot = 0; slot < PLAYER_CONTAINER_SLOTS && slot < container.size; slot++) {
       const stack = container.getItem(slot);

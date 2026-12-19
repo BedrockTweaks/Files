@@ -1,11 +1,11 @@
-import { graveRecords } from '../scripts/storage/documents';
+import { graveRecords } from '../../BP/scripts/storage/documents';
 import { List, Panel, Screen, Scroll, Text, useExit, useObservable, type JSX } from '@bedrock-core/ui';
-import { Card, Checkbox, MenuRow, theme } from '@bedrock-core/ui/ore-styled';
+import { Checkbox, theme } from '@bedrock-core/ui/ore-styled';
 import { world } from '@minecraft/server';
-import { config } from '../scripts/registration';
-import { agoStr, dimName, posStr } from '../scripts/util';
-import { i18n } from '../i18n';
-import { GravePageHeader, GravePagination } from './layout';
+import { config } from '../../BP/scripts/registration';
+import { agoStr, dimName, posStr } from '../../BP/scripts/util';
+import { i18n } from '../texts';
+import { GravePage, GravePageHeader, GravePagination, GraveRow } from './layout';
 import { setWaypointVisibility } from './waypoints';
 import { openGraveDetail, openGraveList } from './navigation';
 
@@ -47,7 +47,7 @@ export default function GraveListScreen({ playerId, page = 0 }: GraveListScreenP
 
   return (
     <Screen>
-      <Card flex={1} minHeight={0} maxHeight={'100%'} flexDirection={'column'} padding={0} gap={0}>
+      <GravePage>
         <GravePageHeader
           title={i18n.key($ => $.list.title)}
           onClose={exit}
@@ -63,9 +63,8 @@ export default function GraveListScreen({ playerId, page = 0 }: GraveListScreenP
               gap={spacing.xs}
               row={(row: GraveListRow | undefined, index: number): JSX.Element => (
                 <Panel flexDirection={'row'} alignItems={'center'} gap={spacing.xs}>
-                  <MenuRow
+                  <GraveRow
                     flex={1}
-                    minWidth={0}
                     title={row?.title ?? ''}
                     subtitle={row?.subtitle ?? ''}
                     titleMaxLength={32}
@@ -107,7 +106,7 @@ export default function GraveListScreen({ playerId, page = 0 }: GraveListScreenP
             }}
           />
         </Panel>
-      </Card>
+      </GravePage>
     </Screen>
   );
 }

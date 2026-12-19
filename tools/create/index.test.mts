@@ -8,18 +8,10 @@ import { collectOptions, parseArgs, scaffold, validateInput } from './index.mts'
 
 interface PackManifest {
   namespace: string;
+  header: { name: string; description: string };
   metadata: { authors: string[] };
   modules: { type: string; entry?: string }[];
   dependencies: { uuid?: string; version: string | number[] }[];
-}
-
-interface BuilderConfig {
-  $schema: string;
-  namespace?: string;
-  packs: Record<string, string>;
-  authors: string[];
-  bedrockCore: { profiles: Record<string, unknown> };
-  regolith?: unknown;
 }
 
 interface WorkspacePackage {
@@ -96,17 +88,19 @@ for (const preset of ['full', 'script', 'resource'] as const) void test(`publish
   const author = "O'Brien \\ \"Friends\" & $(literal)";
   const result = scaffold({ category, name: 'sample', author, description: 'A "quoted" description & $HOME', preset }, { base, run: (command, args, options) => spawnSync(command, ['--import', pathToFileURL(offline).href, ...args], { ...options, stdio: 'pipe', timeout: 30000 }) });
   assert.equal(result.namespace, 'bt_gc_u_sample');
-  const config = json<BuilderConfig>(path.join(result.targetDir, 'config.json'));
-  assert.equal(config.$schema, 'https://bedrock-core.drav.dev/schemas/builder/beta/config.schema.json');
-  assert.equal(config.namespace, undefined);
-  for (const pack of Object.values(config.packs)) {
-    const manifest = json<PackManifest>(path.join(result.targetDir, pack, 'manifest.json'));
+  const config = readFileSync(path.join(result.targetDir, 'config.mts'), 'utf8');
+  assert.match(config, /defineConfig\(/);
+  assert.match(config, /\bbuild:\s*\{/);
+  assert.equal(existsSync(path.join(result.targetDir, 'config.json')), false);
+  const packs = preset === 'full' ? ['BP', 'RP'] : [preset === 'script' ? 'BP' : 'RP'];
+
+  for (const pack of packs) {
+    const manifest = json<PackManifest>(path.join(result.targetDir, 'packs', pack, 'manifest.json'));
     assert.equal(manifest.namespace, result.namespace);
+    assert.equal(manifest.header.name, 'Sample');
+    assert.equal(manifest.header.description, 'A "quoted" description & $HOME');
     assert.deepEqual(manifest.metadata.authors, ['Bedrock Tweaks', author]);
   }
-  assert.deepEqual(config.authors, ['Bedrock Tweaks', author]);
-  assert.ok(config.bedrockCore.profiles.build);
-  assert.equal(config.regolith, undefined);
   const pkg = json<WorkspacePackage>(path.join(result.targetDir, 'package.json'));
   assert.equal(pkg.name, '@bedrock-tweaks/sample');
   assert.equal(pkg.private, true);
@@ -117,12 +111,13 @@ for (const preset of ['full', 'script', 'resource'] as const) void test(`publish
   const runner = pkg.scripts.package.match(/--config (\S+)/)?.[1];
   assert.ok(runner);
   assert.equal(path.resolve(result.targetDir, runner), path.join(base, 'tools/addons/bds-runner.json'));
-  assert.equal(config.bedrockCore.profiles['build-optimized'], undefined);
+  assert.doesNotMatch(config, /build-optimized|build\/production|build\/test/);
   if (preset !== 'resource') {
-    assert.equal(pkg.scripts.typecheck, 'tsc --noEmit');
-    assert.match(pkg.scripts['test:mc'], /yarn run -T bc-bds run/);
-    assert.match(pkg.scripts['test:mc'], /\.cache\/test/);
-    assert.match(JSON.stringify(config.bedrockCore.profiles['build-test']), /\.cache\/test/);
+    assert.match(pkg.scripts.typecheck, /^tsc --noEmit(?: && tsc -p tsconfig\.build\.json)?$/);
+    for (const name of ['test:mc', 'test:mc:debug', 'test:mc:profile']) {
+      assert.match(pkg.scripts[name], /yarn run -T bc-bds run --packs \.cache\/test/);
+    }
+    assert.match(config, /'build-test':[\s\S]*?\.cache\/test\/BP/);
     const manifest = json<PackManifest>(path.join(result.targetDir, 'packs/BP/manifest.json'));
     const testManifest = json<PackManifest>(path.join(result.targetDir, 'packs/BP/manifest.test.json'));
     assert.equal(manifest.modules.find(module => module.type === 'script')?.entry, 'scripts/main.ts');
@@ -130,9 +125,9 @@ for (const preset of ['full', 'script', 'resource'] as const) void test(`publish
   }
   if (preset === 'full') {
     const tsconfig = json<{ include: string[] }>(path.join(result.targetDir, 'tsconfig.json'));
-    assert.ok(tsconfig.include.includes('packs/BP/ui/**/*'));
-    assert.ok(existsSync(path.join(result.targetDir, 'packs/BP/ui/home.screen.tsx')));
-    assert.ok(existsSync(path.join(result.targetDir, 'packs/BP/i18n/index.ts')));
+    assert.ok(tsconfig.include.includes('packs/RP/ui/**/*'));
+    assert.ok(existsSync(path.join(result.targetDir, 'packs/RP/ui/home.screen.tsx')));
+    assert.ok(existsSync(path.join(result.targetDir, 'packs/RP/texts/index.ts')));
     assert.equal(existsSync(path.join(result.targetDir, 'packs/BP/scripts/UI')), false);
     const manifest = json<PackManifest>(path.join(result.targetDir, 'packs/BP/manifest.json'));
     assert.equal(manifest.dependencies.find(dependency => dependency.uuid === '761ecd37-ad1c-4a64-862a-d6cc38767426')?.version, `1.${pkg.dependencies['@bedrock-core/ui'].split('.').slice(1).join('.')}`);

@@ -12,7 +12,7 @@ import { config } from '../registration';
 import { PLAYER_CONTAINER_SLOTS, playerSlotForGraveSlot } from '../constants';
 import { dropAt, grantXp, graveXp, removeGrave } from '../lifecycle';
 import { EQUIP_SLOTS, graveContainer } from '../inventory';
-import { i18n } from '../../i18n';
+import { i18n } from '../../../RP/texts';
 
 export function restoreToPlayer(grave: Entity, player: Player): void {
   const container = graveContainer(grave);
@@ -23,7 +23,7 @@ export function restoreToPlayer(grave: Entity, player: Player): void {
     return;
   }
 
-  const toOriginalSlots = config.server.contents.restoreToOriginalSlots.get();
+  const toOriginalSlots = config.world.contents.restoreToOriginalSlots.get();
   const displaced: ItemStack[] = [];
   let overflow = 0;
 

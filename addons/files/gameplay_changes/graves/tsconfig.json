@@ -2,12 +2,15 @@
 	"compilerOptions": {
 		"target": "esnext",
 		"module": "esnext",
+		"types": [],
 		"declaration": false,
 		"declarationMap": false,
 		"sourceMap": true,
 		"stripInternal": true,
 		"strict": true,
 		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
 		"esModuleInterop": true,
 		"forceConsistentCasingInFileNames": true,
 		"skipLibCheck": true,
@@ -28,11 +31,11 @@
 	],
 	"include": [
 		"packs/BP/scripts/**/*",
-		"packs/BP/ui/**/*",
+		"packs/RP/ui/**/*",
 		"packs/BP/blocks/**/*",
 		"packs/BP/entities/**/*",
 		"packs/BP/items/**/*",
-		"packs/BP/i18n/**/*",
+		"packs/RP/texts/**/*.ts",
 		".bedrock-core/generated/**/*.d.ts"
 	],
 	"exclude": [

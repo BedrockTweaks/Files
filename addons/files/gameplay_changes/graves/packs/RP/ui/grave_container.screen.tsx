@@ -1,9 +1,9 @@
 import { Button, Container, ContainerEvent, Hotbar, Image, Panel, PlayerInventory, Slot, Text, useExit, useState, type JSX } from '@bedrock-core/ui';
-import { GRAVE_ENTITY } from '../scripts/constants';
-import { graveDocuments } from '../scripts/storage/documents';
-import { retrieveAvailableItems, updateGraveContainer } from '../scripts/open/container';
-import { authorize, consumeKey } from '../scripts/open/auth';
-import { levelsForXp } from '../scripts/util';
+import { GRAVE_ENTITY } from '../../BP/scripts/constants';
+import { graveDocuments } from '../../BP/scripts/storage/documents';
+import { retrieveAvailableItems, updateGraveContainer } from '../../BP/scripts/open/container';
+import { authorize, consumeKey } from '../../BP/scripts/open/auth';
+import { levelsForXp } from '../../BP/scripts/util';
 
 const INVENTORY_ROWS = [0, 1, 2, 3] as const;
 const INVENTORY_COLUMNS = [0, 1, 2, 3, 4, 5, 6, 7, 8] as const;
@@ -61,10 +61,10 @@ const GraveHeader = ({ owner }: { owner: string }): JSX.Element => {
 
   return (
     <Panel flexDirection={'row'} alignItems={'flex-start'} gap={8} zIndex={20}>
-      <Panel flex={1} minWidth={0} alignSelf={'stretch'} justifyContent={'center'} marginTop={-1} marginBottom={-HEADER_JOIN_DEPTH - 1} paddingLeft={8} paddingRight={8} paddingTop={7} paddingBottom={7} background={'textures/ui/graves/name_tab'}>
+      <Panel flex={1} minWidth={0} alignSelf={'stretch'} justifyContent={'center'} marginBottom={-HEADER_JOIN_DEPTH} paddingLeft={8} paddingRight={8} paddingTop={7} paddingBottom={7} background={'textures/ui/graves/name_tab'}>
         <Text maxLength={19} maxLines={1} overflow={'ellipsis'} color={[0.25, 0.25, 0.25]}>{owner}</Text>
       </Panel>
-      <Panel flexShrink={0} marginTop={-1} marginBottom={-HEADER_JOIN_DEPTH} flexDirection={'column'}>
+      <Panel flexShrink={0} marginBottom={-HEADER_JOIN_DEPTH} flexDirection={'column'}>
         <Panel paddingTop={4} paddingBottom={1} paddingLeft={8} paddingRight={6} flexDirection={'row'} alignItems={'center'} gap={4} background={'textures/ui/graves/toolbar'}>
           <Button
             width={25}

@@ -9,7 +9,7 @@ import { GameRule, system, world } from '@minecraft/server';
 import { isOperator } from '@bedrock-core/server';
 import { config } from '../registration';
 import { worldState } from '../storage/documents';
-import { i18n } from '../../i18n';
+import { i18n } from '../../../RP/texts';
 
 export const isAddonDisabled = (): boolean => worldState.get()?.disabled === true;
 
@@ -32,7 +32,7 @@ const warnOperators = (): void => {
 
 export function initKeepInventory(): void {
   system.run(() => {
-    if (!isAddonDisabled() && config.server.capture.enforceKeepInventory.get()) {
+    if (!isAddonDisabled() && config.world.capture.enforceKeepInventory.get()) {
       snapshotAndEnforce();
     }
   });
@@ -42,7 +42,7 @@ export function initKeepInventory(): void {
       return;
     }
 
-    if (!config.server.capture.enforceKeepInventory.get() || world.gameRules.keepInventory) {
+    if (!config.world.capture.enforceKeepInventory.get() || world.gameRules.keepInventory) {
       return;
     }
 
@@ -50,7 +50,7 @@ export function initKeepInventory(): void {
       world.gameRules.keepInventory = true;
     });
 
-    if (config.server.capture.warnOnGameRuleChange.get()) {
+    if (config.world.capture.warnOnGameRuleChange.get()) {
       warnOperators();
     }
   });
@@ -64,7 +64,7 @@ export function enableAddon(): boolean {
 
   worldState.patch({ disabled: undefined });
 
-  if (config.server.capture.enforceKeepInventory.get()) {
+  if (config.world.capture.enforceKeepInventory.get()) {
     snapshotAndEnforce();
   }
 

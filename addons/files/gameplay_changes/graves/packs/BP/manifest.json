@@ -2,8 +2,8 @@
 	"format_version": 3,
 	"namespace": "bt_gc_graves",
 	"header": {
-		"name": "pack.name",
-		"description": "pack.description",
+		"name": "Graves",
+		"description": "When you die, a grave saves all your drops. Open it to get them back.",
 		"uuid": "b3dcb4e4-69cb-4088-8ff3-2313367c42b8",
 		"pack_scope": "world",
 		"version": "1.0.0",
@@ -30,7 +30,7 @@
 		},
 		{
 			"uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
-			"version": "1.15.0"
+			"version": "1.17.0"
 		},
 		{
 			"module_name": "@minecraft/server",

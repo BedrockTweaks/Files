@@ -69,10 +69,10 @@ export const addRuntimeImpenetrable = (ids: readonly string[], from: string): nu
 };
 
 export function initImpenetrable(): void {
-  config.server.extraImpenetrableBlocks.subscribe((next) => {
+  config.world.extraImpenetrableBlocks.subscribe((next) => {
     configIds = next.map(normalize);
   });
   system.run(() => {
-    configIds = config.server.extraImpenetrableBlocks.get().map(normalize);
+    configIds = config.world.extraImpenetrableBlocks.get().map(normalize);
   });
 }

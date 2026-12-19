@@ -247,12 +247,14 @@ export function scaffold(
 
   pkg.scripts = scripts;
 
-  if (typeof scripts.typecheck === 'string') { scripts.typecheck = scripts.typecheck.replace('node node_modules/typescript-native/bin/tsc', 'tsc'); }
+  if (typeof scripts.typecheck === 'string') { scripts.typecheck = scripts.typecheck.replaceAll('node node_modules/typescript-native/bin/tsc', 'tsc'); }
 
   for (const script of ['loopback', 'loopback:preview', 'bds:fetch', 'bds:where']) { delete scripts[script]; }
 
-  if (typeof scripts['test:mc'] === 'string') {
-    scripts['test:mc'] = scripts['test:mc'].replace('bc-bds run', 'yarn run -T bc-bds run').replace('build/test', '.cache/test');
+  for (const [name, command] of Object.entries(scripts)) {
+    if (name.startsWith('test:mc') && typeof command === 'string') {
+      scripts[name] = command.replace('bc-bds run', 'yarn run -T bc-bds run').replaceAll('build/test', '.cache/test');
+    }
   }
 
   const runner = path.relative(targetDir, path.join(base, 'tools/addons/bds-runner.json')).split(path.sep).join('/');
@@ -264,27 +266,14 @@ export function scaffold(
 
   writeFileSync(packagePath, `${JSON.stringify(pkg, null, '\t')}\n`);
   appendFileSync(path.join(targetDir, '.gitignore'), '\n# Downloaded shared UI resource pack\ncore-ui-*.mcpack\n');
-  const configPath = path.join(targetDir, 'config.json');
-  const config = readJsonObject(configPath);
+  const configPath = path.join(targetDir, 'config.mts');
+  const config = readFileSync(configPath, 'utf8')
+    .replace(/^([ \t]+)'build-optimized': \{\r?\n[\s\S]*?^\1\},\r?\n/m, '')
+    .replaceAll('build/test/', '.cache/test/');
+
+  writeFileSync(configPath, config);
   const authors = [...new Set([BRAND, author])];
-
-  if (!isRecord(config.bedrockCore) || !isRecord(config.bedrockCore.profiles)) {
-    throw new Error(`Expected Builder profiles in ${configPath}.`);
-  }
-
-  const profiles = config.bedrockCore.profiles;
-  const test = profiles['build-test'];
-
-  delete profiles['build-optimized'];
-
-  if (isRecord(test) && isRecord(test.export)) {
-    for (const [pack, target] of Object.entries(test.export)) {
-      if (typeof target === 'string') { test.export[pack] = target.replace('build/test/', '.cache/test/'); }
-    }
-  }
-
-  config.authors = authors;
-  writeFileSync(configPath, `${JSON.stringify(config, null, '\t')}\n`);
+  const displayName = name.split('_').filter(Boolean).map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
 
   for (const pack of ['BP', 'RP']) {
     const file = path.join(targetDir, 'packs', pack, 'manifest.json');
@@ -292,6 +281,11 @@ export function scaffold(
     if (!existsSync(file)) { continue; }
 
     const manifest = readJsonObject(file);
+
+    if (isRecord(manifest.header)) {
+      manifest.header.name = displayName;
+      manifest.header.description = description;
+    }
 
     manifest.metadata = { ...(isRecord(manifest.metadata) ? manifest.metadata : {}), authors };
     writeFileSync(file, `${JSON.stringify(manifest, null, '\t')}\n`);
