@@ -3,7 +3,12 @@
         height="130">
 </p>
 
-[![Better Stack Badge](https://uptime.betterstack.com/status-badges/v3/monitor/25yg7.svg)](https://uptime.betterstack.com/?utm_source=status_badge)
+[![Better Stack Badge](https://incidents.betterstack.com/status-badges/v1/monitor/25yg7.svg)](https://incidents.betterstack.com/?utm_source=status_badge)
+<!-- catalog-badges:start -->
+![Resource Packs 506/674 VT · 75.1% · +29 Bedrock](https://img.shields.io/badge/Resource%20Packs-506%2F674%20VT%20%C2%B7%2075.1%25%20%C2%B7%20%2B29%20Bedrock-blue?style=flat-square)
+![Addons 0/57 VT · 0.0% · +0 Bedrock](https://img.shields.io/badge/Addons-0%2F57%20VT%20%C2%B7%200.0%25%20%C2%B7%20%2B0%20Bedrock-blue?style=flat-square)
+![Crafting Tweaks 25/27 VT · 92.6% · +1 Bedrock](https://img.shields.io/badge/Crafting%20Tweaks-25%2F27%20VT%20%C2%B7%2092.6%25%20%C2%B7%20%2B1%20Bedrock-blue?style=flat-square)
+<!-- catalog-badges:end -->
 
 # Files
 
@@ -21,25 +26,15 @@ in or contributing to the project.
 
 ## Contributing
 
-For more detailed instructions, please refer to our [Contributing Guidelines](CONTRIBUTING.md).
+Find setup instructions, the project layout, and GameTest commands in the [contributing guide](CONTRIBUTING.md).
 
-### Project Structure
+### Tools
 
-This is a **Yarn 4 monorepo** where addons are managed as workspace packages and rest are static files:
+- `yarn run create` scaffolds a new addon.
+- `yarn coverage` refreshes the catalog coverage badges.
+- `yarn incompatibilities` reports overlapping resource pack textures.
 
-```md
-├── addons/                      # Yarn workspaces
-│   ├── package.json             # Root workspace
-│   ├── gameplay_changes/        # Category workspace
-│   │   ├── package.json         # Category-level workspace
-│   │   └── graves/              # Addon package
-│   │       └── package.json
-│   └── packs.json               # Addon catalog
-├── resource_packs/              # Resource packs
-├── crafting_tweaks/             # Crafting tweaks
-├── bds-runner.json              # Dedicated server build shared by every addon
-├── .bds/                        # Server cache, world and logs (generated)
-```
+See [repository tool usage](CONTRIBUTING.md#repository-tools) for reports, flags, and validation commands.
 
 ### GameTests
 
@@ -47,8 +42,8 @@ Addons run their GameTests on one Bedrock Dedicated Server shared by the whole r
 is pinned in `bds-runner.json` and the server tree lives in `.bds/`, both at the repository root.
 
 ```bash
-yarn bds where                # which build is selected and where it lives
-yarn bds fetch                # download and cache it
+yarn bc-bds where             # which build is selected and where it lives
+yarn bc-bds fetch             # download and cache it
 yarn workspace @bedrock-tweaks/graves test
 ```
 
@@ -117,13 +112,6 @@ abc55, WavePlayz, r4isen1920, randomityguy, LukasPlaysGames, TheBlueShadow and a
                     <img src="https://avatars.githubusercontent.com/u/206439936?v=4" width="100;" alt="ZecaApelao"/>
                     <br />
                     <sub><b>ZecaApelao</b></sub>
-                </a>
-            </td>
-            <td align="center">
-                <a href="https://github.com/IdotIcom">
-                    <img src="https://avatars.githubusercontent.com/u/176992055?v=4" width="100;" alt="IdotIcom"/>
-                    <br />
-                    <sub><b>IdotIcom</b></sub>
                 </a>
             </td>
             <td align="center">
