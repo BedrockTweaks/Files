@@ -1,6 +1,6 @@
 {
 	"name": "bedrock-tweaks",
-	"version": "5.2.6",
+	"version": "5.3.0",
 	"description": "The packs source code from bedrocktweaks.net",
 	"author": "Bedrock Tweaks",
 	"license": "SEE LICENSE IN LICENSE",
@@ -8,8 +8,7 @@
 		"addons/files/*"
 	],
 	"scripts": {
-		"build": "yarn workspaces foreach -i -A run build",
-		"package:addons": "BC_BDS_HOME=\"${BC_BDS_HOME:-$PROJECT_CWD/.bds}\" yarn workspaces foreach -A --include '@bedrock-tweaks/*' run package && yarn verify:addons",
+		"package:addons": "BC_BDS_HOME=\"${BC_BDS_HOME:-$PROJECT_CWD/.bds}\" yarn workspaces foreach -A run package && yarn verify:addons",
 		"verify:addons": "node tools/addons/index.mts",
 		"lint": "yarn workspaces foreach -i -A run lint",
 		"typecheck": "yarn workspaces foreach -i -A run typecheck",
@@ -23,7 +22,7 @@
 	},
 	"devDependencies": {
 		"@bedrock-core/bds-runner": "1.0.1",
-		"@bedrock-core/cli": "0.13.2",
+		"@bedrock-core/cli": "0.13.3",
 		"@eslint/js": "^10.0.1",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@types/node": "25.9.9",
@@ -43,5 +42,5 @@
 		"type": "git",
 		"url": "git+https://github.com/BedrockTweaks/Files.git"
 	},
-	"packageManager": "yarn@4.14.1"
+	"packageManager": "yarn@4.19.0"
 }

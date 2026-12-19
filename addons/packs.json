@@ -26,12 +26,7 @@
 			"name": "Gameplay Changes",
 			"packs": [
 				{
-					"path": "graves/gc_graves_bp",
-					"disabled": true,
-					"message": {
-						"text": "Work in progress. Downloads are not available yet.",
-						"severity": "warn"
-					}
+					"path": "graves/gc_graves_bp"
 				}
 			]
 		}

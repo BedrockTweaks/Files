@@ -44,7 +44,7 @@
 		"@bedrock-core/builder-generator": "1.0.0-beta.1",
 		"@bedrock-core/ui-compiler": "0.5.1",
 		"@eslint/js": "^10.0.1",
-		"@eslint/json": "^2.0.0",
+		"@eslint/json": "^2.1.2",
 		"@minecraft/server-gametest": "1.0.0-beta.1.26.70-stable",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@types/picomatch": "^4.0.2",
