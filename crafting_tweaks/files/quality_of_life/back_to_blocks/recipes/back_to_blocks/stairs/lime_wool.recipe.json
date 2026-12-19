@@ -1,0 +1,31 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:bb.stairs.lime_wool"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "stairs_to_blocks",
+		"priority": -1,
+		"pattern": [
+			"##",
+			"##"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:lime_wool_stairs"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:lime_wool_stairs"
+			}
+		],
+		"result": {
+			"item": "minecraft:lime_wool",
+			"count": 3
+		}
+	}
+}
