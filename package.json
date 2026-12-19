@@ -20,8 +20,8 @@
 		"incompatibilities": "node tools/incompatibilities/index.mts"
 	},
 	"devDependencies": {
-		"@bedrock-core/bds-runner": "0.3.0",
-		"@bedrock-core/cli": "0.13.0",
+		"@bedrock-core/bds-runner": "1.0.1",
+		"@bedrock-core/cli": "0.13.2",
 		"@eslint/js": "^10.0.1",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@types/node": "25.9.9",
@@ -33,7 +33,7 @@
 		"typescript-eslint": "^8.60.1"
 	},
 	"engines": {
-		"node": ">=26.13.0"
+		"node": ">=26.15.1"
 	},
 	"repository": {
 		"type": "git",

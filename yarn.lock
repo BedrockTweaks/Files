@@ -5,16 +5,15 @@ __metadata:
   version: 9
   cacheKey: 10c0
 
-"@bedrock-core/bds-runner@npm:0.3.0":
-  version: 0.3.0
-  resolution: "@bedrock-core/bds-runner@npm:0.3.0"
+"@bedrock-core/bds-runner@npm:1.0.1":
+  version: 1.0.1
+  resolution: "@bedrock-core/bds-runner@npm:1.0.1"
   dependencies:
-    jiti: "npm:^2.7.0"
     prismarine-nbt: "npm:^2.7.0"
     yauzl: "npm:^3.2.0"
   bin:
     bc-bds: bin/bc-bds.mjs
-  checksum: 10c0/c486a5e5ba2adec99923c01878b4348b3a594ea4e8827b3300d33072dc50266cd2217e8fef73228f9dcd0185e18fd6c9e867976af5c4dc86cddfba1acf4ff4b5
+  checksum: 10c0/6c3b0cd21c942e95153e3607a7ae06a39a6fd9acf8fdf81c21b6983e74bfa9dc19490c1e0478dd5d5aa4dc9309ae3cd118882e7ae7b21ffcfe4c7ed5e6db24a1
   languageName: node
   linkType: hard
 
@@ -45,9 +44,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/cli@npm:0.13.0":
-  version: 0.13.0
-  resolution: "@bedrock-core/cli@npm:0.13.0"
+"@bedrock-core/cli@npm:0.13.2":
+  version: 0.13.2
+  resolution: "@bedrock-core/cli@npm:0.13.2"
   dependencies:
     chalk: "npm:^5.6.2"
     commander: "npm:^14.0.3"
@@ -57,7 +56,7 @@ __metadata:
     validate-npm-package-name: "npm:^7.0.2"
   bin:
     cli: dist/index.js
-  checksum: 10c0/67732b7d1addb019cdf592831f99845e2887487c04593a7ad479d8130222cd0b587cc3ce99e173806d7af7fdd24032705377b26fc3e67cc79f620cbbc41eb774
+  checksum: 10c0/c2020fd33c0ce5973a390e49cf6904101bd6e67dafb3cec6859aa1c7fd4d2e090ad0e38bbbd0873faf7c7090033e50875952f7cf98da173d23bb7063cdd8a7c0
   languageName: node
   linkType: hard
 
@@ -1420,8 +1419,8 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "bedrock-tweaks@workspace:."
   dependencies:
-    "@bedrock-core/bds-runner": "npm:0.3.0"
-    "@bedrock-core/cli": "npm:0.13.0"
+    "@bedrock-core/bds-runner": "npm:1.0.1"
+    "@bedrock-core/cli": "npm:0.13.2"
     "@eslint/js": "npm:^10.0.1"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@types/node": "npm:25.9.9"
@@ -2136,15 +2135,6 @@ __metadata:
   version: 2.0.0
   resolution: "isexe@npm:2.0.0"
   checksum: 10c0/228cfa503fadc2c31596ab06ed6aa82c9976eec2bfd83397e7eaf06d0ccf42cd1dfd6743bf9aeb01aebd4156d009994c5f76ea898d2832c1fe342da923ca457d
-  languageName: node
-  linkType: hard
-
-"jiti@npm:^2.7.0":
-  version: 2.7.0
-  resolution: "jiti@npm:2.7.0"
-  bin:
-    jiti: lib/jiti-cli.mjs
-  checksum: 10c0/1b1e2310a490dce1aeea3da5f5dfe18273516c20ce48be2e98eb8ea452d5f3dcc8fd0cfd6d28b4052a24c5dbab6e3089b2d7e79f0bce7915b10d750929563c42
   languageName: node
   linkType: hard
 

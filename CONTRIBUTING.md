@@ -129,7 +129,7 @@ Repository tools use two spaces in JS and TS files to match their ESLint config.
 
 Addons are managed as Yarn workspace packages. To start working in addons you will need to have the following:
 
-- Node.js 26.13.0+ (<https://nodejs.org/en/>)
+- Node.js 26.15.1+ (<https://nodejs.org/en/>)
 - Yarn 4.10+ (automatically available after `yarn install`)
 - `@bedrock-core/builder` (installed with the workspace dependencies)
 
@@ -141,7 +141,7 @@ right of the IDE.
 Addons are built on the [bedrock-core](https://bedrock-core.drav.dev/) stack. Scaffold them with the repo wrapper around its CLI:
 
 1. Run `yarn run create` from the repo root for interactive category, name, author, description, preset and installation prompts. For command-line use, run `yarn run create <category> <addon_name> [--author <name>] [description...] --yes` (example: `yarn run create gameplay_changes my_addon When you die, a grave saves all your drops. --yes`)
-2. It scaffolds `addons/files/<category>/<addon_name>/` with creator `bt` and namespace `bt_<category_initials>_<addon_name>` (example: `bt_gc_graves`), credits you as the author (your git user.name, or `--author`) in `config.json`, the manifests and the bedrock-core addon list (`Bedrock Tweaks, <author>`), adapts the package to the monorepo (`@bedrock-tweaks/<addon_name>`, private, no addon-local yarn files) and registers it in the category workspaces
+2. It scaffolds `addons/files/<category>/<addon_name>/` with creator `bt` and namespace `bt_<category_initials>_<addon_name>` (example: `bt_gc_graves`), sets up `config.mts`, credits the authors in the manifests (`Bedrock Tweaks, <author>`), adapts the package to the monorepo (`@bedrock-tweaks/<addon_name>`, private, no addon-local yarn files) and registers it in the category workspaces
 3. Run `yarn install` at the root, then build the addon from its directory
 4. Add the pack entry to `addons/packs.json` with id `<addon_name>` under its category (the `bt_<category_initials>_<addon_name>` namespace is only for commands, tags and identifiers inside the addon)
 5. Use the latest stable Minecraft module versions and `min_engine_version`; experimental/beta APIs are not accepted
@@ -152,8 +152,8 @@ Install the monorepo with `yarn install`. Builder dependencies are managed by Ya
 
 Then, **open each addon as a standalone VSCode instance** and run commands from that directory:
 
-- **Watch mode** (live recompilation): `yarn run watch` (runs `bc-builder watch config.json default`)
-- **Build once**: `yarn run build` (runs `bc-builder build config.json build`)
+- **Watch mode** (live recompilation): `yarn run watch`
+- **Build once**: `yarn run build`
 - **Lint addon**: `yarn run lint` (runs `eslint .`)
 
 From the root directory, use these commands to manage the entire monorepo:
