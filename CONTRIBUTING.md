@@ -14,18 +14,17 @@ To get started with contributing, follow these steps:
 2. Clone the forked repository to your local machine.
 3. Install Git LFS if you haven't already (visit <https://git-lfs.com> for installation instructions).
 4. Run `yarn install` on the root to install all dependencies.
-5. Run `yarn regolith-install` to install Regolith filters and dependencies for all addons.
-6. Run `git config core.hooksPath .githooks` to enable Git pre-commit linting hooks.
-7. Run `git lfs install` to set up Git LFS for your repository.
-8. Create a new branch for your changes.
-9. Make your desired changes.
+5. Run `git config core.hooksPath .githooks` to enable Git pre-commit linting hooks.
+6. Run `git lfs install` to set up Git LFS for your repository.
+7. Create a new branch for your changes.
+8. Make your desired changes.
 
 Before making a pack make sure:
 
 - There is not an existing [Pull Request](https://github.com/BedrockTweaks/Files/pulls) for the same pack.
 - The pack is a confirmed [Issue](https://github.com/BedrockTweaks/Files/issues) or [Discussion](https://github.com/BedrockTweaks/Files/discussions)
 
-10. Test your changes thoroughly.
+9. Test your changes thoroughly.
 
 Pack testing requirements:
 
@@ -130,9 +129,9 @@ Repository tools use two spaces in JS and TS files to match their ESLint config.
 
 Addons are managed as Yarn workspace packages. To start working in addons you will need to have the following:
 
-- Node.js 25+ (<https://nodejs.org/en/>)
+- Node.js 26.13.0+ (<https://nodejs.org/en/>)
 - Yarn 4.10+ (automatically available after `yarn install`)
-- Regolith <https://bedrock-oss.github.io/regolith/>
+- `@bedrock-core/builder` (installed with the workspace dependencies)
 
 It is recommended to use VSCode with the suggested extensions. On opening the project you will be prompted to install them at the bottom
 right of the IDE.
@@ -149,17 +148,16 @@ Addons are built on the [bedrock-core](https://bedrock-core.drav.dev/) stack. Sc
 
 **Development workflow:**
 
-After installing the monorepo with `yarn install`, run `yarn regolith-install` once to set up Regolith filters and dependencies.
+Install the monorepo with `yarn install`. Builder dependencies are managed by Yarn.
 
 Then, **open each addon as a standalone VSCode instance** and run commands from that directory:
 
-- **Watch mode** (live recompilation): `yarn run dev` (runs `regolith watch`)
-- **Build once**: `yarn run build` (runs `regolith run build`)
+- **Watch mode** (live recompilation): `yarn run watch` (runs `bc-builder watch config.json default`)
+- **Build once**: `yarn run build` (runs `bc-builder build config.json build`)
 - **Lint addon**: `yarn run lint` (runs `eslint .`)
 
 From the root directory, use these commands to manage the entire monorepo:
 
-- **Install Regolith for all addons**: `yarn regolith-install`
 - **Build all addons**: `yarn build`
 - **Lint all addons**: `yarn lint`
 - **Typecheck all addons**: `yarn typecheck`
@@ -168,7 +166,7 @@ From the root directory, use these commands to manage the entire monorepo:
 **Before submitting PR:**
 
 - Lint the addon from its directory: `yarn run lint`
-- Bump versions in addon `package.json` and `addons/packs.json`
+- Bump the addon version in its `package.json` and BP/RP `manifest.json` (individual addon versions come from their manifests)
 - Test the addon in-game on at least 1 device
 
 #### GameTests
@@ -190,28 +188,7 @@ Each addon defines its GameTest command in its own `package.json`. In the Graves
 - Custom builder plugins must run on Node.js.
 - Addons should not have functions, prefer custom commands
 - All settings and interactions should be in-game or in server forms
-- Addons should have a basic `/bt:<addon_name> config` (TBD specifics discuss in discord) base command which should open a config server form
-- Addon could have extra commands for quick access if necessary for commodity (for example tpa) but prefer server forms, easier for normal users
-- The code in the template is an example it could be removed and changed as long as it follows the structure
-- Prefer interfaces to types.
-- Prefer functional programming over object-oriented programming.
-- Prefer `const` and `let` over `var`.
-
-#### Keys to change
-
-When making an addon from the template you should look for these keys and replace them
-
-```md
-<pack_name>
-<pack_category>
-<description>
-<author name/username>
-<bp_uuid>
-<data_module_uuid>
-<scripting_uuid>
-<rp_uuid>
-<resources_module_uuid>
-```
+- Addon could have extra commands for quick access if necessary for commodity (for example tpa) but prefer ui, easier for normal users
 
 If you notice any files not following the Style Guide feel free to open a PR.
 

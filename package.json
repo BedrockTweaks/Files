@@ -33,7 +33,7 @@
 		"typescript-eslint": "^8.60.1"
 	},
 	"engines": {
-		"node": ">=25.0.0"
+		"node": ">=26.13.0"
 	},
 	"repository": {
 		"type": "git",

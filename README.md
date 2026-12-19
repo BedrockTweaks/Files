@@ -36,6 +36,20 @@ Find setup instructions, the project layout, and GameTest commands in the [contr
 
 See [repository tool usage](CONTRIBUTING.md#repository-tools) for reports, flags, and validation commands.
 
+### GameTests
+
+Addons run their GameTests on one Bedrock Dedicated Server shared by the whole repository: the build
+is pinned in `bds-runner.json` and the server tree lives in `.bds/`, both at the repository root.
+
+```bash
+yarn bc-bds where             # which build is selected and where it lives
+yarn bc-bds fetch             # download and cache it
+yarn workspace @bedrock-tweaks/graves test
+```
+
+Each addon can also be tested from its own directory — `yarn test`, or `yarn gametest --tag <tag>`
+for a single group — and still uses the shared server.
+
 ## License
 
 By contributing to Bedrock Tweaks, you agree that your contributions will be licensed under the [License](LICENSE).
