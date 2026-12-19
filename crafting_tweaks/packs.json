@@ -1,9 +1,10 @@
 {
+	"$schema": "../schemas/packs.schema.json",
 	"section": "crafting_tweaks",
 	"version": [
 		1,
 		26,
-		20
+		70
 	],
 	"categories": [
 		{
@@ -69,11 +70,6 @@
 					"id": "powder_to_glass",
 					"name": "Powder to Glass",
 					"description": "Smelt all colors of Concrete Powder into their respective Stained Glass color"
-				},
-				{
-					"id": "wood_stripper",
-					"name": "Wood Stripper",
-					"description": "Allows you to strip logs and wood using a stonecutter"
 				}
 			]
 		},
@@ -107,6 +103,11 @@
 			"id": "craftables",
 			"name": "Craftables",
 			"packs": [
+				{
+					"id": "craftable_bundle_rabbit_hide",
+					"name": "Craftable Bundle (Rabbit Hide)",
+					"description": "Allows you to craft Bundles using Rabbit Hide"
+				},
 				{
 					"id": "craftable_gravel",
 					"name": "Craftable Gravel",
@@ -165,7 +166,5 @@
 				}
 			]
 		}
-	],
-	"combinations": [],
-	"deepMergeFiles": []
+	]
 }

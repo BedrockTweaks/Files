@@ -1,15 +1,16 @@
 {
 	"compilerOptions": {
-		"target": "ES2023",
+		"target": "esnext",
 		"module": "esnext",
-		"declaration": true,
+		"types": [],
+		"declaration": false,
 		"declarationMap": false,
 		"sourceMap": true,
-		"inlineSources": true,
-		"rootDir": "packs/BP/scripts",
 		"stripInternal": true,
 		"strict": true,
 		"moduleResolution": "bundler",
+		"allowImportingTsExtensions": true,
+		"noEmit": true,
 		"esModuleInterop": true,
 		"forceConsistentCasingInFileNames": true,
 		"skipLibCheck": true,
@@ -18,14 +19,24 @@
 		"removeComments": true,
 		"preserveConstEnums": true,
 		"noImplicitReturns": true,
-		"allowJs": false,
-		"resolveJsonModule": true
+		"allowJs": true,
+		"resolveJsonModule": true,
+		"rootDir": ".",
+		"jsx": "react-jsx",
+		"jsxImportSource": "@bedrock-core/ui",
+		"preserveSymlinks": true
 	},
 	"files": [
 		"packs/BP/scripts/main.ts"
 	],
 	"include": [
-		"packs/BP/scripts/**/*"
+		"packs/BP/scripts/**/*",
+		"packs/RP/ui/**/*",
+		"packs/BP/blocks/**/*",
+		"packs/BP/entities/**/*",
+		"packs/BP/items/**/*",
+		"packs/RP/texts/**/*.ts",
+		".bedrock-core/generated/**/*.d.ts"
 	],
 	"exclude": [
 		"node_modules",
