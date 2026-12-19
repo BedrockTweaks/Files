@@ -198,14 +198,14 @@ graveTestAsync('placement_impenetrable_config', async (test) => {
     // subscription on this exact path, and only a write to it refreshes that
     // cache. The cache is put back by hand below for the same reason — the
     // scope-wide restore withServerConfig does is not guaranteed to reach it.
-    config.server.extraImpenetrableBlocks.set([MinecraftBlockTypes.Water]);
+    config.world.extraImpenetrableBlocks.set([MinecraftBlockTypes.Water]);
     await test.idle(1);
 
     const after = solvePlacement(dimension, drowned, owner);
     const landed = blockAt(test, after.x, after.y, after.z);
 
     test.assert(landed !== MinecraftBlockTypes.Water, `layer 2: water was declared impenetrable, but the grave still landed in ${landed}`);
-    config.server.extraImpenetrableBlocks.set([]);
+    config.world.extraImpenetrableBlocks.set([]);
     await test.idle(1);
   });
 

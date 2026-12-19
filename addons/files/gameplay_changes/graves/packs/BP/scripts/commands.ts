@@ -1,6 +1,6 @@
 /**
  * Custom commands. The registered Bedrock Core apps provide their shared
- * config, guide and catalog surfaces; these commands are the addon's own, and
+ * config and guide surfaces; these commands are the addon's own, and
  * the namespace is taken from `core.id` — never spelled by hand.
  *
  * Command callbacks may not touch the world, so every action defers into
@@ -20,8 +20,8 @@ import { graveDirectory as graves } from './storage/documents';
 import { GRAVE_KEY_ITEM } from './constants';
 import { forcePurge, isForcePurgeRunning, pendingTombstones, purgeGraves } from './storage/purge';
 import { disableAddon, enableAddon, isAddonDisabled } from './death/keepInventory';
-import { openAdminPanel, openGraveList } from '../ui/navigation';
-import { i18n } from '../i18n';
+import { openAdminPanel, openGraveList } from '../../RP/ui/navigation';
+import { i18n } from '../../RP/texts';
 import { isPlayer } from './util';
 
 const ADMIN_ACTIONS = ['panel', 'purge', 'purgestatus', 'forcepurge', 'enable', 'disable', 'forcedisable'] as const;
@@ -162,7 +162,7 @@ export function initCommands(): void {
       const count = Math.min(Math.max(amount ?? 1, 1), 16);
 
       system.run(() => {
-        if (!config.server.access.graveKeyEnabled.get()) {
+        if (!config.world.access.graveKeyEnabled.get()) {
           player?.sendMessage(i18n.forPlayer(player).t($ => $.cmd.keyDisabled));
 
           return;

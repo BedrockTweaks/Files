@@ -8,7 +8,7 @@ import { updateGraveContainer } from '../open/container';
 import { core } from '../registration';
 import { graveDocuments, graveDirectory, graveRecords } from '../storage/documents';
 import { reconcileGrave } from '../storage/reconcile';
-import { setWaypointVisibility } from '../../ui/waypoints';
+import { setWaypointVisibility } from '../../../RP/ui/waypoints';
 import {
   LOCKED_TICKS, TAG_STATE, arrive, die, giveItem, graveOf, graveTestAsync,
   must, padWorld, revive, withServerConfig,

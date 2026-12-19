@@ -167,7 +167,7 @@ graveTestAsync('state_despawn_sweep', async (test) => {
     // so ageing the record is the same thing as ageing the grave, and it keeps
     // the test to one sweep interval instead of one despawn period.
     updateRecord({ ...record, diedAt: Date.now() - 60_000 });
-    config.server.lifetime.despawnSeconds.set(1);
+    config.world.lifetime.despawnSeconds.set(1);
 
     // The sweep runs every SWEEP_INTERVAL_TICKS (200); give it two turns.
     await test.idle(420);

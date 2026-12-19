@@ -1,14 +1,15 @@
-import { graveDirectory, graveRecords } from '../scripts/storage/documents';
+import { graveDirectory, graveRecords } from '../../BP/scripts/storage/documents';
 import { Panel, Screen, Scroll, Text, useExit, useObservable, type JSX } from '@bedrock-core/ui';
-import { Button, Card, Divider, Header, theme } from '@bedrock-core/ui/ore-styled';
+import { Button, Divider, Header, theme } from '@bedrock-core/ui/ore-styled';
 import { isOperator } from '@bedrock-core/server';
 import { back } from '@bedrock-core/ui/navigation';
 import { world } from '@minecraft/server';
 
-import { graveEntity, removeGrave } from '../scripts/lifecycle';
+import { graveEntity, removeGrave } from '../../BP/scripts/lifecycle';
 
-import { agoStr, causeText, dimensionOf, dimName, posStr } from '../scripts/util';
-import { i18n } from '../i18n';
+import { agoStr, causeText, dimensionOf, dimName, posStr } from '../../BP/scripts/util';
+import { i18n } from '../texts';
+import { GravePage } from './layout';
 import { openGraveList } from './navigation';
 
 const { spacing } = theme.tokens;
@@ -68,7 +69,7 @@ export default function GraveDetailScreen({ playerId, graveId }: GraveDetailScre
 
   return (
     <Screen>
-      <Card flex={1} minHeight={0} maxHeight={'100%'} flexDirection={'column'} padding={0} gap={0}>
+      <GravePage>
         <Header title={i18n.key($ => $.detail.title)} onBack={goBack} onClose={exit} flexShrink={0} />
         <Panel flex={1} minHeight={0} flexDirection={'column'} padding={spacing.sm} gap={spacing.sm}>
           <Scroll flex={1} minHeight={0}>
@@ -86,17 +87,19 @@ export default function GraveDetailScreen({ playerId, graveId }: GraveDetailScre
               <Text wordBreak={'break-word'} maxLength={48}>{record?.purge && bound ? `§c${bound.t($ => $.detail.pendingPurge)}` : ''}</Text>
             </Panel>
           </Scroll>
-          <Divider liveVisible visible={admin} />
-          <Panel liveVisible visible={admin} flexShrink={0} flexDirection={'row'} gap={spacing.md}>
-            <Button flex={1} enabled={record !== undefined} onPress={teleport}>
-              <Text textAlign={'center'}>{i18n.raw($ => $.detail.teleport)}</Text>
-            </Button>
-            <Button flex={1} variant={'danger'} enabled={record !== undefined} onPress={purge}>
-              <Text textAlign={'center'}>{i18n.raw($ => $.detail.purge)}</Text>
-            </Button>
+          <Panel liveVisible visible={admin} flexShrink={0} flexDirection={'column'} gap={spacing.sm}>
+            <Divider width={'100%'} />
+            <Panel flexDirection={'row'} gap={spacing.md}>
+              <Button flex={1} enabled={record !== undefined} onPress={teleport}>
+                <Text textAlign={'center'}>{i18n.raw($ => $.detail.teleport)}</Text>
+              </Button>
+              <Button flex={1} variant={'danger'} enabled={record !== undefined} onPress={purge}>
+                <Text textAlign={'center'}>{i18n.raw($ => $.detail.purge)}</Text>
+              </Button>
+            </Panel>
           </Panel>
         </Panel>
-      </Card>
+      </GravePage>
     </Screen>
   );
 }

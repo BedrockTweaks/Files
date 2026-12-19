@@ -6,6 +6,8 @@
  * while dealing zero damage — the ONLY removal path is entity.remove() from
  * script. /kill does not work on graves; that is intended.
  */
+import type { EntityDocument } from '@bedrock-core/bedrock-types';
+
 export default {
   'format_version': '1.21.0',
   'minecraft:entity': {
@@ -56,4 +58,4 @@ export default {
       'minecraft:conditional_bandwidth_optimization': {},
     },
   },
-} satisfies Entity;
+} satisfies EntityDocument;

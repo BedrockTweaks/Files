@@ -4,10 +4,11 @@
  * descriptions are i18n keys resolved in each player's language. The exported
  * type describes the addon's config accessor.
  */
-import { i18n } from '../i18n';
+
+import { i18n } from '../../RP/texts';
 
 export const configDef = {
-  server: {
+  world: {
     access: {
       $label: i18n.key($ => $.config.groups.access.label),
       $description: i18n.key($ => $.config.groups.access.desc),
@@ -130,8 +131,6 @@ export const configDef = {
         description: i18n.key($ => $.config.floatOnLava.desc),
       },
     },
-    // At the scope root, beside only sections, so the config UI gives it a
-    // real list editor instead of the stranded-in-a-form chat fallback.
     extraRepellingEntities: {
       type: 'list',
       maxItems: 64,

@@ -12,7 +12,7 @@ const SWEEP_INTERVAL_TICKS = 200; // every 10 s — despawn granularity is secon
 
 export function initDespawn(): void {
   system.runInterval(() => {
-    const seconds = config.server.lifetime.despawnSeconds.get();
+    const seconds = config.world.lifetime.despawnSeconds.get();
 
     if (seconds <= 0) {
       return;

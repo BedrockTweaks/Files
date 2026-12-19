@@ -8,7 +8,7 @@ import type { Entity, Player } from '@minecraft/server';
 import { config } from '../registration';
 import { GRAVE_KEY_ITEM } from '../constants';
 import { graveDocuments } from '../storage/documents';
-import { i18n } from '../../i18n';
+import { i18n } from '../../../RP/texts';
 
 export interface AuthResult {
   allowed: boolean;
@@ -29,7 +29,7 @@ export const authorize = (player: Player, grave: Entity): AuthResult => {
     return { allowed: true, needsKey: false };
   }
 
-  const access = config.server.access.get();
+  const access = config.world.access.get();
 
   if (access.allowRobbing) {
     return { allowed: true, needsKey: false };

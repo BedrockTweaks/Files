@@ -189,7 +189,7 @@ const fallbackToSpawn = (owner: Player): Placement => {
 
 export function solvePlacement(dim: Dimension, start: Vector3, owner: Player): Placement {
   const { min, max } = dim.heightRange; // rows 2, 3, 12 — never hardcode ±64/320
-  const protection = config.server.protection.get();
+  const protection = config.world.protection.get();
 
   const base = {
     x: Math.floor(start.x),
@@ -219,7 +219,7 @@ export function solvePlacement(dim: Dimension, start: Vector3, owner: Player): P
 function solveDownward(
   dim: Dimension,
   free: Vector3,
-  protection: ReturnType<typeof config.server.protection.get>,
+  protection: ReturnType<typeof config.world.protection.get>,
   min: number,
   max: number,
 ): Placement {

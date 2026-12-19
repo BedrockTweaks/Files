@@ -10,7 +10,7 @@
  */
 import './main';
 import './tests';
-import { graveScreen } from '../ui/grave_container';
+import { graveScreen } from '../../RP/ui/grave_container';
 
 // GameTest can invalidate a simulated player before its delayed initial-spawn
 // event is delivered. The production container runtime correctly serves real

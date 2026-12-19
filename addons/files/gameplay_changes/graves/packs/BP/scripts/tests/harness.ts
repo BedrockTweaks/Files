@@ -523,8 +523,8 @@ export function todo(name: string, plan: string, options: TestOptions = {}): Reg
 
 // ─── Config ────────────────────────────────────────────────────────────────────
 
-type ServerConfig = ReturnType<typeof config.server.get>;
-type ServerConfigPatch = Parameters<typeof config.server.patch>[0];
+type ServerConfig = ReturnType<typeof config.world.get>;
+type ServerConfigPatch = Parameters<typeof config.world.patch>[0];
 
 /** One promise chain, so only one config-mutating body runs at a time. */
 let chain: Promise<unknown> = Promise.resolve();
@@ -552,14 +552,14 @@ export function withServerConfig<T>(test: Test, overrides: ServerConfigPatch, bo
       throw new Error('timed out waiting for the config lock — raise maxTicks on this test, or run one group at a time');
     }
 
-    const snapshot: ServerConfig = config.server.get();
+    const snapshot: ServerConfig = config.world.get();
 
-    config.server.patch(overrides);
+    config.world.patch(overrides);
 
     try {
       return await body();
     } finally {
-      config.server.set(snapshot);
+      config.world.set(snapshot);
     }
   });
 }
