@@ -7,7 +7,7 @@
 		"uuid": "b3dcb4e4-69cb-4088-8ff3-2313367c42b8",
 		"pack_scope": "world",
 		"version": "1.0.0",
-		"min_engine_version": "1.26.50"
+		"min_engine_version": "1.26.70"
 	},
 	"modules": [
 		{
@@ -34,11 +34,11 @@
 		},
 		{
 			"module_name": "@minecraft/server",
-			"version": "2.10.0"
+			"version": "2.12.0"
 		},
 		{
 			"module_name": "@minecraft/server-ui",
-			"version": "2.2.0"
+			"version": "2.4.0"
 		}
 	],
 	"metadata": {
