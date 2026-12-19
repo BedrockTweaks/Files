@@ -2,6 +2,7 @@ const itemAliases: Record<string, string> = {
   'minecraft:bricks': 'minecraft:brick_block',
   'minecraft:end_stone_bricks': 'minecraft:end_bricks',
   'minecraft:flowering_azalea_leaves': 'minecraft:flowering_azalea',
+  'minecraft:jack_o_lantern': 'minecraft:lit_pumpkin',
   'minecraft:magma_block': 'minecraft:magma',
   'minecraft:melon': 'minecraft:melon_block',
   'minecraft:nether_bricks': 'minecraft:nether_brick',

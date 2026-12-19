@@ -279,8 +279,12 @@ Must be one of the following:
 
 ##### Scope tag
 
-The scope will always be (files). It indicates this is a commit to
-the [Bedrock Tweaks Files](https://github.com/Bedrock-Tweaks/Bedrock-Tweaks-Files) repository.
+Prefer the scope that matches the affected section.
+
+- `rp` for resource packs
+- `addons` for addons
+- `ct` for crafting tweaks
+- `files` for shared tooling, repository-wide changes or changes across sections
 
 ##### Title tag
 
@@ -303,7 +307,7 @@ feat/bedrock_edition_title
 ```
 
 ```md
-feat(files): Bedrock Edition Title
+feat(rp): Bedrock Edition Title
 
 Add a Bedrock Edition Logo to the Minecraft Title.
 ```
@@ -313,7 +317,7 @@ update/alternate_bedrock
 ```
 
 ```md
-update(files): Alternate Bedrock
+update(rp): Alternate Bedrock
 
 Updated pack to 1.21.0
 ```
@@ -323,7 +327,7 @@ update/terrain
 ```
 
 ```md
-update(files): Terrain
+update(rp): Terrain
 
 Updated all terrain packs to 1.21.0
 ```
@@ -333,9 +337,29 @@ fix/clearer_water
 ```
 
 ```md
-fix(files): Clearer water
+fix(rp): Clearer water
 
 Fixed pack making end sky bright
+```
+
+```md
+update/mini_blocks
+```
+
+```md
+update(addons): Mini Blocks
+
+Refresh the Mini Blocks catalog and stonecutter recipes.
+```
+
+```md
+feat/unpackable_magma
+```
+
+```md
+feat(ct): Unpackable Magma
+
+Allow magma blocks to be crafted back into magma creams.
 ```
 
 ```md

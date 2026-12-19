@@ -39,7 +39,7 @@ Test builds write to `.cache/test/` with the combined trader table. The individu
 
 ## Guides
 
-Each guide lives in its content resource pack under `guides/en_US/`. The owning behavior pack links to that pack and to the shared @bedrock-core UI resource pack 1.16.0.
+Each guide lives in its content resource pack under `guides/en_US/`. The owning behavior pack links to that pack and to the shared @bedrock-core UI resource pack 1.17.0.
 
 | Content | Command |
 | --- | --- |
@@ -78,13 +78,13 @@ Run `yarn data:prepare` in this workspace to regenerate `data/catalog.json` and 
 yarn data:prepare "C:/path/to/VanillaTweaks_UNZIP_ME.zip"
 ```
 
-Pass a Vanilla Tweaks archive to update the saved source and regenerate the catalog. Preparation fetches textures whose dimensions are missing from the registry. Run `yarn assets:fetch` to verify or fetch the pack PNGs.
+Pass a Vanilla Tweaks archive to update the saved source and regenerate the catalog. Preparation fetches textures whose dimensions are missing from the registry. Run `yarn assets:fetch` to verify or fetch the pack PNGs. The source and local checksums for customized textures are pinned in `data/upstream/texture-overrides.json`.
 
 The trader templates import the pinned Bedrock table from `data/upstream/wandering-trader.json`. Update its source tag and commit, then run `yarn data:prepare --refresh-trader` to refresh the table.
 
 ## Current coverage
 
-The catalog contains 209 miniblocks, 209 mob heads, and 29 Hermit heads. It supplies 209 stonecutter recipes and 190 miniblock plus 29 Hermit trades.
+The catalog contains 305 miniblocks, 209 mob heads, and 29 Hermit heads. It supplies 301 stonecutter recipes and 190 miniblock plus 29 Hermit trades.
 
 More Mob Heads adds drops alongside vanilla loot for 82 mob tables. Core evaluates ordered variants, conditional skins, and the original chances for an unenchanted weapon and Looting I through III. Exact names select the Toast rabbit and jeb_ sheep pools. Sheep color tables retain their individual chances. Villager professions use the current Bedrock villager and zombie villager entities. The Killer Bunny variant remains exclusive to Java.
 

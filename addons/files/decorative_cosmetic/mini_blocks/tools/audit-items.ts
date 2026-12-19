@@ -5,8 +5,8 @@ const items = new Set<string>(Object.values(MinecraftItemTypes));
 
 // Check the source items before the pack generators apply Bedrock aliases.
 // Recipe outputs and trade rewards are add-on items.
-const used = new Set(vanillaTweaks.catalog.entries.flatMap(({ recipe, offers }) => [
-  ...(recipe ? [recipe.ingredient] : []),
+const used = new Set(vanillaTweaks.catalog.entries.flatMap(({ recipes, offers }) => [
+  ...(recipes ?? []).map(recipe => recipe.ingredient),
   ...(offers ?? []).flatMap(offer => offer.wants.map(want => want.item)),
 ]));
 const unknownItems = [...used].filter(item => !items.has(item)).sort();

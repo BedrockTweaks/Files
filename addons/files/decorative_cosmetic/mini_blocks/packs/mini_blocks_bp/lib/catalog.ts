@@ -20,6 +20,6 @@ export interface Decoration {
   kind: string;
   name: string;
   textureSize?: { width: number; height: number };
-  recipe?: Recipe;
+  recipes?: Recipe[];
   offers?: Offer[];
 }

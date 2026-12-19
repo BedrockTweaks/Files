@@ -79,7 +79,7 @@ for (const drop of modifiers) {
 
 const textures = await prepareTextureRecords(entries);
 const catalog: PreparedDecoration[] = entries.map((entry) => {
-  const { id, kind, name, recipe, offers } = entry;
+  const { id, kind, name, recipes, offers } = entry;
   const texture = textures[entry.texture];
 
   if (!texture) {
@@ -93,7 +93,10 @@ const catalog: PreparedDecoration[] = entries.map((entry) => {
     kind,
     name,
     textureSize: width === 64 && height === 64 ? undefined : { width, height },
-    recipe: recipe && { ...recipe, ingredient: bedrockItem(recipe.ingredient) },
+    recipes: recipes?.map(recipe => ({
+      ...recipe,
+      ingredient: bedrockItem(recipe.ingredient),
+    })),
     offers: offers?.map(offer => ({
       ...offer,
       wants: offer.wants.map(want => ({ ...want, item: bedrockItem(want.item) })),

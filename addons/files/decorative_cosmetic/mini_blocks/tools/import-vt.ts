@@ -110,10 +110,12 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
 
   function add(
     kind: ContentKind,
-    name: JsonValue | undefined,
+    itemName: JsonValue | undefined,
     texture: string | undefined,
     source: string,
   ): SourceEntry {
+    const name = typeof itemName === 'string' ? itemName : jsonObject(itemName)?.fallback;
+
     if (typeof name !== 'string' || !texture) {
       throw new Error(`Missing head definition: ${source}`);
     }
@@ -174,14 +176,14 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
           file,
         );
 
-        if (entry.recipe) {
-          throw new Error(`Duplicate recipe for ${entry.id}: ${file}`);
+        if (entry.recipes?.some(item => item.ingredient === recipe.ingredient)) {
+          throw new Error(`Duplicate recipe ingredient for ${entry.id}: ${file}`);
         }
 
-        entry.recipe = {
+        (entry.recipes ??= []).push({
           ingredient: recipe.ingredient,
           count: typeof result.count === 'number' ? result.count : undefined,
-        };
+        });
       }
     } else if (archiveName.startsWith('more mob heads ')) {
       const prefix = 'data/more_mob_heads/loot_table/';
@@ -292,9 +294,19 @@ export function importArchive(bytes: Uint8Array): ImportedArchive {
 
   const catalogEntries = [...entries.values()].sort((a, b) => a.id.localeCompare(b.id));
 
+  for (const entry of catalogEntries) {
+    // Keep the unwaxed copper recipe first to preserve its primary recipe ID.
+    entry.recipes?.sort((a, b) => {
+      const aWaxed = Number(a.ingredient.startsWith('minecraft:waxed_'));
+      const bWaxed = Number(b.ingredient.startsWith('minecraft:waxed_'));
+
+      return aWaxed - bWaxed || a.ingredient.localeCompare(b.ingredient);
+    });
+  }
+
   if (
     packs.length !== 4
-    || !catalogEntries.some(entry => entry.recipe)
+    || !catalogEntries.some(entry => entry.recipes?.length)
     || !Object.keys(mobLoot).length
     || !offerCounts.blocks
     || !offerCounts.hermits

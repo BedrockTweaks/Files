@@ -28,11 +28,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/bedrock-types@link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/bedrock-types@link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/bedrock-types@npm:26.50.5, @bedrock-core/bedrock-types@npm:~26.50.5":
+  version: 26.50.5
+  resolution: "@bedrock-core/bedrock-types@npm:26.50.5"
+  checksum: 10c0/f41c622046b4a239dbcdbf77b77f1d577f3e509491665d715a2f7620481d3870c971d5ed0a6512aeb4b4eef2ab6ea9d55581eea9a19253fa169915e9722c87ce
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/builder-bundler@npm:0.2.0":
   version: 0.2.0
@@ -46,12 +47,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder-generator@link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder-generator@link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/builder-generator@npm:0.2.0":
   version: 0.2.0
   resolution: "@bedrock-core/builder-generator@npm:0.2.0"
@@ -62,6 +57,15 @@ __metadata:
     prettier: "npm:^3.2.5"
     typescript-native: "npm:typescript@7.1.0-beta"
   checksum: 10c0/bd6340acabaaf4f49dcc8c19ffc60b61f99507075e7844ad81eb1f3388fa6247cb4c6a583a8173f5f0832eed9ca198d543ea7a2a563e5bb11ac7d890d275e13f
+  languageName: node
+  linkType: hard
+
+"@bedrock-core/builder-generator@npm:1.0.0-beta.1":
+  version: 1.0.0-beta.1
+  resolution: "@bedrock-core/builder-generator@npm:1.0.0-beta.1"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+  checksum: 10c0/f5ecd535a8db094d963ee9317adfa0ce4ef61a8473b77af1db8b3b00f0aaacfb89717bcbb7d61bf9600df2d147b36eef4c819b692f1d3db741eff352727a29c5
   languageName: node
   linkType: hard
 
@@ -160,15 +164,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder@portal:../../../../../../Minecraft/Proyectos/@bedrock-core/builder::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/builder@portal:../../../../../../Minecraft/Proyectos/@bedrock-core/builder::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/builder@npm:1.0.0-beta.1":
+  version: 1.0.0-beta.1
+  resolution: "@bedrock-core/builder@npm:1.0.0-beta.1"
   dependencies:
     rolldown: "npm:1.4.0"
   bin:
-    bc-builder: ./src/cli.ts
+    bc-builder: dist/src/cli.js
+  checksum: 10c0/f6a92b063fa3bd418682415035bd622ada3b04fdece398320a60f39e29f4f5bd673e257e55dc9549c9651712499b02435152e5a71dab01b472a266073e6a79c5
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/catalog@npm:0.3.1":
   version: 0.3.1
@@ -201,9 +206,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/cli@npm:0.13.0":
-  version: 0.13.0
-  resolution: "@bedrock-core/cli@npm:0.13.0"
+"@bedrock-core/cli@npm:0.13.1":
+  version: 0.13.1
+  resolution: "@bedrock-core/cli@npm:0.13.1"
   dependencies:
     chalk: "npm:^5.6.2"
     commander: "npm:^14.0.3"
@@ -213,7 +218,7 @@ __metadata:
     validate-npm-package-name: "npm:^7.0.2"
   bin:
     cli: dist/index.js
-  checksum: 10c0/67732b7d1addb019cdf592831f99845e2887487c04593a7ad479d8130222cd0b587cc3ce99e173806d7af7fdd24032705377b26fc3e67cc79f620cbbc41eb774
+  checksum: 10c0/db192073044f8878f0c66576b6b3790749a98cbbd6e9306479dcbbfc571af5b5bbb45409c0c1472ab1918e3745766faf086e9d48dcaf0bad3536497617765f42
   languageName: node
   linkType: hard
 
@@ -268,12 +273,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/guides@link:../../../../../../Minecraft/Proyectos/@bedrock-core/apps/packages/guides::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/guides@link:../../../../../../Minecraft/Proyectos/@bedrock-core/apps/packages/guides::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/guides@npm:0.4.1":
   version: 0.4.1
   resolution: "@bedrock-core/guides@npm:0.4.1"
@@ -302,11 +301,51 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/i18n@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/i18n@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/guides@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@bedrock-core/guides@npm:0.5.0"
+  dependencies:
+    mdast-util-definitions: "npm:^6.0.0"
+    mdast-util-to-string: "npm:^4.0.0"
+    picomatch: "npm:^4.0.2"
+    remark-directive: "npm:^4.0.0"
+    remark-frontmatter: "npm:^5.0.0"
+    remark-gfm: "npm:^4.0.1"
+    remark-mdx: "npm:^3.1.0"
+    remark-parse: "npm:^11.0.0"
+    unified: "npm:^11.0.5"
+    yaml: "npm:^2.8.0"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@bedrock-core/i18n": ^0.3.0 || ^0.4.0
+    "@bedrock-core/navigation": ^0.15.0 || ^0.16.0
+    "@bedrock-core/ore-styled": ^0.11.3 || ^0.12.0 || ^0.13.0
+    "@bedrock-core/server-runtime": ^0.3.0 || ^0.4.0 || ^0.5.0
+    "@bedrock-core/ui": ^0.15.0 || ^0.16.0 || ^0.17.0
+    "@bedrock-core/ui-compiler": ^0.4.0 || ^0.5.0
+    "@bedrock-core/ui-runtime": ^0.16.0 || ^0.17.0
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
+    "@bedrock-core/i18n":
+      optional: true
+    "@bedrock-core/navigation":
+      optional: true
+    "@bedrock-core/ore-styled":
+      optional: true
+    "@bedrock-core/server-runtime":
+      optional: true
+    "@bedrock-core/ui":
+      optional: true
+    "@bedrock-core/ui-compiler":
+      optional: true
+    "@bedrock-core/ui-runtime":
+      optional: true
+  checksum: 10c0/03dfd8a6cf52026d45636c57a79cc728e7c70948f4a1cf6d2364697707bd0c0f5a1f62d21a46afb5a591b09dd0110ddcbbfbd4c256d3a06642a0d5040d5ff8d3
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/i18n@npm:0.3.0, @bedrock-core/i18n@npm:^0.3.0":
   version: 0.3.0
@@ -317,11 +356,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/navigation@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/navigation::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/navigation@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/navigation::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/i18n@npm:0.4.0, @bedrock-core/i18n@npm:^0.4.0":
+  version: 0.4.0
+  resolution: "@bedrock-core/i18n@npm:0.4.0"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
+  checksum: 10c0/29f0d60a1791a8b7fdb34c94f2713a958b7887e512424c429f322e5e43279b2876da89a9aa612af726c9fb904f4c4ffd08e0eed8b3b452ea79ee848f39fdb725
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/navigation@npm:0.14.0":
   version: 0.14.0
@@ -343,6 +390,27 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@bedrock-core/navigation@npm:0.16.0":
+  version: 0.16.0
+  resolution: "@bedrock-core/navigation@npm:0.16.0"
+  dependencies:
+    "@bedrock-core/observable": "npm:^1.1.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.0"
+  peerDependencies:
+    "@bedrock-core/i18n": ^0.3.0 || ^0.4.0
+    "@bedrock-core/server-runtime": ^0.3.0 || ^0.4.0 || ^0.5.0
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  peerDependenciesMeta:
+    "@bedrock-core/i18n":
+      optional: true
+    "@bedrock-core/server-runtime":
+      optional: true
+  checksum: 10c0/f2aca28124298f5fd6a9f2e09b695ad943cccd1c65d6654d4003a4f9f6d6cdf819c5e93ed7a4a843f5e16de5117fa734954dbf60728af7000b58d3cfee9d1243
+  languageName: node
+  linkType: hard
+
 "@bedrock-core/observable@npm:1.1.0, @bedrock-core/observable@npm:^1.1.0":
   version: 1.1.0
   resolution: "@bedrock-core/observable@npm:1.1.0"
@@ -358,12 +426,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ore-styled@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ore-styled::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/ore-styled@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ore-styled::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
-  languageName: node
-  linkType: soft
-
 "@bedrock-core/ore-styled@npm:0.11.3":
   version: 0.11.3
   resolution: "@bedrock-core/ore-styled@npm:0.11.3"
@@ -375,11 +437,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/server-runtime@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/server-runtime@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/ore-styled@npm:0.13.0":
+  version: 0.13.0
+  resolution: "@bedrock-core/ore-styled@npm:0.13.0"
+  peerDependencies:
+    "@bedrock-core/i18n": ^0.3.0 || ^0.4.0
+    "@bedrock-core/navigation": ^0.16.0
+    "@bedrock-core/ui-runtime": ^0.17.0
+  checksum: 10c0/04a2814809d187f1dcf087b49fc1c460678a8cc55c21855f8369dfd27220154e3d2ca6b6b8bdc87d346490c404802543e2a2df31acea08c2cef418eb97f8fc97
   languageName: node
-  linkType: soft
+  linkType: hard
+
+"@bedrock-core/server-plugin@npm:0.1.1":
+  version: 0.1.1
+  resolution: "@bedrock-core/server-plugin@npm:0.1.1"
+  dependencies:
+    "@bedrock-core/bedrock-types": "npm:~26.50.5"
+    typescript-native: "npm:typescript@7.1.0-beta"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@bedrock-core/server-runtime": ^0.5.0
+  checksum: 10c0/e96a7e9d9744319153b67ee7961d07d632f906738f739800a54c68e94595495db044f7f105f552b5ef2bd6597d3363c95b8d1a3cfc1aa1f454ff5868e0fdf626
+  languageName: node
+  linkType: hard
 
 "@bedrock-core/server-runtime@npm:0.3.0":
   version: 0.3.0
@@ -394,11 +474,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/server@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/server@link:../../../../../../Minecraft/Proyectos/@bedrock-core/server::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/server-runtime@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@bedrock-core/server-runtime@npm:0.5.0"
+  dependencies:
+    "@bedrock-core/bedrock-types": "npm:~26.50.5"
+    "@bedrock-core/observable": "npm:^1.1.0"
+    "@bedrock-core/sync": "npm:^2.1.1"
+  peerDependencies:
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  checksum: 10c0/ca50015ab54c52f6d19fe4c3339df40ace1e6a9c130d44ab02547e0fd265a3780a7d14f64a5152624ca39c771c57e3757962a55ac4c57b6f21d492c6721a7aff
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/server@npm:0.3.0":
   version: 0.3.0
@@ -408,6 +496,23 @@ __metadata:
   peerDependencies:
     "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
   checksum: 10c0/f14f5fdc2ba7e5b7e093b17376487c11455de8005b5effbd3bbf8871866d2dcd19d12312f9196277e734f7bdb10bb8bae9dcf11365b732fc4f3ac5152dd2e821
+  languageName: node
+  linkType: hard
+
+"@bedrock-core/server@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@bedrock-core/server@npm:0.5.0"
+  dependencies:
+    "@bedrock-core/server-plugin": "npm:0.1.1"
+    "@bedrock-core/server-runtime": "npm:0.5.0"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
+  checksum: 10c0/f42aa91137006ce298dc314fc1228ee2aabf78a9bcef2d752e7786ac2c3a660210e155db808f4f028d944c3d54a8b6ac86cacde5378c7525ab88846669f03cb2
   languageName: node
   linkType: hard
 
@@ -422,11 +527,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ui-compiler@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-compiler::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/ui-compiler@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-compiler::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/sync@npm:^2.1.1":
+  version: 2.1.1
+  resolution: "@bedrock-core/sync@npm:2.1.1"
+  dependencies:
+    "@bedrock-core/observable": "npm:^1.1.0"
+  peerDependencies:
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  checksum: 10c0/d0b07808facc2bace0c5e015a24cab2a048bc2e5ee7e566229ab14659958404591234bb5be0bbed0e5b6a665d09f4fca05cf0e788d7e547b4a29435de34cc5c4
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/ui-compiler@npm:0.3.2":
   version: 0.3.2
@@ -445,11 +556,22 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ui-runtime@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-runtime::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/ui-runtime@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-runtime::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/ui-compiler@npm:0.5.0":
+  version: 0.5.0
+  resolution: "@bedrock-core/ui-compiler@npm:0.5.0"
+  dependencies:
+    "@bedrock-core/flexbox": "npm:1.0.3"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.0"
+    typescript-native: "npm:typescript@7.1.0-beta"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+  checksum: 10c0/3b6a8a253580ab021d38dfbe16eef4fbf550efee512ee384d72b0ef3ebd0b0d8443e833b8293016b0f747c06d840fb64d4073b042f4a3739c497aeb6f37704d3
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/ui-runtime@npm:0.15.0":
   version: 0.15.0
@@ -471,11 +593,24 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/ui@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks":
-  version: 0.0.0-use.local
-  resolution: "@bedrock-core/ui@link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui::locator=%40bedrock-tweaks%2Fmini_blocks%40workspace%3Aaddons%2Ffiles%2Fdecorative_cosmetic%2Fmini_blocks"
+"@bedrock-core/ui-runtime@npm:0.17.0":
+  version: 0.17.0
+  resolution: "@bedrock-core/ui-runtime@npm:0.17.0"
+  dependencies:
+    "@bedrock-core/flexbox": "npm:1.0.3"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/observable": "npm:^1.1.0"
+  peerDependencies:
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+    vitest: ^4.1.5
+  peerDependenciesMeta:
+    vitest:
+      optional: true
+  checksum: 10c0/879fb11fd70ea7887aaf4e4fe1f7089d7b0cc4210a39c06f877df30004acbdde6b53291091e883d9bf0cc2d41f8b6d63ed1fc2456247e38a471adba389a6abbd
   languageName: node
-  linkType: soft
+  linkType: hard
 
 "@bedrock-core/ui@npm:0.15.0":
   version: 0.15.0
@@ -500,6 +635,34 @@ __metadata:
     eslint-plugin-react-hooks:
       optional: true
   checksum: 10c0/95717b7186becbcc789007008c3415ebc9e676b1eb393c957b3d128c027b65bd3f7776415d0cb8f3cd156884b721451d92cbe78b260167670f4ce2878377c710
+  languageName: node
+  linkType: hard
+
+"@bedrock-core/ui@npm:0.17.0":
+  version: 0.17.0
+  resolution: "@bedrock-core/ui@npm:0.17.0"
+  dependencies:
+    "@bedrock-core/flexbox": "npm:1.0.3"
+    "@bedrock-core/i18n": "npm:^0.4.0"
+    "@bedrock-core/navigation": "npm:0.16.0"
+    "@bedrock-core/ore-styled": "npm:0.13.0"
+    "@bedrock-core/ui-compiler": "npm:0.5.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.0"
+  peerDependencies:
+    "@bedrock-core/builder": ^1.0.0-beta.1
+    "@minecraft/server": ">=2.9.0 || >=2.10.0-0 || >=2.13.0-0"
+    "@minecraft/server-ui": "*"
+    "@minecraft/vanilla-data": 1.26.50 || 1.26.60 || 1.26.70 || 1.26.70-preview.26
+    eslint: ^10.3.0
+    eslint-plugin-react-hooks: 7.1.1
+  peerDependenciesMeta:
+    "@bedrock-core/builder":
+      optional: true
+    eslint:
+      optional: true
+    eslint-plugin-react-hooks:
+      optional: true
+  checksum: 10c0/a7e6aac90ea23bd65d2bfb4d01fd46e07bb1e1dba8eb23811704da729c45f20cd7bc3341e698df8a367b7b191cc1f36bda1e6dea6a2dca766afb1e5df6167e7b
   languageName: node
   linkType: hard
 
@@ -536,18 +699,18 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@bedrock-tweaks/mini_blocks@workspace:addons/files/decorative_cosmetic/mini_blocks"
   dependencies:
-    "@bedrock-core/bedrock-types": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/bedrock-types"
-    "@bedrock-core/builder": "portal:../../../../../../Minecraft/Proyectos/@bedrock-core/builder"
-    "@bedrock-core/builder-generator": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/builder/packages/generator"
-    "@bedrock-core/guides": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/apps/packages/guides"
-    "@bedrock-core/i18n": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/i18n"
-    "@bedrock-core/navigation": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/navigation"
-    "@bedrock-core/ore-styled": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ore-styled"
-    "@bedrock-core/server": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/server"
-    "@bedrock-core/server-runtime": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime"
-    "@bedrock-core/ui": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui"
-    "@bedrock-core/ui-compiler": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-compiler"
-    "@bedrock-core/ui-runtime": "link:../../../../../../Minecraft/Proyectos/@bedrock-core/ui/packages/ui-runtime"
+    "@bedrock-core/bedrock-types": "npm:26.50.5"
+    "@bedrock-core/builder": "npm:1.0.0-beta.1"
+    "@bedrock-core/builder-generator": "npm:1.0.0-beta.1"
+    "@bedrock-core/guides": "npm:0.5.0"
+    "@bedrock-core/i18n": "npm:0.4.0"
+    "@bedrock-core/navigation": "npm:0.16.0"
+    "@bedrock-core/ore-styled": "npm:0.13.0"
+    "@bedrock-core/server": "npm:0.5.0"
+    "@bedrock-core/server-runtime": "npm:0.5.0"
+    "@bedrock-core/ui": "npm:0.17.0"
+    "@bedrock-core/ui-compiler": "npm:0.5.0"
+    "@bedrock-core/ui-runtime": "npm:0.17.0"
     "@eslint/js": "npm:^10.0.1"
     "@eslint/json": "npm:^2.0.0"
     "@minecraft/common": "npm:1.3.0"
@@ -556,6 +719,7 @@ __metadata:
     "@minecraft/server-ui": "npm:2.2.0"
     "@minecraft/vanilla-data": "npm:1.26.50"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
+    "@types/picomatch": "npm:^4.0.2"
     eslint: "npm:^10.4.1"
     eslint-plugin-minecraft-linting: "npm:^2.0.12"
     fflate: "npm:0.8.2"
@@ -1252,6 +1416,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@types/picomatch@npm:^4.0.2":
+  version: 4.0.3
+  resolution: "@types/picomatch@npm:4.0.3"
+  checksum: 10c0/974107ec98ea9a8b437f36bdf6ac9c57772fd66d9d746e43f6da2a7b97f6e03bc48226e5cdf2beb0b73b7a843cf486e7336ae15ab9017e47287dcb49d78499a2
+  languageName: node
+  linkType: hard
+
 "@types/prompts@npm:2.4.9":
   version: 2.4.9
   resolution: "@types/prompts@npm:2.4.9"
@@ -1807,7 +1978,7 @@ __metadata:
   resolution: "bedrock-tweaks@workspace:."
   dependencies:
     "@bedrock-core/bds-runner": "npm:1.0.1"
-    "@bedrock-core/cli": "npm:0.13.0"
+    "@bedrock-core/cli": "npm:0.13.1"
     "@eslint/js": "npm:^10.0.1"
     "@stylistic/eslint-plugin": "npm:^5.10.0"
     "@types/node": "npm:25.9.9"

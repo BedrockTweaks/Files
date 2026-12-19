@@ -23,7 +23,7 @@
 	},
 	"devDependencies": {
 		"@bedrock-core/bds-runner": "1.0.1",
-		"@bedrock-core/cli": "0.13.0",
+		"@bedrock-core/cli": "0.13.1",
 		"@eslint/js": "^10.0.1",
 		"@stylistic/eslint-plugin": "^5.10.0",
 		"@types/node": "25.9.9",

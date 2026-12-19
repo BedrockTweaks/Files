@@ -4317,13 +4317,20 @@
     "name": "Mason Villager Head"
   },
   {
+    "id": "mini_acacia_leaves",
+    "kind": "miniblock",
+    "name": "Mini Acacia Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:acacia_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_acacia_log",
     "kind": "miniblock",
     "name": "Mini Acacia Log",
-    "recipe": {
-      "ingredient": "minecraft:acacia_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 106,
@@ -4343,13 +4350,37 @@
     ]
   },
   {
+    "id": "mini_acacia_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Acacia Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:acacia_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_acacia_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Acacia Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:acacia_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_acacia_planks",
     "kind": "miniblock",
     "name": "Mini Acacia Planks",
-    "recipe": {
-      "ingredient": "minecraft:acacia_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:acacia_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 100,
@@ -4372,10 +4403,12 @@
     "id": "mini_amethyst_block",
     "kind": "miniblock",
     "name": "Mini Amethyst Block",
-    "recipe": {
-      "ingredient": "minecraft:amethyst_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:amethyst_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 163,
@@ -4398,10 +4431,12 @@
     "id": "mini_ancient_debris",
     "kind": "miniblock",
     "name": "Mini Ancient Debris",
-    "recipe": {
-      "ingredient": "minecraft:ancient_debris",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:ancient_debris",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 115,
@@ -4424,10 +4459,12 @@
     "id": "mini_andesite",
     "kind": "miniblock",
     "name": "Mini Andesite",
-    "recipe": {
-      "ingredient": "minecraft:andesite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:andesite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 89,
@@ -4450,10 +4487,12 @@
     "id": "mini_azalea_leaves",
     "kind": "miniblock",
     "name": "Mini Azalea Leaves",
-    "recipe": {
-      "ingredient": "minecraft:azalea_leaves",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:azalea_leaves",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 158,
@@ -4476,10 +4515,6 @@
     "id": "mini_bamboo_block",
     "kind": "miniblock",
     "name": "Mini Bamboo Block",
-    "recipe": {
-      "ingredient": "minecraft:bamboo_block",
-      "count": 8
-    },
     "offers": [
       {
         "order": 183,
@@ -4499,13 +4534,37 @@
     ]
   },
   {
+    "id": "mini_bamboo_block_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Bamboo Block (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:bamboo_block",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_bamboo_block_vertical",
+    "kind": "miniblock",
+    "name": "Mini Bamboo Block (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:bamboo_block",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_bamboo_planks",
     "kind": "miniblock",
     "name": "Mini Bamboo Planks",
-    "recipe": {
-      "ingredient": "minecraft:bamboo_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:bamboo_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 184,
@@ -4528,10 +4587,12 @@
     "id": "mini_barrel",
     "kind": "miniblock",
     "name": "Mini Barrel",
-    "recipe": {
-      "ingredient": "minecraft:barrel",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:barrel",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 136,
@@ -4554,10 +4615,6 @@
     "id": "mini_basalt",
     "kind": "miniblock",
     "name": "Mini Basalt",
-    "recipe": {
-      "ingredient": "minecraft:basalt",
-      "count": 8
-    },
     "offers": [
       {
         "order": 124,
@@ -4577,13 +4634,37 @@
     ]
   },
   {
+    "id": "mini_basalt_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Basalt (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:basalt",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_basalt_vertical",
+    "kind": "miniblock",
+    "name": "Mini Basalt (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:basalt",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_bee_nest",
     "kind": "miniblock",
     "name": "Mini Bee Nest",
-    "recipe": {
-      "ingredient": "minecraft:bee_nest",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:bee_nest",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 143,
@@ -4606,10 +4687,12 @@
     "id": "mini_beehive",
     "kind": "miniblock",
     "name": "Mini Beehive",
-    "recipe": {
-      "ingredient": "minecraft:beehive",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:beehive",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 144,
@@ -4629,13 +4712,20 @@
     ]
   },
   {
+    "id": "mini_birch_leaves",
+    "kind": "miniblock",
+    "name": "Mini Birch Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:birch_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_birch_log",
     "kind": "miniblock",
     "name": "Mini Birch Log",
-    "recipe": {
-      "ingredient": "minecraft:birch_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 103,
@@ -4655,13 +4745,37 @@
     ]
   },
   {
+    "id": "mini_birch_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Birch Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:birch_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_birch_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Birch Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:birch_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_birch_planks",
     "kind": "miniblock",
     "name": "Mini Birch Planks",
-    "recipe": {
-      "ingredient": "minecraft:birch_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:birch_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 97,
@@ -4684,10 +4798,12 @@
     "id": "mini_black_concrete",
     "kind": "miniblock",
     "name": "Mini Black Concrete",
-    "recipe": {
-      "ingredient": "minecraft:black_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:black_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 22,
@@ -4707,13 +4823,37 @@
     ]
   },
   {
+    "id": "mini_black_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Black Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:black_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_black_wool",
+    "kind": "miniblock",
+    "name": "Mini Black Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:black_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_blackstone",
     "kind": "miniblock",
     "name": "Mini Blackstone",
-    "recipe": {
-      "ingredient": "minecraft:blackstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:blackstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 117,
@@ -4736,10 +4876,12 @@
     "id": "mini_blast_furnace",
     "kind": "miniblock",
     "name": "Mini Blast Furnace",
-    "recipe": {
-      "ingredient": "minecraft:blast_furnace",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:blast_furnace",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 139,
@@ -4762,10 +4904,12 @@
     "id": "mini_blue_concrete",
     "kind": "miniblock",
     "name": "Mini Blue Concrete",
-    "recipe": {
-      "ingredient": "minecraft:blue_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:blue_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 18,
@@ -4785,13 +4929,37 @@
     ]
   },
   {
+    "id": "mini_blue_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Blue Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:blue_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_blue_wool",
+    "kind": "miniblock",
+    "name": "Mini Blue Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:blue_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_bone_block",
     "kind": "miniblock",
     "name": "Mini Bone Block",
-    "recipe": {
-      "ingredient": "minecraft:bone_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:bone_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 135,
@@ -4811,13 +4979,26 @@
     ]
   },
   {
+    "id": "mini_bookshelf",
+    "kind": "miniblock",
+    "name": "Mini Bookshelf",
+    "recipes": [
+      {
+        "ingredient": "minecraft:bookshelf",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_brain_coral",
     "kind": "miniblock",
     "name": "Mini Brain Coral",
-    "recipe": {
-      "ingredient": "minecraft:brain_coral_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:brain_coral_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 49,
@@ -4840,10 +5021,12 @@
     "id": "mini_bricks",
     "kind": "miniblock",
     "name": "Mini Bricks",
-    "recipe": {
-      "ingredient": "minecraft:brick_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:brick_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 24,
@@ -4866,10 +5049,12 @@
     "id": "mini_brown_concrete",
     "kind": "miniblock",
     "name": "Mini Brown Concrete",
-    "recipe": {
-      "ingredient": "minecraft:brown_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:brown_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 19,
@@ -4889,13 +5074,37 @@
     ]
   },
   {
+    "id": "mini_brown_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Brown Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:brown_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_brown_wool",
+    "kind": "miniblock",
+    "name": "Mini Brown Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:brown_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_bubble_coral",
     "kind": "miniblock",
     "name": "Mini Bubble Coral",
-    "recipe": {
-      "ingredient": "minecraft:bubble_coral_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:bubble_coral_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 50,
@@ -4918,10 +5127,12 @@
     "id": "mini_calcite",
     "kind": "miniblock",
     "name": "Mini Calcite",
-    "recipe": {
-      "ingredient": "minecraft:calcite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:calcite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 154,
@@ -4944,10 +5155,12 @@
     "id": "mini_cartography_table",
     "kind": "miniblock",
     "name": "Mini Cartography Table",
-    "recipe": {
-      "ingredient": "minecraft:cartography_table",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cartography_table",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 141,
@@ -4967,13 +5180,31 @@
     ]
   },
   {
+    "id": "mini_carved_pumpkin",
+    "kind": "miniblock",
+    "name": "Mini Carved Pumpkin",
+    "recipes": [
+      {
+        "ingredient": "minecraft:carved_pumpkin",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_cherry_leaves",
     "kind": "miniblock",
     "name": "Mini Cherry Leaves",
-    "recipe": {
-      "ingredient": "minecraft:cherry_leaves",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cherry_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_cherry_leaves_698b38aebe7c",
+    "kind": "miniblock",
+    "name": "Mini Cherry Leaves",
     "offers": [
       {
         "order": 189,
@@ -4996,10 +5227,6 @@
     "id": "mini_cherry_log",
     "kind": "miniblock",
     "name": "Mini Cherry Log",
-    "recipe": {
-      "ingredient": "minecraft:cherry_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 186,
@@ -5019,13 +5246,37 @@
     ]
   },
   {
+    "id": "mini_cherry_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Cherry Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cherry_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_cherry_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Cherry Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cherry_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_cherry_planks",
     "kind": "miniblock",
     "name": "Mini Cherry Planks",
-    "recipe": {
-      "ingredient": "minecraft:cherry_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cherry_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 185,
@@ -5048,10 +5299,21 @@
     "id": "mini_chest",
     "kind": "miniblock",
     "name": "Mini Chest",
-    "recipe": {
-      "ingredient": "minecraft:chest",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:chest",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:trapped_chest",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_chest_d5c6dc2bbf51",
+    "kind": "miniblock",
+    "name": "Mini Chest",
     "offers": [
       {
         "order": 4,
@@ -5074,10 +5336,12 @@
     "id": "mini_chiseled_bookshelf",
     "kind": "miniblock",
     "name": "Mini Chiseled Bookshelf",
-    "recipe": {
-      "ingredient": "minecraft:chiseled_bookshelf",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:chiseled_bookshelf",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 187,
@@ -5100,10 +5364,12 @@
     "id": "mini_chiseled_nether_bricks",
     "kind": "miniblock",
     "name": "Mini Chiseled Nether Bricks",
-    "recipe": {
-      "ingredient": "minecraft:chiseled_nether_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:chiseled_nether_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 123,
@@ -5126,10 +5392,12 @@
     "id": "mini_chiseled_polished_blackstone",
     "kind": "miniblock",
     "name": "Mini Chiseled Polished Blackstone",
-    "recipe": {
-      "ingredient": "minecraft:chiseled_polished_blackstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:chiseled_polished_blackstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 120,
@@ -5152,10 +5420,12 @@
     "id": "mini_chiseled_stone_bricks",
     "kind": "miniblock",
     "name": "Mini Chiseled Stone Bricks",
-    "recipe": {
-      "ingredient": "minecraft:chiseled_stone_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:chiseled_stone_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 93,
@@ -5175,13 +5445,37 @@
     ]
   },
   {
+    "id": "mini_cinnabar",
+    "kind": "miniblock",
+    "name": "Mini Cinnabar",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cinnabar",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_cinnabar_bricks",
+    "kind": "miniblock",
+    "name": "Mini Cinnabar Bricks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cinnabar_bricks",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_clay",
     "kind": "miniblock",
     "name": "Mini Clay",
-    "recipe": {
-      "ingredient": "minecraft:clay",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:clay",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 39,
@@ -5204,10 +5498,12 @@
     "id": "mini_coal_block",
     "kind": "miniblock",
     "name": "Mini Coal Block",
-    "recipe": {
-      "ingredient": "minecraft:coal_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:coal_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 74,
@@ -5230,10 +5526,12 @@
     "id": "mini_coal_ore",
     "kind": "miniblock",
     "name": "Mini Coal Ore",
-    "recipe": {
-      "ingredient": "minecraft:coal_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:coal_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 61,
@@ -5256,10 +5554,12 @@
     "id": "mini_cobbled_deepslate",
     "kind": "miniblock",
     "name": "Mini Cobbled Deepslate",
-    "recipe": {
-      "ingredient": "minecraft:cobbled_deepslate",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cobbled_deepslate",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 153,
@@ -5282,10 +5582,12 @@
     "id": "mini_cobblestone",
     "kind": "miniblock",
     "name": "Mini Cobblestone",
-    "recipe": {
-      "ingredient": "minecraft:cobblestone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cobblestone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 90,
@@ -5308,28 +5610,57 @@
     "id": "mini_copper_bulb",
     "kind": "miniblock",
     "name": "Mini Copper Bulb",
-    "recipe": {
-      "ingredient": "minecraft:copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_copper_bulb",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_copper_bulb_lit",
     "kind": "miniblock",
     "name": "Mini Copper Bulb (Lit)",
-    "recipe": {
-      "ingredient": "minecraft:copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_copper_bulb",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_copper_chest",
+    "kind": "miniblock",
+    "name": "Mini Copper Chest",
+    "recipes": [
+      {
+        "ingredient": "minecraft:copper_chest",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_copper_chest",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_copper_ore",
     "kind": "miniblock",
     "name": "Mini Copper Ore",
-    "recipe": {
-      "ingredient": "minecraft:copper_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:copper_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 172,
@@ -5352,19 +5683,23 @@
     "id": "mini_crafter",
     "kind": "miniblock",
     "name": "Mini Crafter",
-    "recipe": {
-      "ingredient": "minecraft:crafter",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:crafter",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_crafting_table",
     "kind": "miniblock",
     "name": "Mini Crafting Table",
-    "recipe": {
-      "ingredient": "minecraft:crafting_table",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:crafting_table",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 3,
@@ -5387,10 +5722,12 @@
     "id": "mini_crimson_nylium",
     "kind": "miniblock",
     "name": "Mini Crimson Nylium",
-    "recipe": {
-      "ingredient": "minecraft:crimson_nylium",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:crimson_nylium",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 107,
@@ -5413,10 +5750,12 @@
     "id": "mini_crimson_planks",
     "kind": "miniblock",
     "name": "Mini Crimson Planks",
-    "recipe": {
-      "ingredient": "minecraft:crimson_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:crimson_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 112,
@@ -5439,10 +5778,6 @@
     "id": "mini_crimson_stem",
     "kind": "miniblock",
     "name": "Mini Crimson Stem",
-    "recipe": {
-      "ingredient": "minecraft:crimson_stem",
-      "count": 8
-    },
     "offers": [
       {
         "order": 110,
@@ -5462,13 +5797,37 @@
     ]
   },
   {
+    "id": "mini_crimson_stem_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Crimson Stem (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:crimson_stem",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_crimson_stem_vertical",
+    "kind": "miniblock",
+    "name": "Mini Crimson Stem (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:crimson_stem",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_crying_obsidian",
     "kind": "miniblock",
     "name": "Mini Crying Obsidian",
-    "recipe": {
-      "ingredient": "minecraft:crying_obsidian",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:crying_obsidian",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 127,
@@ -5491,10 +5850,16 @@
     "id": "mini_cut_copper",
     "kind": "miniblock",
     "name": "Mini Cut Copper",
-    "recipe": {
-      "ingredient": "minecraft:cut_copper",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cut_copper",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_cut_copper",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 148,
@@ -5517,10 +5882,12 @@
     "id": "mini_cyan_concrete",
     "kind": "miniblock",
     "name": "Mini Cyan Concrete",
-    "recipe": {
-      "ingredient": "minecraft:cyan_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:cyan_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 16,
@@ -5540,13 +5907,42 @@
     ]
   },
   {
+    "id": "mini_cyan_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Cyan Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cyan_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_cyan_wool",
+    "kind": "miniblock",
+    "name": "Mini Cyan Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:cyan_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_dark_oak_leaves",
+    "kind": "miniblock",
+    "name": "Mini Dark Oak Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:dark_oak_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_dark_oak_log",
     "kind": "miniblock",
     "name": "Mini Dark Oak Log",
-    "recipe": {
-      "ingredient": "minecraft:dark_oak_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 105,
@@ -5566,13 +5962,37 @@
     ]
   },
   {
+    "id": "mini_dark_oak_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Dark Oak Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:dark_oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_dark_oak_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Dark Oak Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:dark_oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_dark_oak_planks",
     "kind": "miniblock",
     "name": "Mini Dark Oak Planks",
-    "recipe": {
-      "ingredient": "minecraft:dark_oak_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dark_oak_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 99,
@@ -5595,10 +6015,12 @@
     "id": "mini_dark_prismarine",
     "kind": "miniblock",
     "name": "Mini Dark Prismarine",
-    "recipe": {
-      "ingredient": "minecraft:dark_prismarine",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dark_prismarine",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 44,
@@ -5621,10 +6043,12 @@
     "id": "mini_deepslate",
     "kind": "miniblock",
     "name": "Mini Deepslate",
-    "recipe": {
-      "ingredient": "minecraft:deepslate",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 152,
@@ -5647,10 +6071,12 @@
     "id": "mini_deepslate_coal_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Coal Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_coal_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_coal_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 165,
@@ -5673,10 +6099,12 @@
     "id": "mini_deepslate_copper_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Copper Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_copper_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_copper_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 166,
@@ -5699,10 +6127,12 @@
     "id": "mini_deepslate_diamond_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Diamond Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_diamond_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_diamond_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 167,
@@ -5725,10 +6155,12 @@
     "id": "mini_deepslate_emerald_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Emerald Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_emerald_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_emerald_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 168,
@@ -5751,10 +6183,12 @@
     "id": "mini_deepslate_gold_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Gold Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_gold_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_gold_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 169,
@@ -5774,13 +6208,26 @@
     ]
   },
   {
+    "id": "mini_deepslate_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Deepslate (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_deepslate_iron_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Iron Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_iron_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_iron_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 170,
@@ -5803,10 +6250,12 @@
     "id": "mini_deepslate_lapis_lazuli_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Lapis Lazuli Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_lapis_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_lapis_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 155,
@@ -5829,10 +6278,12 @@
     "id": "mini_deepslate_redstone_ore",
     "kind": "miniblock",
     "name": "Mini Deepslate Redstone Ore",
-    "recipe": {
-      "ingredient": "minecraft:deepslate_redstone_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:deepslate_redstone_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 171,
@@ -5855,10 +6306,12 @@
     "id": "mini_diamond_block",
     "kind": "miniblock",
     "name": "Mini Diamond Block",
-    "recipe": {
-      "ingredient": "minecraft:diamond_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:diamond_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 72,
@@ -5881,10 +6334,12 @@
     "id": "mini_diamond_ore",
     "kind": "miniblock",
     "name": "Mini Diamond Ore",
-    "recipe": {
-      "ingredient": "minecraft:diamond_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:diamond_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 65,
@@ -5907,10 +6362,12 @@
     "id": "mini_diorite",
     "kind": "miniblock",
     "name": "Mini Diorite",
-    "recipe": {
-      "ingredient": "minecraft:diorite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:diorite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 88,
@@ -5937,10 +6394,12 @@
       "width": 64,
       "height": 32
     },
-    "recipe": {
-      "ingredient": "minecraft:dirt",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dirt",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 36,
@@ -5963,10 +6422,12 @@
     "id": "mini_dispenser",
     "kind": "miniblock",
     "name": "Mini Dispenser",
-    "recipe": {
-      "ingredient": "minecraft:dispenser",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dispenser",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 76,
@@ -5989,10 +6450,12 @@
     "id": "mini_dried_kelp_block",
     "kind": "miniblock",
     "name": "Mini Dried Kelp Block",
-    "recipe": {
-      "ingredient": "minecraft:dried_kelp_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dried_kelp_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 53,
@@ -6015,10 +6478,12 @@
     "id": "mini_dripstone_block",
     "kind": "miniblock",
     "name": "Mini Dripstone Block",
-    "recipe": {
-      "ingredient": "minecraft:dripstone_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dripstone_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 156,
@@ -6041,10 +6506,12 @@
     "id": "mini_dropper",
     "kind": "miniblock",
     "name": "Mini Dropper",
-    "recipe": {
-      "ingredient": "minecraft:dropper",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:dropper",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 77,
@@ -6067,10 +6534,12 @@
     "id": "mini_emerald_block",
     "kind": "miniblock",
     "name": "Mini Emerald Block",
-    "recipe": {
-      "ingredient": "minecraft:emerald_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:emerald_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 73,
@@ -6093,10 +6562,12 @@
     "id": "mini_emerald_ore",
     "kind": "miniblock",
     "name": "Mini Emerald Ore",
-    "recipe": {
-      "ingredient": "minecraft:emerald_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:emerald_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 67,
@@ -6119,10 +6590,12 @@
     "id": "mini_enchanting_table",
     "kind": "miniblock",
     "name": "Mini Enchanting Table",
-    "recipe": {
-      "ingredient": "minecraft:enchanting_table",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:enchanting_table",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 1,
@@ -6145,10 +6618,12 @@
     "id": "mini_end_stone",
     "kind": "miniblock",
     "name": "Mini End Stone",
-    "recipe": {
-      "ingredient": "minecraft:end_stone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:end_stone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 133,
@@ -6171,10 +6646,12 @@
     "id": "mini_end_stone_bricks",
     "kind": "miniblock",
     "name": "Mini End Stone Bricks",
-    "recipe": {
-      "ingredient": "minecraft:end_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:end_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 30,
@@ -6201,10 +6678,12 @@
       "width": 64,
       "height": 32
     },
-    "recipe": {
-      "ingredient": "minecraft:ender_chest",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:ender_chest",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 0,
@@ -6227,28 +6706,61 @@
     "id": "mini_exposed_copper_bulb",
     "kind": "miniblock",
     "name": "Mini Exposed Copper Bulb",
-    "recipe": {
-      "ingredient": "minecraft:exposed_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:exposed_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_exposed_copper_bulb",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_exposed_copper_bulb_lit",
     "kind": "miniblock",
     "name": "Mini Exposed Copper Bulb (Lit)",
-    "recipe": {
-      "ingredient": "minecraft:exposed_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:exposed_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_exposed_copper_bulb",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_exposed_copper_chest",
+    "kind": "miniblock",
+    "name": "Mini Exposed Copper Chest",
+    "recipes": [
+      {
+        "ingredient": "minecraft:exposed_copper_chest",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_exposed_copper_chest",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_exposed_cut_copper",
     "kind": "miniblock",
     "name": "Mini Exposed Cut Copper",
-    "recipe": {
-      "ingredient": "minecraft:exposed_cut_copper",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:exposed_cut_copper",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_exposed_cut_copper",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 149,
@@ -6271,10 +6783,12 @@
     "id": "mini_fire_coral",
     "kind": "miniblock",
     "name": "Mini Fire Coral",
-    "recipe": {
-      "ingredient": "minecraft:fire_coral_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:fire_coral_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 51,
@@ -6297,10 +6811,12 @@
     "id": "mini_fletching_table",
     "kind": "miniblock",
     "name": "Mini Fletching Table",
-    "recipe": {
-      "ingredient": "minecraft:fletching_table",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:fletching_table",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 140,
@@ -6323,10 +6839,12 @@
     "id": "mini_flowering_azalea_leaves",
     "kind": "miniblock",
     "name": "Mini Flowering Azalea Leaves",
-    "recipe": {
-      "ingredient": "minecraft:flowering_azalea",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:flowering_azalea",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 159,
@@ -6349,10 +6867,12 @@
     "id": "mini_furnace",
     "kind": "miniblock",
     "name": "Mini Furnace",
-    "recipe": {
-      "ingredient": "minecraft:furnace",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:furnace",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 2,
@@ -6375,10 +6895,12 @@
     "id": "mini_gilded_blackstone",
     "kind": "miniblock",
     "name": "Mini Gilded Blackstone",
-    "recipe": {
-      "ingredient": "minecraft:gilded_blackstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:gilded_blackstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 121,
@@ -6401,10 +6923,12 @@
     "id": "mini_glowstone",
     "kind": "miniblock",
     "name": "Mini Glowstone",
-    "recipe": {
-      "ingredient": "minecraft:glowstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:glowstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 60,
@@ -6427,10 +6951,12 @@
     "id": "mini_gold_block",
     "kind": "miniblock",
     "name": "Mini Gold Block",
-    "recipe": {
-      "ingredient": "minecraft:gold_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:gold_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 70,
@@ -6453,10 +6979,12 @@
     "id": "mini_gold_ore",
     "kind": "miniblock",
     "name": "Mini Gold Ore",
-    "recipe": {
-      "ingredient": "minecraft:gold_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:gold_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 63,
@@ -6479,10 +7007,12 @@
     "id": "mini_granite",
     "kind": "miniblock",
     "name": "Mini Granite",
-    "recipe": {
-      "ingredient": "minecraft:granite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:granite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 87,
@@ -6505,10 +7035,12 @@
     "id": "mini_grass_block",
     "kind": "miniblock",
     "name": "Mini Grass Block",
-    "recipe": {
-      "ingredient": "minecraft:grass_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:grass_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 35,
@@ -6531,10 +7063,12 @@
     "id": "mini_gravel",
     "kind": "miniblock",
     "name": "Mini Gravel",
-    "recipe": {
-      "ingredient": "minecraft:gravel",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:gravel",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 34,
@@ -6557,10 +7091,12 @@
     "id": "mini_gray_concrete",
     "kind": "miniblock",
     "name": "Mini Gray Concrete",
-    "recipe": {
-      "ingredient": "minecraft:gray_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:gray_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 14,
@@ -6580,13 +7116,37 @@
     ]
   },
   {
+    "id": "mini_gray_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Gray Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:gray_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_gray_wool",
+    "kind": "miniblock",
+    "name": "Mini Gray Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:gray_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_green_concrete",
     "kind": "miniblock",
     "name": "Mini Green Concrete",
-    "recipe": {
-      "ingredient": "minecraft:green_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:green_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 20,
@@ -6606,13 +7166,37 @@
     ]
   },
   {
+    "id": "mini_green_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Green Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:green_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_green_wool",
+    "kind": "miniblock",
+    "name": "Mini Green Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:green_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_hay_bale",
     "kind": "miniblock",
     "name": "Mini Hay Bale",
-    "recipe": {
-      "ingredient": "minecraft:hay_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:hay_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 43,
@@ -6635,10 +7219,12 @@
     "id": "mini_honey_block",
     "kind": "miniblock",
     "name": "Mini Honey Block",
-    "recipe": {
-      "ingredient": "minecraft:honey_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:honey_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 130,
@@ -6661,10 +7247,12 @@
     "id": "mini_honeycomb_block",
     "kind": "miniblock",
     "name": "Mini Honeycomb Block",
-    "recipe": {
-      "ingredient": "minecraft:honeycomb_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:honeycomb_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 145,
@@ -6687,10 +7275,12 @@
     "id": "mini_horn_coral",
     "kind": "miniblock",
     "name": "Mini Horn Coral",
-    "recipe": {
-      "ingredient": "minecraft:horn_coral_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:horn_coral_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 52,
@@ -6713,10 +7303,12 @@
     "id": "mini_iron_block",
     "kind": "miniblock",
     "name": "Mini Iron Block",
-    "recipe": {
-      "ingredient": "minecraft:iron_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:iron_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 71,
@@ -6739,10 +7331,12 @@
     "id": "mini_iron_ore",
     "kind": "miniblock",
     "name": "Mini Iron Ore",
-    "recipe": {
-      "ingredient": "minecraft:iron_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:iron_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 62,
@@ -6762,13 +7356,26 @@
     ]
   },
   {
+    "id": "mini_jack_o_lantern",
+    "kind": "miniblock",
+    "name": "Mini Jack o'Lantern",
+    "recipes": [
+      {
+        "ingredient": "minecraft:lit_pumpkin",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_jukebox",
     "kind": "miniblock",
     "name": "Mini Jukebox",
-    "recipe": {
-      "ingredient": "minecraft:jukebox",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:jukebox",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 6,
@@ -6788,13 +7395,20 @@
     ]
   },
   {
+    "id": "mini_jungle_leaves",
+    "kind": "miniblock",
+    "name": "Mini Jungle Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:jungle_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_jungle_log",
     "kind": "miniblock",
     "name": "Mini Jungle Log",
-    "recipe": {
-      "ingredient": "minecraft:jungle_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 104,
@@ -6814,13 +7428,37 @@
     ]
   },
   {
+    "id": "mini_jungle_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Jungle Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:jungle_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_jungle_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Jungle Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:jungle_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_jungle_planks",
     "kind": "miniblock",
     "name": "Mini Jungle Planks",
-    "recipe": {
-      "ingredient": "minecraft:jungle_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:jungle_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 98,
@@ -6843,10 +7481,12 @@
     "id": "mini_lapis_lazuli_block",
     "kind": "miniblock",
     "name": "Mini Lapis Lazuli Block",
-    "recipe": {
-      "ingredient": "minecraft:lapis_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:lapis_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 69,
@@ -6869,10 +7509,12 @@
     "id": "mini_lapis_lazuli_ore",
     "kind": "miniblock",
     "name": "Mini Lapis Lazuli Ore",
-    "recipe": {
-      "ingredient": "minecraft:lapis_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:lapis_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 64,
@@ -6895,10 +7537,12 @@
     "id": "mini_light_blue_concrete",
     "kind": "miniblock",
     "name": "Mini Light Blue Concrete",
-    "recipe": {
-      "ingredient": "minecraft:light_blue_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_blue_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 10,
@@ -6918,13 +7562,37 @@
     ]
   },
   {
+    "id": "mini_light_blue_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Light Blue Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_blue_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_light_blue_wool",
+    "kind": "miniblock",
+    "name": "Mini Light Blue Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_blue_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_light_gray_concrete",
     "kind": "miniblock",
     "name": "Mini Light Gray Concrete",
-    "recipe": {
-      "ingredient": "minecraft:light_gray_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_gray_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 15,
@@ -6944,13 +7612,37 @@
     ]
   },
   {
+    "id": "mini_light_gray_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Light Gray Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_gray_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_light_gray_wool",
+    "kind": "miniblock",
+    "name": "Mini Light Gray Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:light_gray_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_lime_concrete",
     "kind": "miniblock",
     "name": "Mini Lime Concrete",
-    "recipe": {
-      "ingredient": "minecraft:lime_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:lime_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 12,
@@ -6970,13 +7662,31 @@
     ]
   },
   {
+    "id": "mini_lime_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Lime Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:lime_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_lime_wool",
+    "kind": "miniblock",
+    "name": "Mini Lime Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:lime_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_lit_redstone_lamp",
     "kind": "miniblock",
     "name": "Mini Lit Redstone Lamp",
-    "recipe": {
-      "ingredient": "minecraft:redstone_lamp",
-      "count": 8
-    },
     "offers": [
       {
         "order": 109,
@@ -6999,10 +7709,12 @@
     "id": "mini_lodestone",
     "kind": "miniblock",
     "name": "Mini Lodestone",
-    "recipe": {
-      "ingredient": "minecraft:lodestone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:lodestone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 146,
@@ -7025,10 +7737,12 @@
     "id": "mini_loom",
     "kind": "miniblock",
     "name": "Mini Loom",
-    "recipe": {
-      "ingredient": "minecraft:loom",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:loom",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 137,
@@ -7051,10 +7765,12 @@
     "id": "mini_magenta_concrete",
     "kind": "miniblock",
     "name": "Mini Magenta Concrete",
-    "recipe": {
-      "ingredient": "minecraft:magenta_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:magenta_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 9,
@@ -7074,13 +7790,31 @@
     ]
   },
   {
+    "id": "mini_magenta_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Magenta Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:magenta_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_magenta_wool",
+    "kind": "miniblock",
+    "name": "Mini Magenta Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:magenta_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_magma",
     "kind": "miniblock",
     "name": "Mini Magma",
-    "recipe": {
-      "ingredient": "minecraft:magma",
-      "count": 8
-    },
     "offers": [
       {
         "order": 55,
@@ -7100,13 +7834,31 @@
     ]
   },
   {
+    "id": "mini_magma_block",
+    "kind": "miniblock",
+    "name": "Mini Magma Block",
+    "recipes": [
+      {
+        "ingredient": "minecraft:magma",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_mangrove_leaves",
+    "kind": "miniblock",
+    "name": "Mini Mangrove Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:mangrove_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_mangrove_log",
     "kind": "miniblock",
     "name": "Mini Mangrove Log",
-    "recipe": {
-      "ingredient": "minecraft:mangrove_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 175,
@@ -7126,13 +7878,37 @@
     ]
   },
   {
+    "id": "mini_mangrove_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Mangrove Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:mangrove_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_mangrove_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Mangrove Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:mangrove_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_mangrove_planks",
     "kind": "miniblock",
     "name": "Mini Mangrove Planks",
-    "recipe": {
-      "ingredient": "minecraft:mangrove_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:mangrove_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 174,
@@ -7155,10 +7931,12 @@
     "id": "mini_melon",
     "kind": "miniblock",
     "name": "Mini Melon",
-    "recipe": {
-      "ingredient": "minecraft:melon_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:melon_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 41,
@@ -7181,10 +7959,12 @@
     "id": "mini_moss_block",
     "kind": "miniblock",
     "name": "Mini Moss Block",
-    "recipe": {
-      "ingredient": "minecraft:moss_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:moss_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 173,
@@ -7207,10 +7987,12 @@
     "id": "mini_mossy_cobblestone",
     "kind": "miniblock",
     "name": "Mini Mossy Cobblestone",
-    "recipe": {
-      "ingredient": "minecraft:mossy_cobblestone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:mossy_cobblestone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 91,
@@ -7233,10 +8015,12 @@
     "id": "mini_mud",
     "kind": "miniblock",
     "name": "Mini Mud",
-    "recipe": {
-      "ingredient": "minecraft:mud",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:mud",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 179,
@@ -7259,10 +8043,12 @@
     "id": "mini_mud_bricks",
     "kind": "miniblock",
     "name": "Mini Mud Bricks",
-    "recipe": {
-      "ingredient": "minecraft:mud_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:mud_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 181,
@@ -7285,10 +8071,12 @@
     "id": "mini_mycelium",
     "kind": "miniblock",
     "name": "Mini Mycelium",
-    "recipe": {
-      "ingredient": "minecraft:mycelium",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:mycelium",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 38,
@@ -7311,10 +8099,12 @@
     "id": "mini_nether_bricks",
     "kind": "miniblock",
     "name": "Mini Nether Bricks",
-    "recipe": {
-      "ingredient": "minecraft:nether_brick",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:nether_brick",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 58,
@@ -7337,10 +8127,12 @@
     "id": "mini_nether_gold_ore",
     "kind": "miniblock",
     "name": "Mini Nether Gold Ore",
-    "recipe": {
-      "ingredient": "minecraft:nether_gold_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:nether_gold_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 116,
@@ -7363,10 +8155,12 @@
     "id": "mini_nether_quartz_ore",
     "kind": "miniblock",
     "name": "Mini Nether Quartz Ore",
-    "recipe": {
-      "ingredient": "minecraft:quartz_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:quartz_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 68,
@@ -7389,10 +8183,12 @@
     "id": "mini_nether_wart_block",
     "kind": "miniblock",
     "name": "Mini Nether Wart Block",
-    "recipe": {
-      "ingredient": "minecraft:nether_wart_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:nether_wart_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 54,
@@ -7415,10 +8211,12 @@
     "id": "mini_netherite_block",
     "kind": "miniblock",
     "name": "Mini Netherite Block",
-    "recipe": {
-      "ingredient": "minecraft:netherite_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:netherite_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 114,
@@ -7441,10 +8239,12 @@
     "id": "mini_netherrack",
     "kind": "miniblock",
     "name": "Mini Netherrack",
-    "recipe": {
-      "ingredient": "minecraft:netherrack",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:netherrack",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 59,
@@ -7464,13 +8264,20 @@
     ]
   },
   {
+    "id": "mini_oak_leaves",
+    "kind": "miniblock",
+    "name": "Mini Oak Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:oak_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_oak_log",
     "kind": "miniblock",
     "name": "Mini Oak Log",
-    "recipe": {
-      "ingredient": "minecraft:oak_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 101,
@@ -7490,13 +8297,37 @@
     ]
   },
   {
+    "id": "mini_oak_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Oak Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_oak_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Oak Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_oak_planks",
     "kind": "miniblock",
     "name": "Mini Oak Planks",
-    "recipe": {
-      "ingredient": "minecraft:oak_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:oak_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 95,
@@ -7519,10 +8350,12 @@
     "id": "mini_observer",
     "kind": "miniblock",
     "name": "Mini Observer",
-    "recipe": {
-      "ingredient": "minecraft:observer",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:observer",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 78,
@@ -7545,10 +8378,12 @@
     "id": "mini_obsidian",
     "kind": "miniblock",
     "name": "Mini Obsidian",
-    "recipe": {
-      "ingredient": "minecraft:obsidian",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:obsidian",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 23,
@@ -7571,10 +8406,12 @@
     "id": "mini_ochre_froglight",
     "kind": "miniblock",
     "name": "Mini Ochre Froglight",
-    "recipe": {
-      "ingredient": "minecraft:ochre_froglight",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:ochre_froglight",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 176,
@@ -7597,10 +8434,12 @@
     "id": "mini_orange_concrete",
     "kind": "miniblock",
     "name": "Mini Orange Concrete",
-    "recipe": {
-      "ingredient": "minecraft:orange_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:orange_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 8,
@@ -7623,37 +8462,94 @@
     "id": "mini_orange_poplar_leaves",
     "kind": "miniblock",
     "name": "Mini Orange Poplar Leaves",
-    "recipe": {
-      "ingredient": "minecraft:orange_poplar_leaves",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:orange_poplar_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_orange_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Orange Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:orange_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_orange_wool",
+    "kind": "miniblock",
+    "name": "Mini Orange Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:orange_wool",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_oxidized_copper_bulb",
     "kind": "miniblock",
     "name": "Mini Oxidized Copper Bulb",
-    "recipe": {
-      "ingredient": "minecraft:oxidized_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:oxidized_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_oxidized_copper_bulb",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_oxidized_copper_bulb_lit",
     "kind": "miniblock",
     "name": "Mini Oxidized Copper Bulb (Lit)",
-    "recipe": {
-      "ingredient": "minecraft:oxidized_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:oxidized_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_oxidized_copper_bulb",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_oxidized_copper_chest",
+    "kind": "miniblock",
+    "name": "Mini Oxidized Copper Chest",
+    "recipes": [
+      {
+        "ingredient": "minecraft:oxidized_copper_chest",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_oxidized_copper_chest",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_oxidized_cut_copper",
     "kind": "miniblock",
     "name": "Mini Oxidized Cut Copper",
-    "recipe": {
-      "ingredient": "minecraft:oxidized_cut_copper",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:oxidized_cut_copper",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_oxidized_cut_copper",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 151,
@@ -7676,10 +8572,12 @@
     "id": "mini_packed_ice",
     "kind": "miniblock",
     "name": "Mini Packed Ice",
-    "recipe": {
-      "ingredient": "minecraft:packed_ice",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:packed_ice",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 40,
@@ -7702,10 +8600,12 @@
     "id": "mini_packed_mud",
     "kind": "miniblock",
     "name": "Mini Packed Mud",
-    "recipe": {
-      "ingredient": "minecraft:packed_mud",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:packed_mud",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 180,
@@ -7728,37 +8628,67 @@
     "id": "mini_pale_moss_block",
     "kind": "miniblock",
     "name": "Mini Pale Moss Block",
-    "recipe": {
-      "ingredient": "minecraft:pale_moss_block",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:pale_moss_block",
+        "count": 8
+      }
+    ]
   },
   {
-    "id": "mini_pale_oak_log",
+    "id": "mini_pale_oak_leaves",
     "kind": "miniblock",
-    "name": "Mini Pale Oak Log",
-    "recipe": {
-      "ingredient": "minecraft:pale_oak_log",
-      "count": 8
-    }
+    "name": "Mini Pale Oak Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:pale_oak_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_pale_oak_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Pale Oak Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:pale_oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_pale_oak_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Pale Oak Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:pale_oak_log",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_pale_oak_planks",
     "kind": "miniblock",
     "name": "Mini Pale Oak Planks",
-    "recipe": {
-      "ingredient": "minecraft:pale_oak_planks",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:pale_oak_planks",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_pearlescent_froglight",
     "kind": "miniblock",
     "name": "Mini Pearlescent Froglight",
-    "recipe": {
-      "ingredient": "minecraft:pearlescent_froglight",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:pearlescent_froglight",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 178,
@@ -7781,10 +8711,12 @@
     "id": "mini_pink_concrete",
     "kind": "miniblock",
     "name": "Mini Pink Concrete",
-    "recipe": {
-      "ingredient": "minecraft:pink_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:pink_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 13,
@@ -7804,13 +8736,37 @@
     ]
   },
   {
+    "id": "mini_pink_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Pink Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:pink_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_pink_wool",
+    "kind": "miniblock",
+    "name": "Mini Pink Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:pink_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_piston",
     "kind": "miniblock",
     "name": "Mini Piston",
-    "recipe": {
-      "ingredient": "minecraft:piston",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:piston",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 81,
@@ -7833,10 +8789,12 @@
     "id": "mini_podzol",
     "kind": "miniblock",
     "name": "Mini Podzol",
-    "recipe": {
-      "ingredient": "minecraft:podzol",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:podzol",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 37,
@@ -7859,10 +8817,12 @@
     "id": "mini_polished_andesite",
     "kind": "miniblock",
     "name": "Mini Polished Andesite",
-    "recipe": {
-      "ingredient": "minecraft:polished_andesite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_andesite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 86,
@@ -7885,10 +8845,6 @@
     "id": "mini_polished_basalt",
     "kind": "miniblock",
     "name": "Mini Polished Basalt",
-    "recipe": {
-      "ingredient": "minecraft:polished_basalt",
-      "count": 8
-    },
     "offers": [
       {
         "order": 125,
@@ -7908,13 +8864,37 @@
     ]
   },
   {
+    "id": "mini_polished_basalt_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Polished Basalt (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_basalt",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_polished_basalt_vertical",
+    "kind": "miniblock",
+    "name": "Mini Polished Basalt (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_basalt",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_polished_blackstone",
     "kind": "miniblock",
     "name": "Mini Polished Blackstone",
-    "recipe": {
-      "ingredient": "minecraft:polished_blackstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_blackstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 118,
@@ -7937,10 +8917,12 @@
     "id": "mini_polished_blackstone_bricks",
     "kind": "miniblock",
     "name": "Mini Polished Blackstone Bricks",
-    "recipe": {
-      "ingredient": "minecraft:polished_blackstone_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_blackstone_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 119,
@@ -7960,13 +8942,26 @@
     ]
   },
   {
+    "id": "mini_polished_cinnabar",
+    "kind": "miniblock",
+    "name": "Mini Polished Cinnabar",
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_cinnabar",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_polished_deepslate",
     "kind": "miniblock",
     "name": "Mini Polished Deepslate",
-    "recipe": {
-      "ingredient": "minecraft:polished_deepslate",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_deepslate",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 164,
@@ -7989,10 +8984,12 @@
     "id": "mini_polished_diorite",
     "kind": "miniblock",
     "name": "Mini Polished Diorite",
-    "recipe": {
-      "ingredient": "minecraft:polished_diorite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_diorite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 85,
@@ -8015,10 +9012,12 @@
     "id": "mini_polished_granite",
     "kind": "miniblock",
     "name": "Mini Polished Granite",
-    "recipe": {
-      "ingredient": "minecraft:polished_granite",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_granite",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 84,
@@ -8038,40 +9037,70 @@
     ]
   },
   {
+    "id": "mini_polished_sulfur",
+    "kind": "miniblock",
+    "name": "Mini Polished Sulfur",
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_sulfur",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_polished_tuff",
     "kind": "miniblock",
     "name": "Mini Polished Tuff",
-    "recipe": {
-      "ingredient": "minecraft:polished_tuff",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:polished_tuff",
+        "count": 8
+      }
+    ]
   },
   {
-    "id": "mini_poplar_log",
+    "id": "mini_poplar_log_horizontal",
     "kind": "miniblock",
-    "name": "Mini Poplar Log",
-    "recipe": {
-      "ingredient": "minecraft:poplar_log",
-      "count": 8
-    }
+    "name": "Mini Poplar Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:poplar_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_poplar_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Poplar Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:poplar_log",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_poplar_planks",
     "kind": "miniblock",
     "name": "Mini Poplar Planks",
-    "recipe": {
-      "ingredient": "minecraft:poplar_planks",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:poplar_planks",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_prismarine",
     "kind": "miniblock",
     "name": "Mini Prismarine",
-    "recipe": {
-      "ingredient": "minecraft:prismarine",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:prismarine",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 46,
@@ -8094,10 +9123,6 @@
     "id": "mini_prismarine_brick",
     "kind": "miniblock",
     "name": "Mini Prismarine Brick",
-    "recipe": {
-      "ingredient": "minecraft:prismarine_bricks",
-      "count": 8
-    },
     "offers": [
       {
         "order": 45,
@@ -8117,13 +9142,26 @@
     ]
   },
   {
+    "id": "mini_prismarine_bricks",
+    "kind": "miniblock",
+    "name": "Mini Prismarine Bricks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:prismarine_bricks",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_pumpkin",
     "kind": "miniblock",
     "name": "Mini Pumpkin",
-    "recipe": {
-      "ingredient": "minecraft:pumpkin",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:pumpkin",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 42,
@@ -8146,10 +9184,12 @@
     "id": "mini_purple_concrete",
     "kind": "miniblock",
     "name": "Mini Purple Concrete",
-    "recipe": {
-      "ingredient": "minecraft:purple_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:purple_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 17,
@@ -8169,13 +9209,37 @@
     ]
   },
   {
+    "id": "mini_purple_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Purple Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:purple_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_purple_wool",
+    "kind": "miniblock",
+    "name": "Mini Purple Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:purple_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_purpur_block",
     "kind": "miniblock",
     "name": "Mini Purpur Block",
-    "recipe": {
-      "ingredient": "minecraft:purpur_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:purpur_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 27,
@@ -8198,10 +9262,12 @@
     "id": "mini_quartz_block",
     "kind": "miniblock",
     "name": "Mini Quartz Block",
-    "recipe": {
-      "ingredient": "minecraft:quartz_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:quartz_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 26,
@@ -8221,13 +9287,26 @@
     ]
   },
   {
+    "id": "mini_quartz_bricks",
+    "kind": "miniblock",
+    "name": "Mini Quartz Bricks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:quartz_bricks",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_raw_copper_block",
     "kind": "miniblock",
     "name": "Mini Raw Copper Block",
-    "recipe": {
-      "ingredient": "minecraft:raw_copper_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:raw_copper_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 160,
@@ -8250,10 +9329,12 @@
     "id": "mini_raw_gold_block",
     "kind": "miniblock",
     "name": "Mini Raw Gold Block",
-    "recipe": {
-      "ingredient": "minecraft:raw_gold_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:raw_gold_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 161,
@@ -8276,10 +9357,12 @@
     "id": "mini_raw_iron_block",
     "kind": "miniblock",
     "name": "Mini Raw Iron Block",
-    "recipe": {
-      "ingredient": "minecraft:raw_iron_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:raw_iron_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 162,
@@ -8302,10 +9385,12 @@
     "id": "mini_red_concrete",
     "kind": "miniblock",
     "name": "Mini Red Concrete",
-    "recipe": {
-      "ingredient": "minecraft:red_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 21,
@@ -8328,10 +9413,12 @@
     "id": "mini_red_mushroom_block",
     "kind": "miniblock",
     "name": "Mini Red Mushroom Block",
-    "recipe": {
-      "ingredient": "minecraft:red_mushroom_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_mushroom_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 31,
@@ -8354,10 +9441,12 @@
     "id": "mini_red_nether_bricks",
     "kind": "miniblock",
     "name": "Mini Red Nether Bricks",
-    "recipe": {
-      "ingredient": "minecraft:red_nether_brick",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_nether_brick",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 56,
@@ -8380,19 +9469,23 @@
     "id": "mini_red_poplar_leaves",
     "kind": "miniblock",
     "name": "Mini Red Poplar Leaves",
-    "recipe": {
-      "ingredient": "minecraft:red_poplar_leaves",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_poplar_leaves",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_red_sand",
     "kind": "miniblock",
     "name": "Mini Red Sand",
-    "recipe": {
-      "ingredient": "minecraft:red_sand",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_sand",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 33,
@@ -8415,10 +9508,12 @@
     "id": "mini_red_sandstone",
     "kind": "miniblock",
     "name": "Mini Red Sandstone",
-    "recipe": {
-      "ingredient": "minecraft:red_sandstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_sandstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 134,
@@ -8438,13 +9533,37 @@
     ]
   },
   {
+    "id": "mini_red_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Red Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_red_wool",
+    "kind": "miniblock",
+    "name": "Mini Red Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:red_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_redstone_block",
     "kind": "miniblock",
     "name": "Mini Redstone Block",
-    "recipe": {
-      "ingredient": "minecraft:redstone_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:redstone_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 75,
@@ -8464,13 +9583,37 @@
     ]
   },
   {
+    "id": "mini_redstone_lamp",
+    "kind": "miniblock",
+    "name": "Mini Redstone Lamp",
+    "recipes": [
+      {
+        "ingredient": "minecraft:redstone_lamp",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_redstone_lamp_lit",
+    "kind": "miniblock",
+    "name": "Mini Redstone Lamp (Lit)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:redstone_lamp",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_redstone_ore",
     "kind": "miniblock",
     "name": "Mini Redstone Ore",
-    "recipe": {
-      "ingredient": "minecraft:redstone_ore",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:redstone_ore",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 66,
@@ -8490,13 +9633,37 @@
     ]
   },
   {
+    "id": "mini_resin_block",
+    "kind": "miniblock",
+    "name": "Mini Resin Block",
+    "recipes": [
+      {
+        "ingredient": "minecraft:resin_block",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_resin_bricks",
+    "kind": "miniblock",
+    "name": "Mini Resin Bricks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:resin_bricks",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_respawn_anchor",
     "kind": "miniblock",
     "name": "Mini Respawn Anchor",
-    "recipe": {
-      "ingredient": "minecraft:respawn_anchor",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:respawn_anchor",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 147,
@@ -8519,10 +9686,12 @@
     "id": "mini_sand",
     "kind": "miniblock",
     "name": "Mini Sand",
-    "recipe": {
-      "ingredient": "minecraft:sand",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sand",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 32,
@@ -8545,10 +9714,12 @@
     "id": "mini_sandstone",
     "kind": "miniblock",
     "name": "Mini Sandstone",
-    "recipe": {
-      "ingredient": "minecraft:sandstone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sandstone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 25,
@@ -8571,10 +9742,12 @@
     "id": "mini_sculk",
     "kind": "miniblock",
     "name": "Mini Sculk",
-    "recipe": {
-      "ingredient": "minecraft:sculk",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sculk",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 182,
@@ -8597,10 +9770,12 @@
     "id": "mini_sea_lantern",
     "kind": "miniblock",
     "name": "Mini Sea Lantern",
-    "recipe": {
-      "ingredient": "minecraft:sea_lantern",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sea_lantern",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 47,
@@ -8623,10 +9798,12 @@
     "id": "mini_shroomlight",
     "kind": "miniblock",
     "name": "Mini Shroomlight",
-    "recipe": {
-      "ingredient": "minecraft:shroomlight",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:shroomlight",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 122,
@@ -8649,10 +9826,12 @@
     "id": "mini_shulker_box",
     "kind": "miniblock",
     "name": "Mini Shulker Box",
-    "recipe": {
-      "ingredient": "minecraft:undyed_shulker_box",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:undyed_shulker_box",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 5,
@@ -8675,10 +9854,12 @@
     "id": "mini_slime_block",
     "kind": "miniblock",
     "name": "Mini Slime Block",
-    "recipe": {
-      "ingredient": "minecraft:slime",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:slime",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 129,
@@ -8701,10 +9882,12 @@
     "id": "mini_smithing_table",
     "kind": "miniblock",
     "name": "Mini Smithing Table",
-    "recipe": {
-      "ingredient": "minecraft:smithing_table",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:smithing_table",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 142,
@@ -8727,10 +9910,12 @@
     "id": "mini_smoker",
     "kind": "miniblock",
     "name": "Mini Smoker",
-    "recipe": {
-      "ingredient": "minecraft:smoker",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:smoker",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 138,
@@ -8750,13 +9935,26 @@
     ]
   },
   {
+    "id": "mini_smooth_basalt",
+    "kind": "miniblock",
+    "name": "Mini Smooth Basalt",
+    "recipes": [
+      {
+        "ingredient": "minecraft:smooth_basalt",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_smooth_stone",
     "kind": "miniblock",
     "name": "Mini Smooth Stone",
-    "recipe": {
-      "ingredient": "minecraft:smooth_stone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:smooth_stone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 94,
@@ -8779,10 +9977,12 @@
     "id": "mini_sniffer_egg",
     "kind": "miniblock",
     "name": "Mini Sniffer Egg",
-    "recipe": {
-      "ingredient": "minecraft:sniffer_egg",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sniffer_egg",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 188,
@@ -8805,10 +10005,12 @@
     "id": "mini_snow_block",
     "kind": "miniblock",
     "name": "Mini Snow Block",
-    "recipe": {
-      "ingredient": "minecraft:snow",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:snow",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 28,
@@ -8831,10 +10033,12 @@
     "id": "mini_soul_sand",
     "kind": "miniblock",
     "name": "Mini Soul Sand",
-    "recipe": {
-      "ingredient": "minecraft:soul_sand",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:soul_sand",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 57,
@@ -8857,10 +10061,12 @@
     "id": "mini_sponge",
     "kind": "miniblock",
     "name": "Mini Sponge",
-    "recipe": {
-      "ingredient": "minecraft:sponge",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sponge",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 131,
@@ -8880,13 +10086,20 @@
     ]
   },
   {
+    "id": "mini_spruce_leaves",
+    "kind": "miniblock",
+    "name": "Mini Spruce Leaves",
+    "recipes": [
+      {
+        "ingredient": "minecraft:spruce_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_spruce_log",
     "kind": "miniblock",
     "name": "Mini Spruce Log",
-    "recipe": {
-      "ingredient": "minecraft:spruce_log",
-      "count": 8
-    },
     "offers": [
       {
         "order": 102,
@@ -8906,13 +10119,37 @@
     ]
   },
   {
+    "id": "mini_spruce_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Spruce Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:spruce_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_spruce_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Spruce Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:spruce_log",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_spruce_planks",
     "kind": "miniblock",
     "name": "Mini Spruce Planks",
-    "recipe": {
-      "ingredient": "minecraft:spruce_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:spruce_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 96,
@@ -8935,10 +10172,12 @@
     "id": "mini_sticky_piston",
     "kind": "miniblock",
     "name": "Mini Sticky Piston",
-    "recipe": {
-      "ingredient": "minecraft:sticky_piston",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:sticky_piston",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 80,
@@ -8961,10 +10200,12 @@
     "id": "mini_stone",
     "kind": "miniblock",
     "name": "Mini Stone",
-    "recipe": {
-      "ingredient": "minecraft:stone",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:stone",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 83,
@@ -8987,10 +10228,12 @@
     "id": "mini_stone_bricks",
     "kind": "miniblock",
     "name": "Mini Stone Bricks",
-    "recipe": {
-      "ingredient": "minecraft:stone_bricks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:stone_bricks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 92,
@@ -9010,13 +10253,59 @@
     ]
   },
   {
+    "id": "mini_stripped_oak_log_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Stripped Oak Log (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:stripped_oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_stripped_oak_log_vertical",
+    "kind": "miniblock",
+    "name": "Mini Stripped Oak Log (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:stripped_oak_log",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_sulfur",
+    "kind": "miniblock",
+    "name": "Mini Sulfur",
+    "recipes": [
+      {
+        "ingredient": "minecraft:sulfur",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_sulfur_bricks",
+    "kind": "miniblock",
+    "name": "Mini Sulfur Bricks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:sulfur_bricks",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_target",
     "kind": "miniblock",
     "name": "Mini Target",
-    "recipe": {
-      "ingredient": "minecraft:target",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:target",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 128,
@@ -9039,10 +10328,12 @@
     "id": "mini_terracotta",
     "kind": "miniblock",
     "name": "Mini Terracotta",
-    "recipe": {
-      "ingredient": "minecraft:hardened_clay",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:hardened_clay",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 29,
@@ -9065,10 +10356,12 @@
     "id": "mini_tnt",
     "kind": "miniblock",
     "name": "Mini TNT",
-    "recipe": {
-      "ingredient": "minecraft:tnt",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:tnt",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 82,
@@ -9091,10 +10384,12 @@
     "id": "mini_tube_coral",
     "kind": "miniblock",
     "name": "Mini Tube Coral",
-    "recipe": {
-      "ingredient": "minecraft:tube_coral_block",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:tube_coral_block",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 48,
@@ -9117,10 +10412,12 @@
     "id": "mini_tuff",
     "kind": "miniblock",
     "name": "Mini Tuff",
-    "recipe": {
-      "ingredient": "minecraft:tuff",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:tuff",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 157,
@@ -9143,19 +10440,17 @@
     "id": "mini_tuff_bricks",
     "kind": "miniblock",
     "name": "Mini Tuff Bricks",
-    "recipe": {
-      "ingredient": "minecraft:tuff_bricks",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:tuff_bricks",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_unlit_redstone_lamp",
     "kind": "miniblock",
     "name": "Mini Unlit Redstone Lamp",
-    "recipe": {
-      "ingredient": "minecraft:redstone_lamp",
-      "count": 8
-    },
     "offers": [
       {
         "order": 79,
@@ -9178,10 +10473,12 @@
     "id": "mini_verdant_froglight",
     "kind": "miniblock",
     "name": "Mini Verdant Froglight",
-    "recipe": {
-      "ingredient": "minecraft:verdant_froglight",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:verdant_froglight",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 177,
@@ -9204,10 +10501,12 @@
     "id": "mini_warped_nylium",
     "kind": "miniblock",
     "name": "Mini Warped Nylium",
-    "recipe": {
-      "ingredient": "minecraft:warped_nylium",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:warped_nylium",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 108,
@@ -9230,10 +10529,12 @@
     "id": "mini_warped_planks",
     "kind": "miniblock",
     "name": "Mini Warped Planks",
-    "recipe": {
-      "ingredient": "minecraft:warped_planks",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:warped_planks",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 113,
@@ -9256,10 +10557,6 @@
     "id": "mini_warped_stem",
     "kind": "miniblock",
     "name": "Mini Warped Stem",
-    "recipe": {
-      "ingredient": "minecraft:warped_stem",
-      "count": 8
-    },
     "offers": [
       {
         "order": 111,
@@ -9279,13 +10576,31 @@
     ]
   },
   {
+    "id": "mini_warped_stem_horizontal",
+    "kind": "miniblock",
+    "name": "Mini Warped Stem (Horizontal)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:warped_stem",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_warped_stem_vertical",
+    "kind": "miniblock",
+    "name": "Mini Warped Stem (Vertical)",
+    "recipes": [
+      {
+        "ingredient": "minecraft:warped_stem",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_warped_wart_block",
     "kind": "miniblock",
     "name": "Mini Warped Wart Block",
-    "recipe": {
-      "ingredient": "minecraft:warped_wart_block",
-      "count": 8
-    },
     "offers": [
       {
         "order": 126,
@@ -9305,31 +10620,75 @@
     ]
   },
   {
+    "id": "mini_warped_wart_blocks",
+    "kind": "miniblock",
+    "name": "Mini Warped Wart Blocks",
+    "recipes": [
+      {
+        "ingredient": "minecraft:warped_wart_block",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_weathered_copper_bulb",
     "kind": "miniblock",
     "name": "Mini Weathered Copper Bulb",
-    "recipe": {
-      "ingredient": "minecraft:weathered_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:weathered_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_weathered_copper_bulb",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_weathered_copper_bulb_lit",
     "kind": "miniblock",
     "name": "Mini Weathered Copper Bulb (Lit)",
-    "recipe": {
-      "ingredient": "minecraft:weathered_copper_bulb",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:weathered_copper_bulb",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_weathered_copper_bulb",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_weathered_copper_chest",
+    "kind": "miniblock",
+    "name": "Mini Weathered Copper Chest",
+    "recipes": [
+      {
+        "ingredient": "minecraft:weathered_copper_chest",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_weathered_copper_chest",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mini_weathered_cut_copper",
     "kind": "miniblock",
     "name": "Mini Weathered Cut Copper",
-    "recipe": {
-      "ingredient": "minecraft:weathered_cut_copper",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:weathered_cut_copper",
+        "count": 8
+      },
+      {
+        "ingredient": "minecraft:waxed_weathered_cut_copper",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 150,
@@ -9349,13 +10708,26 @@
     ]
   },
   {
+    "id": "mini_wet_sponge",
+    "kind": "miniblock",
+    "name": "Mini Wet Sponge",
+    "recipes": [
+      {
+        "ingredient": "minecraft:wet_sponge",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_white_concrete",
     "kind": "miniblock",
     "name": "Mini White Concrete",
-    "recipe": {
-      "ingredient": "minecraft:white_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:white_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 7,
@@ -9375,13 +10747,31 @@
     ]
   },
   {
+    "id": "mini_white_terracotta",
+    "kind": "miniblock",
+    "name": "Mini White Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:white_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_white_wool",
+    "kind": "miniblock",
+    "name": "Mini White Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:white_wool",
+        "count": 8
+      }
+    ]
+  },
+  {
     "id": "mini_wool",
     "kind": "miniblock",
     "name": "Mini Wool",
-    "recipe": {
-      "ingredient": "minecraft:white_wool",
-      "count": 8
-    },
     "offers": [
       {
         "order": 132,
@@ -9404,10 +10794,12 @@
     "id": "mini_yellow_concrete",
     "kind": "miniblock",
     "name": "Mini Yellow Concrete",
-    "recipe": {
-      "ingredient": "minecraft:yellow_concrete",
-      "count": 8
-    },
+    "recipes": [
+      {
+        "ingredient": "minecraft:yellow_concrete",
+        "count": 8
+      }
+    ],
     "offers": [
       {
         "order": 11,
@@ -9430,10 +10822,34 @@
     "id": "mini_yellow_poplar_leaves",
     "kind": "miniblock",
     "name": "Mini Yellow Poplar Leaves",
-    "recipe": {
-      "ingredient": "minecraft:yellow_poplar_leaves",
-      "count": 8
-    }
+    "recipes": [
+      {
+        "ingredient": "minecraft:yellow_poplar_leaves",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_yellow_terracotta",
+    "kind": "miniblock",
+    "name": "Mini Yellow Terracotta",
+    "recipes": [
+      {
+        "ingredient": "minecraft:yellow_terracotta",
+        "count": 8
+      }
+    ]
+  },
+  {
+    "id": "mini_yellow_wool",
+    "kind": "miniblock",
+    "name": "Mini Yellow Wool",
+    "recipes": [
+      {
+        "ingredient": "minecraft:yellow_wool",
+        "count": 8
+      }
+    ]
   },
   {
     "id": "mule_head",

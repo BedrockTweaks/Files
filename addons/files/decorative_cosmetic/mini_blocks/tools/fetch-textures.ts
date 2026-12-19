@@ -1,9 +1,10 @@
 import { Buffer } from 'node:buffer';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { dirname, join, relative, sep } from 'node:path';
 import { argv } from 'node:process';
 import vanillaTweaks from '../data/upstream/vanilla-tweaks.json' with { type: 'json' };
+import overridesData from '../data/upstream/texture-overrides.json' with { type: 'json' };
 import type { SourceEntry } from './import-vt.ts';
 
 interface TextureRecord {
@@ -50,6 +51,7 @@ async function downloadTexture(hash: string): Promise<Buffer> {
 
 const root = join(import.meta.dirname, '..');
 const texturesPath = join(root, 'data', 'upstream', 'textures.json');
+const overrides: Record<string, { source: string; sha256: string }> = overridesData;
 const owners = new Map([
   ['miniblock', 'mini_blocks_rp'],
   ['mob_head', 'more_mob_heads_rp/subpacks/classic'],
@@ -130,6 +132,15 @@ async function fetchTextures(
       for (const file of paths) {
         const cached = await readIfExists(file);
         const cachedChecksum = cached && checksum(cached);
+        const override = overrides[relative(root, file).split(sep).join('/')];
+
+        if (override?.source === hash) {
+          if (cachedChecksum !== override.sha256) {
+            throw new Error(`Texture override checksum changed: ${file}`);
+          }
+
+          continue;
+        }
 
         onDisk.set(file, cachedChecksum);
 
