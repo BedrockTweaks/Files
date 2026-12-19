@@ -1,0 +1,30 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:bb.slabs.cyan_concrete"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"group": "slabs_to_blocks",
+		"priority": -1,
+		"pattern": [
+			"##"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:cyan_concrete_slab"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:cyan_concrete_slab"
+			}
+		],
+		"result": {
+			"item": "minecraft:cyan_concrete",
+			"count": 1
+		}
+	}
+}

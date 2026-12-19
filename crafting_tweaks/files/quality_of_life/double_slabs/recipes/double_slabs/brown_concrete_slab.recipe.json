@@ -1,0 +1,26 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "bt:ds.brown_concrete_slab"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"priority": -1,
+		"ingredients": [
+			{
+				"item": "minecraft:brown_concrete"
+			}
+		],
+		"unlock": [
+			{
+				"item": "minecraft:brown_concrete"
+			}
+		],
+		"result": {
+			"item": "minecraft:brown_concrete_slab",
+			"count": 2
+		}
+	}
+}

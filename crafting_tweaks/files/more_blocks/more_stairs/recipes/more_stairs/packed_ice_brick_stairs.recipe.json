@@ -1,0 +1,31 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:ms.packed_ice_brick_stairs"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"priority": -1,
+		"pattern": [
+			"#",
+			"##",
+			"###"
+		],
+		"key": {
+			"#": {
+				"item": "minecraft:packed_ice_bricks"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:packed_ice_bricks"
+			}
+		],
+		"result": {
+			"item": "minecraft:packed_ice_brick_stairs",
+			"count": 8
+		}
+	}
+}

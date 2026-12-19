@@ -1,0 +1,26 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "bt:ds.gray_wool_slab"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"priority": -1,
+		"ingredients": [
+			{
+				"item": "minecraft:gray_wool"
+			}
+		],
+		"unlock": [
+			{
+				"item": "minecraft:gray_wool"
+			}
+		],
+		"result": {
+			"item": "minecraft:gray_wool_slab",
+			"count": 2
+		}
+	}
+}
