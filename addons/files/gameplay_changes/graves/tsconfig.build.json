@@ -1,0 +1,11 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"types": ["node"]
+	},
+	"files": ["config.mts"],
+	"include": [
+		"packs/BP/entities/**/*",
+		"packs/BP/items/**/*"
+	]
+}
