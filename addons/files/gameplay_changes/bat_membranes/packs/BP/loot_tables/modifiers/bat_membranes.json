@@ -1,0 +1,20 @@
+{
+	"id": "bt_gc_bat_membranes:bat_membranes",
+	"target": {
+		"source": "entity_death",
+		"entity": "minecraft:bat"
+	},
+	"conditions": [{ "condition": "killed_by_player" }],
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:phantom_membrane",
+					"functions": [{ "function": "bt_gc_bat_membranes:phantom_count" }]
+				}
+			]
+		}
+	]
+}
