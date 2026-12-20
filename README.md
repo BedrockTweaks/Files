@@ -115,6 +115,13 @@ abc55, WavePlayz, r4isen1920, randomityguy, LukasPlaysGames, TheBlueShadow and a
                 </a>
             </td>
             <td align="center">
+                <a href="https://github.com/DrPapaya17">
+                    <img src="https://avatars.githubusercontent.com/u/285685966?v=4" width="100;" alt="DrPapaya17"/>
+                    <br />
+                    <sub><b>DrPapaya17</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/bedrocktweaksadmin">
                     <img src="https://avatars.githubusercontent.com/u/172558280?v=4" width="100;" alt="bedrocktweaksadmin"/>
                     <br />
