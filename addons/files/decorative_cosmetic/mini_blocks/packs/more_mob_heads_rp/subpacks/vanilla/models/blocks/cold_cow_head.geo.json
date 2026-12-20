@@ -1,0 +1,315 @@
+{
+  "format_version": "1.26.40",
+  "minecraft:geometry": [
+    {
+      "description": {
+        "texture_width": 64,
+        "texture_height": 64,
+        "identifier": "geometry.cold_cow_head"
+      },
+      "item_display_transforms": {
+        "thirdperson_righthand": {
+          "rotation": [
+            45,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_righthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "firstperson_lefthand": {
+          "rotation": [
+            0,
+            -45,
+            0
+          ],
+          "translation": [
+            5.25,
+            4.5,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "ground": {
+          "rotation": [
+            0,
+            0,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            0.5,
+            0.5,
+            0.5
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "gui": {
+          "rotation": [
+            30,
+            45,
+            0
+          ],
+          "translation": [
+            0,
+            3,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ],
+          "fit_to_frame": false
+        },
+        "head": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            8,
+            0
+          ],
+          "scale": [
+            1.9,
+            1.9,
+            1.9
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        },
+        "fixed": {
+          "rotation": [
+            0,
+            180,
+            0
+          ],
+          "translation": [
+            0,
+            4,
+            0
+          ],
+          "scale": [
+            1,
+            1,
+            1
+          ],
+          "rotation_pivot": [
+            0,
+            0,
+            0
+          ],
+          "scale_pivot": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "bones": [
+        {
+          "name": "head_root",
+          "pivot": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "name": "head",
+          "pivot": [
+            0,
+            4,
+            3
+          ],
+          "cubes": [
+            {
+              "origin": [
+                -4,
+                0,
+                -3
+              ],
+              "size": [
+                8,
+                8,
+                6
+              ],
+              "uv": [
+                0,
+                0
+              ]
+            },
+            {
+              "origin": [
+                -6,
+                5,
+                -1
+              ],
+              "size": [
+                2,
+                6,
+                2
+              ],
+              "pivot": [
+                -4.5,
+                6.5,
+                -0.5
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "uv": [
+                0,
+                32
+              ],
+              "mirror": true
+            },
+            {
+              "origin": [
+                -3,
+                0,
+                -4
+              ],
+              "size": [
+                6,
+                3,
+                1
+              ],
+              "uv": [
+                9,
+                33
+              ]
+            },
+            {
+              "origin": [
+                4,
+                3.5,
+                -2.5
+              ],
+              "size": [
+                2,
+                6,
+                2
+              ],
+              "pivot": [
+                5.5,
+                6.5,
+                -2
+              ],
+              "rotation": [
+                90,
+                0,
+                0
+              ],
+              "uv": [
+                0,
+                32
+              ]
+            }
+          ],
+          "parent": "head_root"
+        }
+      ]
+    }
+  ]
+}

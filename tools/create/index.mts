@@ -253,16 +253,25 @@ export function scaffold(
 
   for (const [name, command] of Object.entries(scripts)) {
     if (name.startsWith('test:mc') && typeof command === 'string') {
-      scripts[name] = command.replace('bc-bds run', 'yarn run -T bc-bds run');
+      scripts[name] = command.replace('bc-bds run', 'yarn run -T bc-bds run').replaceAll('build/test', '.cache/test');
     }
   }
 
-  if (typeof scripts['build:optimized'] === 'string') { scripts['build:optimized'] = scripts['build:optimized'].replace('bc-bds optimize', 'yarn run -T bc-bds optimize'); }
+  const runner = path.relative(targetDir, path.join(base, 'tools/addons/bds-runner.json')).split(path.sep).join('/');
+
+  scripts.package = `yarn build && yarn run -T bc-bds optimize --config ${runner} --packs ./build --out ./dist --mode brpak`;
+  scripts['build:optimized'] = 'yarn package';
 
   if (isRecord(pkg.devDependencies)) { delete pkg.devDependencies['@bedrock-core/bds-runner']; }
 
   writeFileSync(packagePath, `${JSON.stringify(pkg, null, '\t')}\n`);
   appendFileSync(path.join(targetDir, '.gitignore'), '\n# Downloaded shared UI resource pack\ncore-ui-*.mcpack\n');
+  const configPath = path.join(targetDir, 'config.mts');
+  const config = readFileSync(configPath, 'utf8')
+    .replace(/^([ \t]+)'build-optimized': \{\r?\n[\s\S]*?^\1\},\r?\n/m, '')
+    .replaceAll('build/test/', '.cache/test/');
+
+  writeFileSync(configPath, config);
   const authors = [...new Set([BRAND, author])];
   const displayName = name.split('_').filter(Boolean).map(word => word[0].toUpperCase() + word.slice(1)).join(' ');
 
@@ -343,7 +352,7 @@ async function main(): Promise<void> {
   const next = options.install ? 1 : 2;
 
   console.info(`${next}. Run yarn workspace ${result.packageName} build.`);
-  console.info(`${next + 1}. Add '${options.name}' to addons/packs.json under '${options.category}'.`);
+  console.info(`${next + 1}. Add path '${options.name}/<built_pack>' to addons/packs.json under '${options.category}'.`);
 }
 
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

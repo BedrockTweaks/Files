@@ -7,7 +7,7 @@
 		"tags": [
 			"crafting_table"
 		],
-		"priority": -1,
+		"priority": 0,
 		"ingredients": [
 			{
 				"tag": "minecraft:wool"

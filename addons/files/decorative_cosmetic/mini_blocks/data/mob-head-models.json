@@ -1,0 +1,365 @@
+{
+  "allay_head": [
+    "allay_head"
+  ],
+  "armadillo_head": [
+    "armadillo_head"
+  ],
+  "axolotl_head": [
+    "blue_axolotl_head",
+    "cyan_axolotl_head",
+    "gold_axolotl_head",
+    "lucy_axolotl_head",
+    "wild_axolotl_head"
+  ],
+  "bat_head": [
+    "bat_head"
+  ],
+  "bee_head": [
+    "angry_bee_head",
+    "angry_pollinated_bee_head",
+    "bee_head",
+    "pollinated_bee_head"
+  ],
+  "blaze_head": [
+    "blaze_head"
+  ],
+  "bogged_head": [
+    "bogged_head"
+  ],
+  "breeze_head": [
+    "breeze_head"
+  ],
+  "camel_head": [
+    "camel_head",
+    "camel_husk_head"
+  ],
+  "cat_head": [
+    "black_cat_head",
+    "british_shorthair_cat_head",
+    "calico_cat_head",
+    "ginger_cat_head",
+    "jellie_cat_head",
+    "ocelot_head",
+    "persian_cat_head",
+    "ragdoll_cat_head",
+    "siamese_cat_head",
+    "tabby_cat_head",
+    "tuxedo_cat_head",
+    "white_cat_head"
+  ],
+  "chicken_head": [
+    "temperate_chicken_head",
+    "warm_chicken_head"
+  ],
+  "cod_head": [
+    "cod_head"
+  ],
+  "cold_chicken_head": [
+    "cold_chicken_head"
+  ],
+  "cold_cow_head": [
+    "cold_cow_head"
+  ],
+  "copper_golem_head": [
+    "copper_golem_head",
+    "exposed_copper_golem_head",
+    "oxidized_copper_golem_head",
+    "weathered_copper_golem_head"
+  ],
+  "coral_zombie_nautilus_shell": [
+    "coral_zombie_nautilus_shell"
+  ],
+  "creaking_head": [
+    "creaking_head"
+  ],
+  "creeper_head": [
+    "charged_creeper_head"
+  ],
+  "dolphin_head": [
+    "dolphin_head"
+  ],
+  "donkey_head": [
+    "donkey_head",
+    "mule_head"
+  ],
+  "drowned_head": [
+    "drowned_head"
+  ],
+  "enderman_head": [
+    "enderman_head"
+  ],
+  "endermite_head": [
+    "endermite_head"
+  ],
+  "fox_head": [
+    "fox_head",
+    "snow_fox_head"
+  ],
+  "frog_head": [
+    "cold_frog_head",
+    "temperate_frog_head",
+    "warm_frog_head"
+  ],
+  "ghast_head": [
+    "ghast_head"
+  ],
+  "goat_head": [
+    "goat_head",
+    "screaming_goat_head"
+  ],
+  "guardian_head": [
+    "elder_guardian_head",
+    "guardian_head"
+  ],
+  "happy_ghast_head": [
+    "happy_ghast_head"
+  ],
+  "hoglin_head": [
+    "hoglin_head",
+    "zoglin_head"
+  ],
+  "horse_head": [
+    "black_horse_head",
+    "brown_horse_head",
+    "chestnut_horse_head",
+    "creamy_horse_head",
+    "dark_brown_horse_head",
+    "gray_horse_head",
+    "skeleton_horse_head",
+    "white_horse_head",
+    "zombie_horse_head"
+  ],
+  "husk_head": [
+    "husk_head"
+  ],
+  "illager_head": [
+    "evoker_head",
+    "illusioner_head",
+    "pillager_head",
+    "vindicator_head"
+  ],
+  "iron_golem_head": [
+    "iron_golem_head"
+  ],
+  "llama_head": [
+    "brown_llama_head",
+    "brown_trader_llama_head",
+    "creamy_llama_head",
+    "creamy_trader_llama_head",
+    "gray_llama_head",
+    "gray_trader_llama_head",
+    "white_llama_head",
+    "white_trader_llama_head"
+  ],
+  "magma_cube_head": [
+    "magma_cube_head"
+  ],
+  "mooshroom_head": [
+    "brown_mooshroom_head",
+    "red_mooshroom_head"
+  ],
+  "nautilus_shell": [
+    "nautilus_shell",
+    "temperate_zombie_nautilus_shell"
+  ],
+  "panda_head": [
+    "aggressive_panda_head",
+    "brown_panda_head",
+    "lazy_panda_head",
+    "panda_head",
+    "playful_panda_head",
+    "weak_panda_head",
+    "worried_panda_head"
+  ],
+  "parched_head": [
+    "parched_head"
+  ],
+  "parrot_head": [
+    "blue_parrot_head",
+    "gray_parrot_head",
+    "green_parrot_head",
+    "light_blue_parrot_head",
+    "red_parrot_head"
+  ],
+  "phantom_head": [
+    "phantom_head"
+  ],
+  "pig_head": [
+    "cold_pig_head",
+    "temperate_pig_head",
+    "warm_pig_head"
+  ],
+  "piglin_head": [
+    "piglin_brute_head",
+    "zombified_piglin_head"
+  ],
+  "polar_bear_head": [
+    "polar_bear_head"
+  ],
+  "pufferfish_head": [
+    "pufferfish_head"
+  ],
+  "rabbit_head": [
+    "black_and_white_rabbit_head",
+    "black_rabbit_head",
+    "brown_rabbit_head",
+    "gold_rabbit_head",
+    "salt_and_pepper_rabbit_head",
+    "the_killer_bunny_head",
+    "toast_rabbit_head",
+    "white_rabbit_head"
+  ],
+  "ravager_head": [
+    "ravager_head"
+  ],
+  "salmon_head": [
+    "salmon_head"
+  ],
+  "sheep_head": [
+    "black_sheep_head",
+    "blue_sheep_head",
+    "brown_sheep_head",
+    "cyan_sheep_head",
+    "gray_sheep_head",
+    "green_sheep_head",
+    "jeb_sheep_head",
+    "light_blue_sheep_head",
+    "light_gray_sheep_head",
+    "lime_sheep_head",
+    "magenta_sheep_head",
+    "orange_sheep_head",
+    "pink_sheep_head",
+    "purple_sheep_head",
+    "red_sheep_head",
+    "white_sheep_head",
+    "yellow_sheep_head"
+  ],
+  "shulker_head": [
+    "shulker_head"
+  ],
+  "silverfish_head": [
+    "silverfish_head"
+  ],
+  "slime_head": [
+    "slime_head"
+  ],
+  "sniffer_head": [
+    "sniffer_head"
+  ],
+  "snow_golem_head": [
+    "snow_golem_head"
+  ],
+  "spider_head": [
+    "cave_spider_head",
+    "spider_head"
+  ],
+  "squid_head": [
+    "glow_squid_head",
+    "squid_head"
+  ],
+  "stray_head": [
+    "stray_head"
+  ],
+  "strider_head": [
+    "cold_strider_head",
+    "strider_head"
+  ],
+  "tadpole_head": [
+    "tadpole_head"
+  ],
+  "temperate_cow_head": [
+    "temperate_cow_head"
+  ],
+  "tropical_fish_head": [
+    "tropical_fish_head"
+  ],
+  "turtle_head": [
+    "turtle_head"
+  ],
+  "vex_head": [
+    "vex_head",
+    "vex_head_4a4e518e16e4"
+  ],
+  "villager_brim_head": [
+    "farmer_villager_head",
+    "fisherman_villager_head",
+    "shepherd_villager_head"
+  ],
+  "villager_hat_head": [
+    "armorer_villager_head",
+    "butcher_villager_head",
+    "cartographer_villager_head",
+    "cleric_villager_head",
+    "fletcher_villager_head",
+    "librarian_villager_head"
+  ],
+  "villager_head": [
+    "leatherworker_villager_head",
+    "mason_villager_head",
+    "nitwit_villager_head",
+    "toolsmith_villager_head",
+    "villager_head",
+    "weaponsmith_villager_head"
+  ],
+  "wandering_trader_head": [
+    "wandering_trader_head"
+  ],
+  "warden_head": [
+    "warden_head"
+  ],
+  "warm_cow_head": [
+    "warm_cow_head"
+  ],
+  "witch_head": [
+    "witch_head"
+  ],
+  "wither_head": [
+    "wither_head"
+  ],
+  "wither_projectile_head": [
+    "blue_wither_projectile_head",
+    "wither_projectile_head"
+  ],
+  "wolf_head": [
+    "angry_ashen_wolf_head",
+    "angry_black_wolf_head",
+    "angry_chestnut_wolf_head",
+    "angry_pale_wolf_head",
+    "angry_rusty_wolf_head",
+    "angry_snowy_wolf_head",
+    "angry_spotted_wolf_head",
+    "angry_striped_wolf_head",
+    "angry_woods_wolf_head",
+    "ashen_wolf_head",
+    "black_wolf_head",
+    "chestnut_wolf_head",
+    "pale_wolf_head",
+    "rusty_wolf_head",
+    "snowy_wolf_head",
+    "spotted_wolf_head",
+    "striped_wolf_head",
+    "woods_wolf_head"
+  ],
+  "zombie_villager_brim_head": [
+    "zombie_farmer_head",
+    "zombie_fisherman_head",
+    "zombie_shepherd_head"
+  ],
+  "zombie_villager_hat_head": [
+    "zombie_armorer_head",
+    "zombie_butcher_head",
+    "zombie_cartographer_head",
+    "zombie_cleric_head",
+    "zombie_fletcher_head",
+    "zombie_librarian_head"
+  ],
+  "zombie_villager_head": [
+    "zombie_leatherworker_head",
+    "zombie_mason_head",
+    "zombie_nitwit_head",
+    "zombie_toolsmith_head",
+    "zombie_villager_head",
+    "zombie_weaponsmith_head"
+  ]
+}

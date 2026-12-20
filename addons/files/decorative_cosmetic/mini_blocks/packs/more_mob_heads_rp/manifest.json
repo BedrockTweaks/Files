@@ -1,0 +1,34 @@
+{
+  "format_version": 3,
+  "namespace": "bt_dc_mmh",
+  "header": {
+    "name": "More Mob Heads",
+    "description": "Adds a chance to receive a mob's head upon killing it.",
+    "uuid": "0e2ec70e-4d0f-4e09-86cb-57c6e7832a26",
+    "version": "0.1.1",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.50"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "53a92dfb-d2dd-4900-8c47-7dbc9e9b1a7d",
+      "version": "0.1.1"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks",
+      "DrAv0011"
+    ],
+    "product_type": "addon"
+  },
+  "subpacks": [
+    {
+      "folder_name": "classic",
+      "name": "Classic",
+      "memory_performance_tier": 1
+    }
+  ]
+}

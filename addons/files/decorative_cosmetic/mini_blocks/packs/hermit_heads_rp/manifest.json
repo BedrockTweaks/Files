@@ -1,0 +1,27 @@
+{
+  "format_version": 3,
+  "namespace": "bt_dc_hermit_heads",
+  "header": {
+    "name": "Hermit Heads",
+    "description": "Adds Hermit Heads as wearable blocks to the world.",
+    "uuid": "9deac446-7764-4000-8238-562309387c3c",
+    "version": "0.1.1",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.50"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "53e9c4a8-8619-4959-9f33-ae8c991521cd",
+      "version": "0.1.1"
+    }
+  ],
+  "metadata": {
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks",
+      "DrAv0011"
+    ],
+    "product_type": "addon"
+  }
+}

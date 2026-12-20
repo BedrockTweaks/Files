@@ -30,13 +30,14 @@ jobs:
           FILES_BRANCH: ${{ inputs.branch || github.ref_name }}
           FILES_SOURCE_DIR: ${{ vars.FILES_SOURCE_DIR }}
           FILES_DEPLOY_DIR: ${{ vars.FILES_DEPLOY_DIR }}
+          FILES_BUILD_ADDONS: ${{ vars.FILES_BUILD_ADDONS || 'false' }}
         with:
           host: ${{ secrets.SERVER_ADDRESS }}
           username: ${{ secrets.SERVER_USER }}
           password: ${{ secrets.SERVER_PASSWORD }}
           port: 22
           command_timeout: 30m
-          envs: FILES_BRANCH,FILES_SOURCE_DIR,FILES_DEPLOY_DIR
+          envs: FILES_BRANCH,FILES_SOURCE_DIR,FILES_DEPLOY_DIR,FILES_BUILD_ADDONS
           script: |
             set -eu
 
@@ -76,11 +77,8 @@ jobs:
             git -C "$source_dir" clean -fdx
             git -C "$source_dir" lfs pull --include='addons,resource_packs,crafting_tweaks'
 
-            # LATER: Include the addon build script and its dependencies in the sparse checkout.
-            # Run the local Node build here and wait for success before syncing addons.
-
             mkdir -p "$target_dir"
-            for section in addons resource_packs crafting_tweaks; do
+            for section in resource_packs crafting_tweaks; do
               test -f "$source_dir/$section/packs.json"
               mkdir -p "$target_dir/$section"
               rsync -a --delete-delay --delay-updates \
@@ -88,5 +86,24 @@ jobs:
               # The API uses packs.json mtime to refresh its icon lookup cache.
               touch "$target_dir/$section/packs.json"
             done
+
+            if [ "$FILES_BUILD_ADDONS" = true ]; then
+              cd "$source_dir"
+              git sparse-checkout add tools/addons schemas
+              command -v node >/dev/null
+              command -v yarn >/dev/null
+              run_yarn() {
+                env -i HOME="$HOME" PATH="$PATH" BC_BDS_HOME="$HOME/.cache/bedrock-tweaks/bds-$branch" yarn "$@"
+              }
+              run_yarn install --immutable
+              mkdir -p out
+              run_yarn package:addons --stage out/addons
+              test -f out/addons/packs.json
+              mkdir -p "$target_dir/addons"
+              rsync -a --delete-delay --delay-updates out/addons/ "$target_dir/addons/"
+              touch "$target_dir/addons/packs.json"
+            else
+              echo "Addon deployment skipped."
+            fi
 
             echo "Deployed $(git -C "$source_dir" rev-parse --short HEAD) from $branch"

@@ -1,0 +1,61 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"title": "Bedrock Tweaks addon catalog",
+	"type": "object",
+	"required": ["section", "categories"],
+	"additionalProperties": false,
+	"properties": {
+		"$schema": { "type": "string" },
+		"section": { "const": "addons" },
+		"categories": {
+			"type": "array",
+			"items": { "$ref": "#/definitions/category" }
+		},
+		"combinations": {
+			"description": "The combination pack replaces the selected packs in combines. Use full category/project/pack paths.",
+			"type": "array",
+			"items": { "$ref": "packs.schema.json#/definitions/combination" }
+		}
+	},
+	"definitions": {
+		"category": {
+			"type": "object",
+			"required": ["id", "packs"],
+			"additionalProperties": false,
+			"properties": {
+				"id": { "$ref": "packs.schema.json#/definitions/relativePath" },
+				"name": { "type": "string" },
+				"mutuallyExclusive": { "type": "boolean" },
+				"packs": {
+					"type": "array",
+					"items": { "$ref": "#/definitions/pack" }
+				},
+				"message": { "$ref": "packs.schema.json#/definitions/message" }
+			}
+		},
+		"pack": {
+			"type": "object",
+			"required": ["path"],
+			"additionalProperties": false,
+			"properties": {
+				"path": {
+					"description": "project/pack, resolved from files/<category>/<project>/build/<pack>/manifest.json.",
+					"type": "string",
+					"pattern": "^[A-Za-z0-9_+-][A-Za-z0-9_.+-]*/[A-Za-z0-9_+-][A-Za-z0-9_.+-]*$"
+				},
+				"name": {
+					"description": "Optional catalog title. Defaults to the name in the pack manifest.",
+					"type": "string",
+					"pattern": "\\S"
+				},
+				"message": { "$ref": "packs.schema.json#/definitions/message" },
+				"priority": { "type": "number" },
+				"disabled": { "type": "boolean" },
+				"incompatibilities": {
+					"type": "array",
+					"items": { "$ref": "packs.schema.json#/definitions/incompatibilityReference" }
+				}
+			}
+		}
+	}
+}
