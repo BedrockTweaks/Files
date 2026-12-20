@@ -33,17 +33,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bedrock-core/builder@npm:1.0.0-beta.1":
-  version: 1.0.0-beta.1
-  resolution: "@bedrock-core/builder@npm:1.0.0-beta.1"
-  dependencies:
-    rolldown: "npm:1.4.0"
-  bin:
-    bc-builder: dist/src/cli.js
-  checksum: 10c0/f6a92b063fa3bd418682415035bd622ada3b04fdece398320a60f39e29f4f5bd673e257e55dc9549c9651712499b02435152e5a71dab01b472a266073e6a79c5
-  languageName: node
-  linkType: hard
-
 "@bedrock-core/builder@npm:1.0.0-beta.2":
   version: 1.0.0-beta.2
   resolution: "@bedrock-core/builder@npm:1.0.0-beta.2"
@@ -395,7 +384,7 @@ __metadata:
   resolution: "@bedrock-tweaks/mini_blocks@workspace:addons/files/decorative_cosmetic/mini_blocks"
   dependencies:
     "@bedrock-core/bedrock-types": "npm:26.50.5"
-    "@bedrock-core/builder": "npm:1.0.0-beta.1"
+    "@bedrock-core/builder": "npm:1.0.0-beta.2"
     "@bedrock-core/builder-generator": "npm:1.0.0-beta.1"
     "@bedrock-core/guides": "npm:0.5.0"
     "@bedrock-core/i18n": "npm:0.4.0"

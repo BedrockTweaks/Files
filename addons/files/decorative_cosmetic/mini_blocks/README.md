@@ -6,7 +6,7 @@ One @bedrock-core workspace builds the Mini Blocks, More Mob Heads, Wandering Tr
 | --- | --- |
 | `mini_blocks_bp` + `mini_blocks_rp` | Mini Blocks, placement, models, textures and guide |
 | `mini_blocks_recipes_bp` | Stonecutter recipes |
-| `more_mob_heads_bp` + `more_mob_heads_rp` | Mob heads, drops, guide and two visual styles |
+| `more_mob_heads_bp` + `more_mob_heads_rp` | Mob heads, drops, guide and Classic visuals |
 | `hermit_heads_bp` + `hermit_heads_rp` | Hermit Heads, models, textures and guide |
 | `wandering_trades_bp` | Mini Block trader offers |
 | `hermit_trades_bp` | Hermit Head trader offers |
@@ -51,7 +51,7 @@ Recipe and trade packs contain only data. An empty loot table under `loot_tables
 
 ## More Mob Heads visuals
 
-Select More Mob Heads once in the catalog. In the world's resource pack settings, choose **Classic** for cubes with individual skins or **Vanilla** for shapes and textures based on the mobs. Both visual subpacks share the same block IDs, geometry IDs, texture keys and behavior pack.
+More Mob Heads declares the **Classic** subpack, which uses cubes with individual skins. Classic and the retained Vanilla asset sources share the same block IDs, geometry IDs, texture keys and behavior pack.
 
 Models and textures live under `packs/more_mob_heads_rp/subpacks/classic/` and `packs/more_mob_heads_rp/subpacks/vanilla/`. The vanilla `models/blocks/` directory holds the source models. The `data/mob-head-models.json` map assigns heads to source models. Builder generates an entry under each head ID, so heads can share a source model.
 The models preserve the samples' cube sizes, inflation, relative part positions,

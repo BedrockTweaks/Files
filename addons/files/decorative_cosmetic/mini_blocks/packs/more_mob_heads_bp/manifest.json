@@ -3,7 +3,7 @@
   "namespace": "bt_dc_mmh",
   "header": {
     "name": "More Mob Heads",
-    "description": "Collect heads from defeated mobs. Choose Classic or Vanilla models in the resource pack settings.",
+    "description": "Adds a chance to receive a mob's head upon killing it.",
     "uuid": "5023b0a9-636b-4b4a-ae30-6f4776dd7fb5",
     "version": "0.1.1",
     "pack_scope": "world",

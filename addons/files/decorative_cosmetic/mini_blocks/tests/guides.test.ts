@@ -118,7 +118,7 @@ test('guide editions expose exactly the acquisition methods available', () => {
   }
 });
 
-test('only More Mob Heads offers visual subpacks', () => {
+test('only More Mob Heads declares a Classic visual subpack', () => {
   const local = readdirSync(library, { withFileTypes: true })
     .filter(entry => entry.isDirectory()).map(entry => entry.name).sort();
 
@@ -128,9 +128,7 @@ test('only More Mob Heads offers visual subpacks', () => {
     const { subpacks } = JSON.parse(read(library, id, 'manifest.json'));
 
     assert.deepEqual(subpacks, id === 'more_mob_heads_rp'
-      ? ['Vanilla', 'Classic'].map(name => ({
-          folder_name: name.toLowerCase(), name, memory_performance_tier: 1,
-        }))
+      ? [{ folder_name: 'classic', name: 'Classic', memory_performance_tier: 1 }]
       : undefined);
   }
 });

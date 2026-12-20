@@ -1,5 +1,7 @@
 {
   "name": "@bedrock-tweaks/mini_blocks",
+  "private": true,
+  "type": "module",
   "version": "0.1.1",
   "exports": {
     "./manifest.json": "./packs/mini_blocks_bp/manifest.json"
@@ -35,7 +37,7 @@
   },
   "devDependencies": {
     "@bedrock-core/bedrock-types": "26.50.5",
-    "@bedrock-core/builder": "1.0.0-beta.1",
+    "@bedrock-core/builder": "1.0.0-beta.2",
     "@bedrock-core/builder-generator": "1.0.0-beta.1",
     "@bedrock-core/ui-compiler": "0.5.1",
     "@eslint/js": "^10.0.1",
@@ -52,8 +54,5 @@
   },
   "engines": {
     "node": ">=26.15.1"
-  },
-  "private": true,
-  "type": "module",
-  "description": "Shared decorative content with optional stonecutting, mob drops, and wandering trades."
+  }
 }
