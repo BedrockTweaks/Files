@@ -1,9 +1,9 @@
 # Bat Membranes
 
-Disables natural phantom spawning and makes bats drop phantom membranes instead.
+Removes newly spawned phantoms and makes bats drop phantom membranes instead.
 
-Bats killed by a player drop 0 to 1 phantom membranes, with up to one additional membrane per Looting level. The pack respects `doMobLoot` and uses a global loot modifier alongside More Mob Heads.
+Bats append the active vanilla phantom loot table through a Core global loot modifier. The same player-kill condition, Looting bonus and mob loot gamerule apply.
 
-Natural phantom spawning is disabled through `doInsomnia` when a world loads. To restore it, run `/bt_gc_bat_membranes:uninstall` before removing the pack.
+Phantoms spawned by commands or spawn eggs are also removed. Existing phantoms are unaffected.
 
 Run `yarn test` for the GameTest suite or `yarn package` to build and optimize the release pack.

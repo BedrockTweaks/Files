@@ -20,15 +20,7 @@ export const graveRecords = observable<GraveCollectionDocument | undefined>(unde
 
 /** Called after addon registration, before subscribing gameplay handlers. */
 export const initDocuments = (): void => {
-  const database = core.install({
-    install(runtime, lifetime) {
-      const value = createEngineDb(runtime.namespace);
-
-      lifetime.defer(() => value.stop());
-
-      return { value };
-    },
-  });
+  const database = createEngineDb(core.namespace);
 
   /** Metadata remains discoverable when the grave's entity is unloaded. */
   graveDirectory = database.collection('graves', {
