@@ -21,14 +21,13 @@
 		"package": "yarn build && yarn test && yarn run -T bc-bds optimize --config ../../../../tools/addons/bds-runner.json --packs ./build --out ./dist --mode brpak"
 	},
 	"dependencies": {
-		"@bedrock-core/server-runtime": "portal:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/server-runtime",
+		"@bedrock-core/server": "0.6.0",
 		"@minecraft/common": "1.3.0",
 		"@minecraft/server": "2.12.0",
 		"@minecraft/vanilla-data": "1.26.70"
 	},
 	"devDependencies": {
 		"@bedrock-core/builder": "1.0.0-beta.2",
-		"@bedrock-core/server-plugin": "portal:../../../../../../Minecraft/Proyectos/@bedrock-core/server/packages/server-plugin",
 		"@eslint/js": "^10.0.1",
 		"@eslint/json": "^2.1.2",
 		"@minecraft/server-gametest": "1.0.0-beta.1.26.70-stable",

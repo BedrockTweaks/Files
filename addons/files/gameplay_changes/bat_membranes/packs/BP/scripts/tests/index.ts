@@ -3,7 +3,7 @@ import { registerAsync, spawnSimulatedPlayer } from '@minecraft/server-gametest'
 
 const suite = 'bat_membranes';
 
-registerAsync(suite, 'phantom_removal_and_bat_drops', async (test) => {
+registerAsync(suite, 'phantom_spawn_and_bat_drops', async (test) => {
   const dimension = test.getDimension();
   const location = test.worldLocation({ x: 1, y: 2, z: 1 });
   const player = spawnSimulatedPlayer({ ...location, dimension, x: location.x + 8 }, 'BatHunter', GameMode.Survival);
@@ -49,12 +49,16 @@ registerAsync(suite, 'phantom_removal_and_bat_drops', async (test) => {
 
   try {
     world.setDifficulty(Difficulty.Normal);
-    world.gameRules.doInsomnia = true;
-    const phantom = dimension.spawnEntity('minecraft:phantom', location);
 
-    await test.idle(4);
-    test.assert(!phantom.isValid, 'Newly spawned phantoms are removed');
-    test.assert(world.gameRules.doInsomnia, 'The doInsomnia gamerule remains unchanged');
+    for (const doInsomnia of [true, false]) {
+      world.gameRules.doInsomnia = doInsomnia;
+      const phantom = dimension.spawnEntity('minecraft:phantom', location);
+
+      await test.idle(4);
+      test.assert(phantom.isValid, 'Manually spawned phantoms remain in the world');
+      test.assert(world.gameRules.doInsomnia === doInsomnia, 'The doInsomnia gamerule remains unchanged');
+      phantom.remove();
+    }
 
     world.gameRules.doMobLoot = true;
     await test.idle(80);

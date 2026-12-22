@@ -2,7 +2,7 @@
 
 import { join } from 'node:path';
 import { defineConfig } from '@bedrock-core/builder';
-import { server } from '@bedrock-core/server-plugin';
+import { server } from '@bedrock-core/server/plugin';
 
 const development = process.env.APPDATA && join(process.env.APPDATA, 'Minecraft Bedrock/Users/Shared/games/com.mojang');
 
