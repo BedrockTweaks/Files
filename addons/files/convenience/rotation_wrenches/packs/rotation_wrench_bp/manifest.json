@@ -1,0 +1,33 @@
+{
+	"format_version": 3,
+	"namespace": "bt_c_rotation_wrench",
+	"header": {
+		"name": "Rotation Wrench",
+		"description": "The wrench item shared by the rotation wrench add-ons.",
+		"uuid": "c1928285-c77c-4e5f-aec6-3fb87f0467bd",
+		"version": "1.0.0",
+		"pack_scope": "world",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "9d59172d-78dd-419e-8720-43a8a218c094",
+			"version": "1.0.0"
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "7cd08fa5-60bf-41c2-b3fc-75ea6de7620b",
+			"version": "1.0.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	}
+}

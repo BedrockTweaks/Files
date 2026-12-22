@@ -1,0 +1,32 @@
+{
+	"format_version": "1.21.0",
+	"minecraft:recipe_shaped": {
+		"description": {
+			"identifier": "bt:c_rotation_wrench.wrench"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"pattern": [
+			" G ",
+			" IG",
+			"G  "
+		],
+		"key": {
+			"G": {
+				"item": "minecraft:gold_ingot"
+			},
+			"I": {
+				"item": "minecraft:iron_ingot"
+			}
+		},
+		"unlock": [
+			{
+				"item": "minecraft:gold_ingot"
+			}
+		],
+		"result": {
+			"item": "bt:c_rotation_wrench.wrench"
+		}
+	}
+}

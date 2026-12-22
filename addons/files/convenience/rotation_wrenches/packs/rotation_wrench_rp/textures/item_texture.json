@@ -1,0 +1,11 @@
+{
+	"resource_pack_name": "bt.c_rotation_wrench",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"bt.c_rotation_wrench.wrench": {
+			"textures": [
+				"textures/items/rotation_wrench"
+			]
+		}
+	}
+}

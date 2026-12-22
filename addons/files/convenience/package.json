@@ -1,0 +1,6 @@
+{
+	"private": true,
+	"workspaces": [
+		"rotation_wrenches"
+	]
+}
