@@ -1,0 +1,40 @@
+{
+	"format_version": 3,
+	"namespace": "bt_c_scp",
+	"header": {
+		"name": "Spectator Conduit Power",
+		"description": "Toggle Conduit Power while in spectator mode with /conduit_power",
+		"uuid": "bf2c7793-b644-4d10-b4fc-248c525f12d8",
+		"version": "1.0.0",
+		"pack_scope": "world",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "e365c744-ee7e-4ac7-9687-90fb38964ef1",
+			"version": "1.0.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "b37d190d-89ee-4bb1-bda1-5f23a81776df",
+			"version": "1.0.0",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	}
+}

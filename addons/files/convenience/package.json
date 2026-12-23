@@ -1,6 +1,7 @@
 {
 	"private": true,
 	"workspaces": [
-		"rotation_wrenches"
+		"rotation_wrenches",
+		"spectator_effects"
 	]
 }
