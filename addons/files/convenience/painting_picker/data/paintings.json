@@ -1,0 +1,660 @@
+[
+  {
+    "id": "alban",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      32,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "aztec",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      16,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "aztec2",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      48,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "backyard",
+    "width": 3,
+    "height": 4,
+    "texture": "backyard",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      64
+    ]
+  },
+  {
+    "id": "baroque",
+    "width": 2,
+    "height": 2,
+    "texture": "baroque",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      32,
+      32
+    ]
+  },
+  {
+    "id": "bomb",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      64,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "bouquet",
+    "width": 3,
+    "height": 3,
+    "texture": "bouquet",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "burning_skull",
+    "width": 4,
+    "height": 4,
+    "texture": "kz",
+    "uv": [
+      128,
+      192
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "bust",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      32,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "cavebird",
+    "width": 3,
+    "height": 3,
+    "texture": "cavebird",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "changing",
+    "width": 4,
+    "height": 2,
+    "texture": "changing",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      32
+    ]
+  },
+  {
+    "id": "cotan",
+    "width": 3,
+    "height": 3,
+    "texture": "cotan",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "courbet",
+    "width": 2,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      32,
+      32
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "creebet",
+    "width": 2,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      128,
+      32
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "dennis",
+    "width": 3,
+    "height": 3,
+    "texture": "dennis",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "donkey_kong",
+    "width": 4,
+    "height": 3,
+    "texture": "kz",
+    "uv": [
+      192,
+      112
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "endboss",
+    "width": 3,
+    "height": 3,
+    "texture": "endboss",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "fern",
+    "width": 3,
+    "height": 3,
+    "texture": "fern",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "fighters",
+    "width": 4,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      0,
+      96
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "finding",
+    "width": 4,
+    "height": 2,
+    "texture": "finding",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      32
+    ]
+  },
+  {
+    "id": "graham",
+    "width": 1,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      16,
+      64
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "humble",
+    "width": 2,
+    "height": 2,
+    "texture": "humble",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      32,
+      32
+    ]
+  },
+  {
+    "id": "kebab",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "lowmist",
+    "width": 4,
+    "height": 2,
+    "texture": "lowmist",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      32
+    ]
+  },
+  {
+    "id": "match",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      0,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "meditative",
+    "width": 1,
+    "height": 1,
+    "texture": "meditative",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      16,
+      16
+    ]
+  },
+  {
+    "id": "orb",
+    "width": 4,
+    "height": 4,
+    "texture": "orb",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "owlemons",
+    "width": 3,
+    "height": 3,
+    "texture": "owlemons",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "passage",
+    "width": 4,
+    "height": 2,
+    "texture": "passage",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      32
+    ]
+  },
+  {
+    "id": "pigscene",
+    "width": 4,
+    "height": 4,
+    "texture": "kz",
+    "uv": [
+      64,
+      192
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "plant",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      80,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "pointer",
+    "width": 4,
+    "height": 4,
+    "texture": "kz",
+    "uv": [
+      0,
+      192
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "pond",
+    "width": 3,
+    "height": 4,
+    "texture": "pond",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      64
+    ]
+  },
+  {
+    "id": "pool",
+    "width": 2,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      0,
+      32
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "prairie_ride",
+    "width": 1,
+    "height": 2,
+    "texture": "prairie_ride",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      16,
+      32
+    ]
+  },
+  {
+    "id": "sea",
+    "width": 2,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      64,
+      32
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "skeleton",
+    "width": 4,
+    "height": 3,
+    "texture": "kz",
+    "uv": [
+      192,
+      64
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "skull_and_roses",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      128,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "stage",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      64,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "sunflowers",
+    "width": 3,
+    "height": 3,
+    "texture": "sunflowers",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "sunset",
+    "width": 2,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      96,
+      32
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "tides",
+    "width": 3,
+    "height": 3,
+    "texture": "tides",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      48,
+      48
+    ]
+  },
+  {
+    "id": "unpacked",
+    "width": 4,
+    "height": 4,
+    "texture": "unpacked",
+    "uv": [
+      0,
+      0
+    ],
+    "texture_size": [
+      64,
+      64
+    ]
+  },
+  {
+    "id": "void",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      96,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "wanderer",
+    "width": 1,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      0,
+      64
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "wasteland",
+    "width": 1,
+    "height": 1,
+    "texture": "kz",
+    "uv": [
+      96,
+      0
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  },
+  {
+    "id": "wither",
+    "width": 2,
+    "height": 2,
+    "texture": "kz",
+    "uv": [
+      160,
+      128
+    ],
+    "texture_size": [
+      256,
+      256
+    ]
+  }
+]

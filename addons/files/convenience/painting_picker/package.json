@@ -1,0 +1,56 @@
+{
+	"name": "@bedrock-tweaks/painting_picker",
+	"private": true,
+	"exports": {
+		"./manifest.json": "./packs/BP/manifest.json"
+	},
+	"scripts": {
+		"dev": "bc-builder build --profile default",
+		"build": "bc-builder build --profile build",
+		"build:test": "bc-builder build --profile build-test && node -e \"require('node:fs').mkdirSync('.cache/test/core_ui_rp',{recursive:true})\" && tar -xf ../../../dependencies/bedrock_core_ui_rp.mcpack -C .cache/test/core_ui_rp",
+		"watch": "bc-builder watch --profile default",
+		"watch:test": "bc-builder watch --profile test",
+		"lint": "eslint .",
+		"plan": "bc-builder plan",
+		"test": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker",
+		"test:mc": "yarn test",
+		"test:mc:debug": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker-debug --debug --keep-alive",
+		"test:mc:profile": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker-profile --profile --profile-dir .bds/profiles/latest --json .bds/profiles/latest/result.json",
+		"typecheck": "tsc --noEmit && tsc -p tsconfig.test.json && tsc -p tsconfig.build.json",
+		"build:optimized": "yarn package",
+		"package": "yarn build && yarn test && yarn run -T bc-bds optimize --config ../../../../tools/addons/bds-runner.json --packs ./build --out ./dist --mode brpak"
+	},
+	"dependencies": {
+		"@bedrock-core/guides": "0.5.0",
+		"@bedrock-core/i18n": "0.4.0",
+		"@bedrock-core/navigation": "0.16.1",
+		"@bedrock-core/ore-styled": "0.13.0",
+		"@bedrock-core/server": "0.5.0",
+		"@bedrock-core/server-runtime": "0.5.0",
+		"@bedrock-core/ui": "0.17.1",
+		"@bedrock-core/ui-runtime": "0.17.1",
+		"@minecraft/common": "1.3.0",
+		"@minecraft/server": "2.12.0",
+		"@minecraft/server-ui": "2.4.0",
+		"@minecraft/vanilla-data": "1.26.70"
+	},
+	"devDependencies": {
+		"@bedrock-core/bedrock-types": "~26.50.5",
+		"@bedrock-core/builder": "1.0.0-beta.2",
+		"@bedrock-core/builder-generator": "1.0.0-beta.1",
+		"@bedrock-core/ui-compiler": "0.5.1",
+		"@eslint/js": "^10.0.1",
+		"@eslint/json": "^2.1.2",
+		"@minecraft/server-gametest": "1.0.0-beta.1.26.70-stable",
+		"@stylistic/eslint-plugin": "^5.10.0",
+		"@types/node": "^26.6.12",
+		"@types/picomatch": "^4.0.2",
+		"eslint": "^10.4.1",
+		"eslint-plugin-minecraft-linting": "^2.0.12",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.60.1"
+	},
+	"engines": {
+		"node": ">=26.15.1"
+	}
+}

@@ -1,0 +1,13 @@
+{
+  "format_version": "1.26.70",
+  "minecraft:item": {
+    "description": {
+      "identifier": "bt_painting:group_icon",
+      "menu_category": { "category": "none", "is_hidden_in_commands": true }
+    },
+    "components": {
+      "minecraft:icon": { "textures": { "default": "painting_picker_group" } },
+      "minecraft:display_name": { "value": "bt_painting:itemGroup.name.paintings" }
+    }
+  }
+}
