@@ -5,11 +5,15 @@
 		"moduleResolution": "bundler",
 		"types": ["node"],
 		"strict": true,
+		"jsx": "react-jsx",
+		"jsxImportSource": "@bedrock-core/ui",
+		"resolveJsonModule": true,
+		"allowArbitraryExtensions": true,
 		"noEmit": true,
 		"noImplicitReturns": true,
 		"allowImportingTsExtensions": true,
 		"skipLibCheck": true,
 		"forceConsistentCasingInFileNames": true
 	},
-	"include": ["config.mts", "lib/**/*.ts", "packs/**/*.ts", "tests/**/*.ts"]
+	"include": ["config.mts", "lib/**/*.ts", "packs/**/*.ts", "tests/**/*.ts", ".bedrock-core/generated/**/*.d.ts"]
 }

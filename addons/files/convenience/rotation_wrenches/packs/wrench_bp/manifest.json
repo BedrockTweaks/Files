@@ -14,12 +14,31 @@
 			"type": "data",
 			"uuid": "9d59172d-78dd-419e-8720-43a8a218c094",
 			"version": "1.0.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "f39f17d3-f7a4-4413-afec-ecc78efe64ca",
+			"version": "1.0.0",
+			"entry": "scripts/main.ts"
 		}
 	],
 	"dependencies": [
 		{
 			"uuid": "7cd08fa5-60bf-41c2-b3fc-75ea6de7620b",
 			"version": "1.0.0"
+		},
+		{
+			"uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+			"version": "1.17.0"
+		},
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		},
+		{
+			"module_name": "@minecraft/server-ui",
+			"version": "2.4.0"
 		}
 	],
 	"metadata": {

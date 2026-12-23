@@ -8,7 +8,11 @@ Craft a wrench and use it on a block to turn it.
 | Terracotta Rotation Wrench | the 16 glazed terracotta blocks |
 
 Both add-ons use the same wrench, provided by the Rotation Wrench packs they
-depend on. Sneak to leave the block as it is. Extended pistons do not rotate.
+depend on. Sneak to turn it the opposite way. Extended pistons do not rotate.
+
+Pistons, observers, dispensers and droppers turn a quarter around the axis of the
+clicked face, clockwise as seen looking at that face. The face they point to and
+the one opposite it leave them as they are.
 
 ## Recipe
 
