@@ -1,9 +1,6 @@
 {
 	"name": "@bedrock-tweaks/rotation_wrenches",
-	"version": "1.0.0",
-	"description": "Craftable wrench that rotates redstone components and glazed terracotta.",
 	"private": true,
-	"type": "module",
 	"exports": {
 		"./manifest.json": "./packs/wrench_bp/manifest.json"
 	},

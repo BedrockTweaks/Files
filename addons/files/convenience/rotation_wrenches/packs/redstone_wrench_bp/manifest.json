@@ -3,7 +3,7 @@
 	"namespace": "bt_c_redstone_wrench",
 	"header": {
 		"name": "Redstone Rotation Wrench",
-		"description": "Allows the wrench to rotate redstone components when right-clicking.",
+		"description": "Allows to use the wrench to rotate redstone components.",
 		"uuid": "58e0c08c-16c5-4b53-a4d2-8bdd9daf133b",
 		"version": "1.0.0",
 		"pack_scope": "world",
