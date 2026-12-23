@@ -30,6 +30,12 @@
 				},
 				{
 					"path": "rotation_wrenches/terracotta_wrench_bp"
+				},
+				{
+					"path": "spectator_effects/spectator_night_vision_bp"
+				},
+				{
+					"path": "spectator_effects/spectator_conduit_power_bp"
 				}
 			]
 		},
