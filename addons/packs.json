@@ -26,6 +26,9 @@
 			"name": "Gameplay Changes",
 			"packs": [
 				{
+					"path": "bat_membranes/gc_bat_membranes_bp"
+				},
+				{
 					"path": "graves/gc_graves_bp"
 				}
 			]

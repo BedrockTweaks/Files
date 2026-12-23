@@ -1,3 +1,5 @@
+/// <reference types="node" />
+
 import { join } from 'node:path';
 import { defineConfig, type PackConfig } from '@bedrock-core/builder';
 import { generator } from '@bedrock-core/builder-generator';
@@ -8,7 +10,7 @@ import { server } from '@bedrock-core/server/plugin';
 import { ui } from '@bedrock-core/ui-compiler';
 
 const plugins = (apiOutDir: string) => [
-  generator({ tsconfig: 'tsconfig.build.json' }), server({ apiOutDir }), i18n(), config(), guides(), ui(),
+  generator({ tsconfig: 'tsconfig.json' }), server({ apiOutDir }), i18n(), config(), guides(), ui(),
 ];
 const development = process.env.APPDATA
   && join(process.env.APPDATA, 'Minecraft Bedrock/Users/Shared/games/com.mojang');

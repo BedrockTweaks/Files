@@ -1,0 +1,28 @@
+{
+	"version": "0.2.0",
+	"configurations": [
+		{
+			"type": "minecraft-js",
+			"request": "attach",
+			"sourceMapRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/gc_bat_membranes/scripts/",
+			"generatedSourceRoot": "${env:APPDATA}/Minecraft Bedrock/Users/Shared/games/com.mojang/development_behavior_packs/gc_bat_membranes/scripts/",
+			"localRoot": "${workspaceFolder}/packs/BP/scripts/",
+			"name": "Debug with Minecraft",
+			"mode": "listen",
+			"port": 19144,
+			"targetModuleUuid": "ea0ac563-b753-48cc-9e77-490fd78a5a55"
+		},
+		{
+			"type": "minecraft-js",
+			"request": "attach",
+			"name": "Debug GameTests with BDS",
+			"mode": "listen",
+			"port": 19144,
+			"preLaunchTask": "BDS: debug GameTests",
+			"sourceMapRoot": "${workspaceFolder}/build/test/gc_bat_membranes_bp/scripts/",
+			"generatedSourceRoot": "${workspaceFolder}/build/test/gc_bat_membranes_bp/scripts/",
+			"localRoot": "${workspaceFolder}/packs/BP/scripts/",
+			"targetModuleUuid": "ea0ac563-b753-48cc-9e77-490fd78a5a55"
+		}
+	]
+}

@@ -1,0 +1,5 @@
+{
+  "version": "1.26.71.1",
+  "channel": "stable",
+  "$schema": "https://cdn.jsdelivr.net/npm/@bedrock-core/bds-runner@1.0.1/schemas/config.schema.json"
+}
