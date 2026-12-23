@@ -1,4 +1,4 @@
-/** Block state rotation tables. Each cycle is clockwise seen from above. */
+/** Block state rotation tables. Each cycle is counterclockwise seen from above. */
 
 type StateValue = string | number;
 
@@ -8,27 +8,27 @@ export interface Rotation {
 }
 
 /** `facing_direction` values: 0 down, 1 up, 2 north, 3 south, 4 west, 5 east. */
-const ALL_FACES: Rotation = { state: 'facing_direction', cycle: [0, 1, 2, 5, 3, 4] };
-const CARDINAL: Rotation = { state: 'minecraft:cardinal_direction', cycle: ['north', 'east', 'south', 'west'] };
+const ALL_FACES: Rotation = { state: 'facing_direction', cycle: [0, 1, 3, 5, 2, 4] };
+const CARDINAL: Rotation = { state: 'minecraft:cardinal_direction', cycle: ['north', 'west', 'south', 'east'] };
 
 export const REDSTONE_ROTATIONS: Readonly<Record<string, Rotation>> = {
   'minecraft:unpowered_repeater': CARDINAL,
   'minecraft:powered_repeater': CARDINAL,
   'minecraft:unpowered_comparator': CARDINAL,
   'minecraft:powered_comparator': CARDINAL,
-  'minecraft:observer': { state: 'minecraft:facing_direction', cycle: ['down', 'up', 'north', 'east', 'south', 'west'] },
+  'minecraft:observer': { state: 'minecraft:facing_direction', cycle: ['down', 'up', 'south', 'east', 'north', 'west'] },
   'minecraft:dispenser': ALL_FACES,
   'minecraft:dropper': ALL_FACES,
   'minecraft:piston': ALL_FACES,
   'minecraft:sticky_piston': ALL_FACES,
   // Hoppers cannot face up.
-  'minecraft:hopper': { state: 'facing_direction', cycle: [0, 2, 5, 3, 4] },
+  'minecraft:hopper': { state: 'facing_direction', cycle: [0, 3, 5, 2, 4] },
   'minecraft:crafter': {
     state: 'orientation',
     cycle: [
-      'down_north', 'down_east', 'down_south', 'down_west',
-      'up_north', 'up_east', 'up_south', 'up_west',
-      'north_up', 'east_up', 'south_up', 'west_up',
+      'down_north', 'down_west', 'down_south', 'down_east',
+      'up_north', 'up_west', 'up_south', 'up_east',
+      'north_up', 'west_up', 'south_up', 'east_up',
     ],
   },
 };
@@ -39,7 +39,7 @@ const COLORS = [
 ];
 
 export const TERRACOTTA_ROTATIONS: Readonly<Record<string, Rotation>> = Object.fromEntries(
-  COLORS.map(color => [`minecraft:${color}_glazed_terracotta`, { state: 'facing_direction', cycle: [2, 5, 3, 4] }]),
+  COLORS.map(color => [`minecraft:${color}_glazed_terracotta`, { state: 'facing_direction', cycle: [2, 4, 3, 5] }]),
 );
 
 /** The value after `current`; a value outside the cycle restarts it. */

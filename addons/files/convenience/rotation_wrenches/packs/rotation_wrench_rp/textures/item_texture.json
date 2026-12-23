@@ -4,7 +4,7 @@
 	"texture_data": {
 		"bt.c_rotation_wrench.wrench": {
 			"textures": [
-				"textures/items/rotation_wrench"
+				"textures/items/spyglass"
 			]
 		}
 	}

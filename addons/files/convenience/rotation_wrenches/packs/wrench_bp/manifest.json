@@ -1,9 +1,9 @@
 {
 	"format_version": 3,
-	"namespace": "bt_c_rotation_wrench",
+	"namespace": "bt_c_wrench",
 	"header": {
-		"name": "Rotation Wrench",
-		"description": "The wrench item shared by the rotation wrench add-ons.",
+		"name": "Wrench",
+		"description": "Adds a custom wrench shared for multiple uses.",
 		"uuid": "c1928285-c77c-4e5f-aec6-3fb87f0467bd",
 		"version": "1.0.0",
 		"pack_scope": "world",
@@ -26,6 +26,7 @@
 		"authors": [
 			"Bedrock Tweaks",
 			"Vanilla Tweaks",
+			"Goopy25",
 			"DrAv0011"
 		],
 		"product_type": "addon"

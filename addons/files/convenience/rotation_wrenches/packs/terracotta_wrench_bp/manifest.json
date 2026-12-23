@@ -3,7 +3,7 @@
 	"namespace": "bt_c_terracotta_wrench",
 	"header": {
 		"name": "Terracotta Rotation Wrench",
-		"description": "Use a wrench on glazed terracotta to rotate it.",
+		"description": "Allows the wrench to rotate glazed terracotta when right-clicking.",
 		"uuid": "fcf1cb00-94e2-454c-931b-d2f2d0a798a5",
 		"version": "1.0.0",
 		"pack_scope": "world",
@@ -41,6 +41,7 @@
 		"authors": [
 			"Bedrock Tweaks",
 			"Vanilla Tweaks",
+			"Goopy25",
 			"DrAv0011"
 		],
 		"product_type": "addon"

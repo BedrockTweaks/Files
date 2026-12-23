@@ -16,9 +16,14 @@ depend on. Sneak to leave the block as it is. Extended pistons do not rotate.
 
 ```
 . G .
-. I G
-G . .
+. G G
+I . .
 ```
+
+## Credits
+
+Ported from the Vanilla Tweaks rotation wrench data packs. Redstone and
+Terracotta Rotation Wrench textures by Goopy25.
 
 ## Development
 
