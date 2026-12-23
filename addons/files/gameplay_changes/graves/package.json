@@ -9,7 +9,7 @@
 	},
 	"scripts": {
 		"build": "bc-builder build --profile build",
-		"build:test": "yarn pad && bc-builder build --profile build-test && mkdir -p .cache/test/core_ui_rp && tar -xf ../../../dependencies/bedrock_core_ui_rp.mcpack -C .cache/test/core_ui_rp",
+		"build:test": "yarn pad && bc-builder build --profile build-test",
 		"test": "yarn build:test && yarn gametest --tag graves_ready --expect-registered 57",
 		"gametest": "yarn run -T bc-bds run --packs ./.cache/test",
 		"pad": "node tools/pad.mjs",
