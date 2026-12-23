@@ -13,10 +13,10 @@
 		"watch:test": "bc-builder watch --profile test",
 		"lint": "eslint .",
 		"plan": "bc-builder plan",
-		"test": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 7 --bds-version 1.26.70.3 --instance painting-picker",
+		"test": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker",
 		"test:mc": "yarn test",
-		"test:mc:debug": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 7 --bds-version 1.26.70.3 --instance painting-picker-debug --debug --keep-alive",
-		"test:mc:profile": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 7 --bds-version 1.26.70.3 --instance painting-picker-profile --profile --profile-dir .bds/profiles/latest --json .bds/profiles/latest/result.json",
+		"test:mc:debug": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker-debug --debug --keep-alive",
+		"test:mc:profile": "yarn build:test && yarn run -T bc-bds run --packs .cache/test --tag painting_picker --expect-registered 8 --bds-version 1.26.70.3 --instance painting-picker-profile --profile --profile-dir .bds/profiles/latest --json .bds/profiles/latest/result.json",
 		"typecheck": "tsc --noEmit && tsc -p tsconfig.test.json && tsc -p tsconfig.build.json",
 		"build:optimized": "yarn package",
 		"package": "yarn build && yarn test && yarn run -T bc-bds optimize --config ../../../../tools/addons/bds-runner.json --packs ./build --out ./dist --mode brpak"

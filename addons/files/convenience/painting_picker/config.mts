@@ -27,31 +27,6 @@ defineConfig({
         },
       },
     },
-    probe: {
-      plugins,
-      pretty: { indent: 'tab' },
-      packs: {
-        behaviorPack: {
-          input: 'packs/BP', manifest: 'manifest.probe.json',
-          output: development ? join(development, 'development_behavior_packs', 'convenience_painting_picker') : '.cache/probe/BP',
-          scripts: { sourcemap: true },
-        },
-        resourcePack: {
-          input: 'packs/RP',
-          output: development ? join(development, 'development_resource_packs', 'convenience_painting_picker') : '.cache/probe/RP',
-        },
-      },
-    },
-    'probe-test': {
-      plugins,
-      packs: {
-        behaviorPack: {
-          input: 'packs/BP', output: '.cache/probe-test/BP', manifest: 'manifest.probe-test.json',
-          scripts: { tsconfig: 'tsconfig.test.json' },
-        },
-        resourcePack: { input: 'packs/RP', output: '.cache/probe-test/RP' },
-      },
-    },
     build: {
       plugins,
       packs: {
