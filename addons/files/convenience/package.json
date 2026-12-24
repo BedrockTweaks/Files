@@ -2,6 +2,7 @@
 	"private": true,
 	"workspaces": [
 		"rotation_wrenches",
-		"spectator_effects"
+		"spectator_effects",
+		"storm_channeling"
 	]
 }

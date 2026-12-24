@@ -1,0 +1,20 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"types": [
+			"node"
+		],
+		"strict": true,
+		"noEmit": true,
+		"noImplicitReturns": true,
+		"allowImportingTsExtensions": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true
+	},
+	"include": [
+		"config.mts",
+		"packs/**/*.ts"
+	]
+}
