@@ -36,6 +36,9 @@
 				},
 				{
 					"path": "spectator_effects/spectator_conduit_power_bp"
+				},
+				{
+					"path": "storm_channeling/storm_channeling_bp"
 				}
 			]
 		},

@@ -1,0 +1,40 @@
+{
+	"format_version": 3,
+	"namespace": "bt_c_sc",
+	"header": {
+		"name": "Storm Channeling",
+		"description": "Throw a Channeling trident above the height limit to start a thunderstorm",
+		"uuid": "efdda834-e777-4c50-862a-e27f9b669092",
+		"version": "1.0.0",
+		"pack_scope": "world",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "6f40654c-0baf-429c-95e9-2415cf83a3cb",
+			"version": "1.0.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "1cb9e5b5-0a79-4618-b185-f8d46942b893",
+			"version": "1.0.0",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	}
+}
