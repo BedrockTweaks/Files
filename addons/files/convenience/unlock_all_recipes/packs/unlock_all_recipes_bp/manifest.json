@@ -1,0 +1,40 @@
+{
+	"format_version": 3,
+	"namespace": "bt_c_uar",
+	"header": {
+		"name": "Unlock All Recipes",
+		"description": "Automatically unlock all recipes as soon as you start playing.",
+		"uuid": "550780af-818d-4626-9de3-7142f29da729",
+		"version": "1.0.0",
+		"pack_scope": "world",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "1b3f7654-cdef-4b36-9c07-d0c83e687494",
+			"version": "1.0.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "51ad7337-6b35-47e0-b72d-6c00d44a0c4a",
+			"version": "1.0.0",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		],
+		"product_type": "addon"
+	}
+}

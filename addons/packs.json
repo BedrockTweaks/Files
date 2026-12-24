@@ -39,6 +39,9 @@
 				},
 				{
 					"path": "storm_channeling/storm_channeling_bp"
+				},
+				{
+					"path": "unlock_all_recipes/unlock_all_recipes_bp"
 				}
 			]
 		},

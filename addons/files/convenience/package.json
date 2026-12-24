@@ -3,6 +3,7 @@
 	"workspaces": [
 		"rotation_wrenches",
 		"spectator_effects",
-		"storm_channeling"
+		"storm_channeling",
+		"unlock_all_recipes"
 	]
 }

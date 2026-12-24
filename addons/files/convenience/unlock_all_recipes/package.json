@@ -1,0 +1,25 @@
+{
+	"name": "@bedrock-tweaks/unlock_all_recipes",
+	"private": true,
+	"scripts": {
+		"build": "bc-builder build --profile build",
+		"dev": "bc-builder build --profile default",
+		"watch": "bc-builder watch --profile default",
+		"lint": "eslint .",
+		"typecheck": "tsc",
+		"package": "yarn build && yarn run -T bc-bds optimize --config ../../../../tools/addons/bds-runner.json --packs ./build --out ./dist --mode brpak"
+	},
+	"dependencies": {
+		"@minecraft/server": "2.12.0"
+	},
+	"devDependencies": {
+		"@bedrock-core/builder": "1.0.0-beta.2",
+		"@eslint/js": "^10.0.1",
+		"@eslint/json": "^2.1.2",
+		"@stylistic/eslint-plugin": "^5.10.0",
+		"eslint": "^10.4.1",
+		"eslint-plugin-minecraft-linting": "^2.0.12",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.60.1"
+	}
+}
