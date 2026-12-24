@@ -3,7 +3,7 @@
 	"namespace": "bt_c_sc",
 	"header": {
 		"name": "Storm Channeling",
-		"description": "Throw a Channeling trident above the height limit to start a thunderstorm",
+		"description": "Start a thunderstorm by throwing a Channeling trident upward from the top of the world, consuming 150 (60%) durability.",
 		"uuid": "efdda834-e777-4c50-862a-e27f9b669092",
 		"version": "1.0.0",
 		"pack_scope": "world",
