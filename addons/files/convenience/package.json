@@ -3,6 +3,7 @@
 	"workspaces": [
 		"painting_picker",
 		"rotation_wrenches",
-		"spectator_effects"
+		"spectator_effects",
+		"storm_channeling"
 	]
 }

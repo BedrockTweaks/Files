@@ -1,0 +1,27 @@
+{
+	"extends": "./manifest.json",
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "6f40654c-0baf-429c-95e9-2415cf83a3cb",
+			"version": "1.0.0"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "1cb9e5b5-0a79-4618-b185-f8d46942b893",
+			"version": "1.0.0",
+			"entry": "scripts/gametest.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		},
+		{
+			"module_name": "@minecraft/server-gametest",
+			"version": "1.0.0-beta"
+		}
+	]
+}
