@@ -1,0 +1,33 @@
+{
+	"extends": "./manifest.json",
+	"dependencies": [
+		{
+			"namespace": "bt_gc_husks_drop_sand"
+		},
+		{
+			"uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+			"version": "1.17.0"
+		},
+		{
+			"module_name": "@minecraft/server"
+		},
+		{
+			"module_name": "@minecraft/server-ui"
+		},
+		{
+			"module_name": "@minecraft/server-gametest"
+		}
+	],
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "4c518575-1e3c-41f6-a967-089e9fb3ad95"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "845bdeb0-719f-41ea-91f2-1b6b1efae6c1",
+			"entry": "scripts/gametest.ts"
+		}
+	]
+}

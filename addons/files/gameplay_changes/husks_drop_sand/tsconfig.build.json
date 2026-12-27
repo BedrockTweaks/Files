@@ -1,0 +1,12 @@
+{
+	"extends": "./tsconfig.json",
+	"compilerOptions": {
+		"types": ["node"]
+	},
+	"files": ["config.mts"],
+	"include": [
+		"packs/BP/blocks/**/*",
+		"packs/BP/entities/**/*",
+		"packs/BP/loot_tables/**/*"
+	]
+}
