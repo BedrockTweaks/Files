@@ -1,0 +1,49 @@
+{
+  "format_version": 3,
+  "namespace": "bt_convenience_painting_picker",
+  "header": {
+    "name": "Painting Picker",
+    "description": "Use a stonecutter to choose a painting's variant.",
+    "uuid": "1c069d84-1123-4ac9-a109-37988a6df3c8",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "0de378d9-cc5a-477e-899d-2371b1ef519b"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "415f30e7-1c9f-407d-9fa3-a953a8283b60",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "uuid": "bf091d58-123f-4be0-81a8-b01cb742ed1e",
+      "version": "1.0.0"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}

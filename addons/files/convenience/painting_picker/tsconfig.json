@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"moduleResolution": "bundler",
+		"strict": true,
+		"skipLibCheck": true,
+		"resolveJsonModule": true,
+		"jsx": "react-jsx",
+		"jsxImportSource": "@bedrock-core/ui",
+		"allowImportingTsExtensions": true,
+		"noEmit": true
+	},
+	"include": [
+		"packs/**/*.ts"
+	],
+	"exclude": ["node_modules", "packs/BP/scripts/gametest.ts", "packs/BP/scripts/tests/**"]
+}

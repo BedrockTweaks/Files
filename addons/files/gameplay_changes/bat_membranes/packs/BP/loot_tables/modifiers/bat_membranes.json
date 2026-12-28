@@ -1,0 +1,18 @@
+{
+	"id": "bt_gc_bat_membranes:bat_membranes",
+	"target": {
+		"source": "entity_death",
+		"entity": "minecraft:bat"
+	},
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "loot_table",
+					"name": "loot_tables/entities/phantom.json"
+				}
+			]
+		}
+	]
+}

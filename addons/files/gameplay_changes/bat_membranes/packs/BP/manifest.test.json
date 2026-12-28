@@ -1,0 +1,23 @@
+{
+  "extends": "./manifest.json",
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server"
+    },
+    {
+      "module_name": "@minecraft/server-gametest"
+    }
+  ],
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "79be8512-a9a6-4086-985a-b73642019b64"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "ea0ac563-b753-48cc-9e77-490fd78a5a55",
+      "entry": "scripts/gametest.ts"
+    }
+  ]
+}
