@@ -1,42 +1,36 @@
 {
-	"compilerOptions": {
-		"target": "esnext",
-		"module": "esnext",
-		"declaration": false,
-		"declarationMap": false,
-		"sourceMap": true,
-		"stripInternal": true,
-		"strict": true,
-		"types": [],
-		"moduleResolution": "bundler",
-		"allowImportingTsExtensions": true,
-		"esModuleInterop": true,
-		"forceConsistentCasingInFileNames": true,
-		"skipLibCheck": true,
-		"allowSyntheticDefaultImports": true,
-		"noImplicitAny": true,
-		"removeComments": true,
-		"preserveConstEnums": true,
-		"noImplicitReturns": true,
-		"allowJs": true,
-		"resolveJsonModule": true,
-		"rootDir": ".",
-		"jsx": "react-jsx",
-		"jsxImportSource": "@bedrock-core/ui",
-		"noEmit": true
-	},
-	"files": [
-		"packs/BP/scripts/main.ts"
-	],
-	"include": [
-		"packs/BP/scripts/**/*",
-		"packs/RP/ui/**/*",
-		"packs/RP/texts/**/*",
-		".bedrock-core/generated/**/*.d.ts"
-	],
-	"exclude": [
-		"node_modules",
-		"**/__tests__/*",
-		"eslint.config.mjs"
-	]
+  "compilerOptions": {
+    "target": "esnext",
+    "module": "esnext",
+    "declaration": false,
+    "declarationMap": false,
+    "sourceMap": true,
+    "stripInternal": true,
+    "strict": true,
+    "types": [],
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "noImplicitAny": true,
+    "removeComments": true,
+    "preserveConstEnums": true,
+    "noImplicitReturns": true,
+    "allowJs": true,
+    "resolveJsonModule": true,
+    "rootDir": ".",
+    "noEmit": true
+  },
+  "files": [
+    "packs/BP/scripts/main.ts"
+  ],
+  "include": [
+    "packs/BP/scripts/**/*",
+    ".bedrock-core/generated/**/*.d.ts"
+  ],
+  "exclude": [
+    "node_modules",
+    "**/__tests__/*",
+    "eslint.config.mjs"
+  ]
 }

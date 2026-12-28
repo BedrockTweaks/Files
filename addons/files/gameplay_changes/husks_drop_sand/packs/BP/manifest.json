@@ -7,7 +7,7 @@
 		"uuid": "8eea429e-3d63-4cc2-b4fd-88d1807b8c95",
 		"pack_scope": "world",
 		"version": "1.0.0",
-		"min_engine_version": "1.26.50"
+		"min_engine_version": "1.26.70"
 	},
 	"modules": [
 		{
@@ -23,17 +23,8 @@
 	],
 	"dependencies": [
 		{
-			"namespace": "bt_gc_husks_drop_sand"
-		},
-		{
-			"uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
-			"version": "1.17.0"
-		},
-		{
-			"module_name": "@minecraft/server"
-		},
-		{
-			"module_name": "@minecraft/server-ui"
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
 		}
 	],
 	"metadata": {

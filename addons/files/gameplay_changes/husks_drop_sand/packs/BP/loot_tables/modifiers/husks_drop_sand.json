@@ -1,0 +1,40 @@
+{
+	"id": "bt_gc_husks_drop_sand:husks_drop_sand",
+	"target": {
+		"source": "entity_death",
+		"entity": "minecraft:husk"
+	},
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "item",
+					"name": "minecraft:sand",
+					"weight": 1,
+					"functions": [
+						{
+							"function": "set_count",
+							"count": {
+								"min": 0,
+								"max": 1
+							}
+						},
+						{
+							"function": "looting_enchant",
+							"count": {
+								"min": 0,
+								"max": 1
+							}
+						}
+					]
+				}
+			],
+			"conditions": [
+				{
+					"condition": "killed_by_player_or_pets"
+				}
+			]
+		}
+	]
+}
