@@ -26,6 +26,9 @@
 			"name": "Convenience",
 			"packs": [
 				{
+					"path": "painting_picker/convenience_painting_picker_bp"
+				},
+				{
 					"path": "rotation_wrenches/redstone_wrench_bp"
 				},
 				{
@@ -37,6 +40,9 @@
 			"id": "gameplay_changes",
 			"name": "Gameplay Changes",
 			"packs": [
+				{
+					"path": "bat_membranes/gc_bat_membranes_bp"
+				},
 				{
 					"path": "graves/gc_graves_bp"
 				}

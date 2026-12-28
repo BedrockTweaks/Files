@@ -1,0 +1,38 @@
+{
+	"format_version": 3,
+	"namespace": "bt_gc_bat_membranes",
+	"header": {
+		"name": "Bat Membranes",
+		"description": "Disable phantoms and get membranes from bats instead.",
+		"uuid": "54737d05-4f6d-43d6-96fd-c11be2e59fa7",
+		"pack_scope": "world",
+		"version": "1.0.0",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "79be8512-a9a6-4086-985a-b73642019b64"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "ea0ac563-b753-48cc-9e77-490fd78a5a55",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"product_type": "addon",
+		"authors": [
+			"Bedrock Tweaks",
+			"Vanilla Tweaks",
+			"DrAv0011"
+		]
+	}
+}

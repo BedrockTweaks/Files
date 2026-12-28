@@ -10,5 +10,8 @@ package-lock.json
 tools/vt-diff/.cache
 tools/vt-diff/out
 
-# Bedrock Dedicated Server tree used by bc-bds (cache, server, worlds, logs)
-/.bds
+**/.bds/**
+**/.bedrock-core/**
+**/.cache/**
+**/build/**
+**/dist/**

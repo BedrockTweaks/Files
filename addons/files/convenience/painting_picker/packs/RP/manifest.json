@@ -1,0 +1,25 @@
+{
+  "format_version": 3,
+  "namespace": "bt_convenience_painting_picker_resources",
+  "header": {
+    "name": "Painting Picker Resources",
+    "description": "Artwork for Painting Picker.",
+    "uuid": "bf091d58-123f-4be0-81a8-b01cb742ed1e",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "705fce91-9c5b-435e-889f-a90772932994"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}
