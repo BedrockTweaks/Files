@@ -18,7 +18,8 @@
 		"test:tools": "node --test \"tools/**/*.test.mts\"",
 		"create": "node tools/create/index.mts",
 		"coverage": "node tools/coverage/index.mts",
-		"incompatibilities": "node tools/incompatibilities/index.mts"
+		"incompatibilities": "node tools/incompatibilities/index.mts",
+		"crafting-tweaks-generator": "node tools/crafting-tweaks-generator/index.mts"
 	},
 	"devDependencies": {
 		"@bedrock-core/bds-runner": "1.0.1",
