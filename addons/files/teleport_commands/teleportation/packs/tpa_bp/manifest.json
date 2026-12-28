@@ -1,0 +1,49 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_tpa",
+  "header": {
+    "name": "TPA",
+    "description": "Send and respond to teleport requests from other players.",
+    "uuid": "48c0db80-8838-4089-9fe7-0156a64fa14d",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "58050dd5-f738-4fac-9dfb-d264acce98ed"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "10766936-9bae-4ce8-9af8-7e63b65831a0",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "02d88002-41f0-4520-9f7a-136c01409182",
+      "version": "1.0.0"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}

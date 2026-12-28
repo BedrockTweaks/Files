@@ -1,0 +1,31 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_homes",
+  "header": {
+    "name": "Homes",
+    "description": "Allows you to set homes and teleport back to them.",
+    "uuid": "bc78f001-7aa7-41b3-8b1d-3189704583a7",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a9d6fc98-4739-46c9-857f-dc1f052d6e82"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "2361bdec-f51e-475e-a32b-7c768dddabca",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}

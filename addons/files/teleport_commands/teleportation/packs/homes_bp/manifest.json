@@ -1,0 +1,49 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_homes",
+  "header": {
+    "name": "Homes",
+    "description": "Allows you to set homes and teleport back to them.",
+    "uuid": "2361bdec-f51e-475e-a32b-7c768dddabca",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "035b2ce6-1d22-43e4-90e4-96dfd861c685"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "aa21e2c5-8731-4554-a1f5-c8c0a1816a5e",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "bc78f001-7aa7-41b3-8b1d-3189704583a7",
+      "version": "1.0.0"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}

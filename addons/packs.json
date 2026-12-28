@@ -41,6 +41,24 @@
 					"path": "graves/gc_graves_bp"
 				}
 			]
+		},
+		{
+			"id": "teleport_commands",
+			"name": "Teleport Commands",
+			"packs": [
+				{
+					"path": "teleportation/tpa_bp"
+				},
+				{
+					"path": "teleportation/spawn_bp"
+				},
+				{
+					"path": "teleportation/homes_bp"
+				},
+				{
+					"path": "teleportation/back_bp"
+				}
+			]
 		}
 	],
 	"combinations": [

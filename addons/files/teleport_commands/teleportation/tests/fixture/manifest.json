@@ -1,0 +1,18 @@
+{
+  "format_version": 3,
+  "header": {
+    "name": "Teleportation GameTest Fixture",
+    "description": "Shared teleportation test structure.",
+    "uuid": "500b6ecc-1334-429b-b1dc-3927df11e432",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "11814e07-bf54-43d9-aff6-a6915d168aad",
+      "version": "1.0.0"
+    }
+  ]
+}

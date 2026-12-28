@@ -1,0 +1,49 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_back",
+  "header": {
+    "name": "Back",
+    "description": "Go back to the last location you teleported from or optionally your last death location.",
+    "uuid": "64ca4a18-4f6f-4be2-bb29-54f648f1e77c",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e29259aa-6726-4a34-857d-281a9aad2172"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "2c7cbc4a-1cb9-4db6-9e46-731851d5078d",
+      "entry": "scripts/main.ts"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d4436a2f-c527-4ac1-a3ed-7d175ffcf155",
+      "version": "1.0.0"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}
