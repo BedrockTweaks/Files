@@ -20,7 +20,7 @@ __metadata:
 "@bedrock-core/bedrock-types@npm:26.50.5, @bedrock-core/bedrock-types@npm:^26.50.5, @bedrock-core/bedrock-types@npm:~26.50.5":
   version: 26.50.5
   resolution: "@bedrock-core/bedrock-types@npm:26.50.5"
-  checksum: 10c0/f41c622046b4a239dbcdbf77b77f1d577f3e509491665d715a2f7620481d3870c971d5ed0a6512aeb4b4eef2ab6ea9d55581eea9a19253fa169915e9722c87ce
+  checksum: 10c0/51dd9f7573505eca2a750d02a3cc462dbd0cc7db49c1b68a6b27312cd5d24ebc9795c2ceff66341ab2db224ea4ea60a802cce1ef64280eb40254814d0be8517a
   languageName: node
   linkType: hard
 

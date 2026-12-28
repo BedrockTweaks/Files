@@ -7,7 +7,7 @@
 	"scripts": {
 		"dev": "bc-builder build --profile default",
 		"build": "bc-builder build --profile build",
-		"build:test": "bc-builder build --profile build-test && node -e \"require('node:fs').mkdirSync('.cache/test/core_ui_rp',{recursive:true})\" && tar -xf ../../../dependencies/bedrock_core_ui_rp.mcpack -C .cache/test/core_ui_rp",
+		"build:test": "bc-builder build --profile build-test && node ../../../../tools/addons/extract.mts ../../../dependencies/bedrock_core_ui_rp.mcpack .cache/test/core_ui_rp",
 		"watch": "bc-builder watch --profile default",
 		"watch:test": "bc-builder watch --profile test",
 		"lint": "eslint .",
