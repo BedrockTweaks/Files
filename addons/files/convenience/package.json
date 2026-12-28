@@ -1,6 +1,8 @@
 {
 	"private": true,
 	"workspaces": [
-		"painting_picker"
+		"painting_picker",
+		"rotation_wrenches",
+		"spectator_effects"
 	]
 }
