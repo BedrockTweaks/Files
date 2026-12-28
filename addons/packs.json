@@ -27,6 +27,12 @@
 			"packs": [
 				{
 					"path": "painting_picker/convenience_painting_picker_bp"
+				},
+				{
+					"path": "rotation_wrenches/redstone_wrench_bp"
+				},
+				{
+					"path": "rotation_wrenches/terracotta_wrench_bp"
 				}
 			]
 		},
