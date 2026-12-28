@@ -1,7 +1,5 @@
 {
 	"name": "@bedrock-tweaks/graves",
-	"version": "1.0.0",
-	"description": "When you die, it places a grave to save all your drops instead of dropping them.",
 	"private": true,
 	"exports": {
 		".": "./packs/BP/scripts/api/index.ts",

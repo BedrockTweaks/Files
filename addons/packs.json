@@ -22,6 +22,15 @@
 			]
 		},
 		{
+			"id": "convenience",
+			"name": "Convenience",
+			"packs": [
+				{
+					"path": "painting_picker/convenience_painting_picker_bp"
+				}
+			]
+		},
+		{
 			"id": "gameplay_changes",
 			"name": "Gameplay Changes",
 			"packs": [

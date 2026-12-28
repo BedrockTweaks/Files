@@ -1,6 +1,6 @@
 {
 	"name": "@bedrock-tweaks/bat_membranes",
-	"version": "1.0.0",
+	"private": true,
 	"exports": {
 		"./manifest.json": "./packs/BP/manifest.json"
 	},
@@ -40,6 +40,5 @@
 	},
 	"engines": {
 		"node": ">=26.15.1"
-	},
-	"private": true
+	}
 }

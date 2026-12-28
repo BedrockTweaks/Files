@@ -478,6 +478,39 @@ __metadata:
   languageName: unknown
   linkType: soft
 
+"@bedrock-tweaks/painting_picker@workspace:addons/files/convenience/painting_picker":
+  version: 0.0.0-use.local
+  resolution: "@bedrock-tweaks/painting_picker@workspace:addons/files/convenience/painting_picker"
+  dependencies:
+    "@bedrock-core/bedrock-types": "npm:~26.50.5"
+    "@bedrock-core/builder": "npm:1.0.0-beta.2"
+    "@bedrock-core/builder-generator": "npm:1.0.0-beta.1"
+    "@bedrock-core/guides": "npm:0.5.0"
+    "@bedrock-core/i18n": "npm:0.4.0"
+    "@bedrock-core/navigation": "npm:0.16.1"
+    "@bedrock-core/ore-styled": "npm:0.13.0"
+    "@bedrock-core/server": "npm:0.5.0"
+    "@bedrock-core/server-runtime": "npm:0.5.0"
+    "@bedrock-core/ui": "npm:0.17.1"
+    "@bedrock-core/ui-compiler": "npm:0.5.1"
+    "@bedrock-core/ui-runtime": "npm:0.17.1"
+    "@eslint/js": "npm:^10.0.1"
+    "@eslint/json": "npm:^2.1.2"
+    "@minecraft/common": "npm:1.3.0"
+    "@minecraft/server": "npm:2.12.0"
+    "@minecraft/server-gametest": "npm:1.0.0-beta.1.26.70-stable"
+    "@minecraft/server-ui": "npm:2.4.0"
+    "@minecraft/vanilla-data": "npm:1.26.70"
+    "@stylistic/eslint-plugin": "npm:^5.10.0"
+    "@types/node": "npm:^26.6.12"
+    "@types/picomatch": "npm:^4.0.2"
+    eslint: "npm:^10.4.1"
+    eslint-plugin-minecraft-linting: "npm:^2.0.12"
+    typescript: "npm:^6.0.3"
+    typescript-eslint: "npm:^8.60.1"
+  languageName: unknown
+  linkType: soft
+
 "@eslint-community/eslint-utils@npm:^4.8.0":
   version: 4.9.0
   resolution: "@eslint-community/eslint-utils@npm:4.9.0"
@@ -1705,6 +1738,12 @@ __metadata:
   checksum: 10c0/c996b1cfdf95b6c90fee4dae37e332c8b6eb7d106430c17d538034c0ad9a1630cb194d2ab37293b1bdd4d779494beee7786d586a50bd9376fd6f7bcc2bd4c98f
   languageName: node
   linkType: hard
+
+"convenience-99136c@workspace:addons/files/convenience":
+  version: 0.0.0-use.local
+  resolution: "convenience-99136c@workspace:addons/files/convenience"
+  languageName: unknown
+  linkType: soft
 
 "cross-spawn@npm:^7.0.6":
   version: 7.0.6

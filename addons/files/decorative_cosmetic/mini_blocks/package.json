@@ -1,8 +1,6 @@
 {
   "name": "@bedrock-tweaks/mini_blocks",
   "private": true,
-  "type": "module",
-  "version": "0.1.1",
   "exports": {
     "./manifest.json": "./packs/mini_blocks_bp/manifest.json"
   },
