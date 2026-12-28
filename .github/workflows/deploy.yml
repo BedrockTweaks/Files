@@ -102,7 +102,7 @@ jobs:
               node_version=$(node -p process.versions.node)
               printf '26.15.1\n%s\n' "$node_version" | sort -C -V || { echo "The add-on build needs Node 26.15.1 or newer, found $node_version." >&2; exit 1; }
               cd "$source_dir"
-              git sparse-checkout add tools/addons schemas
+              git sparse-checkout add tools/addons schemas /package.json /yarn.lock /.yarnrc.yml /bds-runner.json
               run_yarn() {
                 env -i HOME="$HOME" PATH="$PATH" BC_BDS_HOME="$HOME/.cache/bedrock-tweaks/bds-$branch" yarn "$@"
               }
