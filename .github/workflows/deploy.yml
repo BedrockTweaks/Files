@@ -93,11 +93,14 @@ jobs:
               if [ -s "$NVM_DIR/nvm.sh" ]; then
                 set +eu
                 . "$NVM_DIR/nvm.sh"
+                nvm use 26
                 set -eu
               fi
               for tool in node yarn; do
                 command -v "$tool" >/dev/null || { echo "The add-on build needs $tool on PATH." >&2; exit 1; }
               done
+              node_version=$(node -p process.versions.node)
+              printf '26.15.1\n%s\n' "$node_version" | sort -C -V || { echo "The add-on build needs Node 26.15.1 or newer, found $node_version." >&2; exit 1; }
               cd "$source_dir"
               git sparse-checkout add tools/addons schemas
               run_yarn() {
