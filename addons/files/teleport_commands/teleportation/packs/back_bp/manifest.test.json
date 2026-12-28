@@ -1,0 +1,37 @@
+{
+  "extends": "./manifest.json",
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e29259aa-6726-4a34-857d-281a9aad2172"
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "2c7cbc4a-1cb9-4db6-9e46-731851d5078d",
+      "entry": "scripts/gametest.ts"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "d4436a2f-c527-4ac1-a3ed-7d175ffcf155",
+      "version": "1.0.0"
+    },
+    {
+      "uuid": "761ecd37-ad1c-4a64-862a-d6cc38767426",
+      "version": "1.17.0"
+    },
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.12.0"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.4.0"
+    },
+    {
+      "module_name": "@minecraft/server-gametest",
+      "version": "1.0.0-beta"
+    }
+  ]
+}

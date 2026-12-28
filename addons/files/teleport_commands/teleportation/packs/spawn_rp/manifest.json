@@ -1,0 +1,31 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_spawn",
+  "header": {
+    "name": "Spawn",
+    "description": "Enter /spawn to teleport to the world spawn point.",
+    "uuid": "5cfc7b14-6250-46a7-bd22-b751bc7714db",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "cae3c988-3a4e-486f-92a0-2db59b1a594c"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "7c2681a1-f9ac-451d-93ca-7f5874a6fa01",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": 3,
+  "namespace": "bt_tc_back",
+  "header": {
+    "name": "Back",
+    "description": "Go back to the last location you teleported from or optionally your last death location.",
+    "uuid": "d4436a2f-c527-4ac1-a3ed-7d175ffcf155",
+    "version": "1.0.0",
+    "pack_scope": "world",
+    "min_engine_version": "1.26.70"
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "a83bae05-5d96-4b48-a561-4a9a37e4969c"
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "64ca4a18-4f6f-4be2-bb29-54f648f1e77c",
+      "version": "1.0.0"
+    }
+  ],
+  "metadata": {
+    "product_type": "addon",
+    "authors": [
+      "Bedrock Tweaks",
+      "Vanilla Tweaks"
+    ]
+  }
+}
