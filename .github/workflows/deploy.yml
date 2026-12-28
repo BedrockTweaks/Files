@@ -88,10 +88,18 @@ jobs:
             done
 
             if [ "$FILES_BUILD_ADDONS" = true ]; then
+              # A non-interactive SSH shell does not load nvm, which puts Node and Yarn on PATH.
+              export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
+              if [ -s "$NVM_DIR/nvm.sh" ]; then
+                set +eu
+                . "$NVM_DIR/nvm.sh"
+                set -eu
+              fi
+              for tool in node yarn; do
+                command -v "$tool" >/dev/null || { echo "The add-on build needs $tool on PATH." >&2; exit 1; }
+              done
               cd "$source_dir"
               git sparse-checkout add tools/addons schemas
-              command -v node >/dev/null
-              command -v yarn >/dev/null
               run_yarn() {
                 env -i HOME="$HOME" PATH="$PATH" BC_BDS_HOME="$HOME/.cache/bedrock-tweaks/bds-$branch" yarn "$@"
               }
