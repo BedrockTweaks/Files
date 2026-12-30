@@ -1,9 +1,4 @@
 {
-	"id": "bt_gc_husks_drop_sand:husks_drop_sand",
-	"target": {
-		"source": "entity_death",
-		"entity": "minecraft:husk"
-	},
 	"pools": [
 		{
 			"rolls": 1,
@@ -28,11 +23,6 @@
 							}
 						}
 					]
-				}
-			],
-			"conditions": [
-				{
-					"condition": "killed_by_player_or_pets"
 				}
 			]
 		}

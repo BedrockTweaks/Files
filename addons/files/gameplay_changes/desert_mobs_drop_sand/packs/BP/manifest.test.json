@@ -1,5 +1,13 @@
 {
 	"extends": "./manifest.json",
+	"header": {
+		"name": "[TEST] Desert Mobs Drop Sand",
+		"description": "TEST BUILD - Desert Mobs drop 0-1 sand on death, making it renewable",
+		"uuid": "8eea429e-3d63-4cc2-b4fd-88d1807b8c95",
+		"pack_scope": "world",
+		"version": "1.1.0-test",
+		"min_engine_version": "1.26.70"
+	},
 	"dependencies": [
 		{
 			"module_name": "@minecraft/server"

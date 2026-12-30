@@ -1,0 +1,18 @@
+{
+	"id": "bt_gc_desert_mobs_drop_sand:husks_drop_sand",
+	"target": {
+		"source": "entity_death",
+		"entity": "minecraft:husk"
+	},
+	"pools": [
+		{
+			"rolls": 1,
+			"entries": [
+				{
+					"type": "loot_table",
+					"name": "loot_tables/misc/sand.json"
+				}
+			]
+		}
+	]
+}

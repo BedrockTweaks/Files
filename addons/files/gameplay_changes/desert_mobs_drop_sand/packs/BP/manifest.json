@@ -1,12 +1,12 @@
 {
 	"format_version": 3,
-	"namespace": "bt_gc_husks_drop_sand",
+	"namespace": "bt_gc_desert_mobs_drop_sand",
 	"header": {
-		"name": "Husks Drop Sand",
-		"description": "Husks drop 0-2 sand on death, making it renewable",
+		"name": "Desert Mobs Drop Sand",
+		"description": "Desert Mobs drop 0-1 sand on death, making it renewable",
 		"uuid": "8eea429e-3d63-4cc2-b4fd-88d1807b8c95",
 		"pack_scope": "world",
-		"version": "1.0.0",
+		"version": "1.1.0",
 		"min_engine_version": "1.26.70"
 	},
 	"modules": [
