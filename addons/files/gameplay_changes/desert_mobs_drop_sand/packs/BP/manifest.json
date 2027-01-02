@@ -1,0 +1,37 @@
+{
+	"format_version": 3,
+	"namespace": "bt_gc_desert_mobs_drop_sand",
+	"header": {
+		"name": "Desert Mobs Drop Sand",
+		"description": "Desert Mobs drop 0-1 sand on death, making it renewable",
+		"uuid": "8eea429e-3d63-4cc2-b4fd-88d1807b8c95",
+		"pack_scope": "world",
+		"version": "1.1.0",
+		"min_engine_version": "1.26.70"
+	},
+	"modules": [
+		{
+			"type": "data",
+			"uuid": "4c518575-1e3c-41f6-a967-089e9fb3ad95"
+		},
+		{
+			"type": "script",
+			"language": "javascript",
+			"uuid": "845bdeb0-719f-41ea-91f2-1b6b1efae6c1",
+			"entry": "scripts/main.ts"
+		}
+	],
+	"dependencies": [
+		{
+			"module_name": "@minecraft/server",
+			"version": "2.12.0"
+		}
+	],
+	"metadata": {
+		"product_type": "addon",
+		"authors": [
+			"Bedrock Tweaks",
+			"SquatchHunter"
+		]
+	}
+}

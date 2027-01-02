@@ -2,6 +2,7 @@
 	"private": true,
 	"workspaces": [
 		"bat_membranes",
+		"desert_mobs_drop_sand",
 		"graves"
 	]
 }

@@ -50,6 +50,9 @@
 					"path": "bat_membranes/gc_bat_membranes_bp"
 				},
 				{
+					"path": "desert_mobs_drop_sand/gc_desert_mobs_drop_sand"
+				},
+				{
 					"path": "graves/gc_graves_bp"
 				}
 			]
