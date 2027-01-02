@@ -13,9 +13,9 @@
 		"lint": "eslint .",
 		"plan": "bc-builder plan",
 		"typecheck": "tsc --noEmit",
-		"test:mc": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tag desert_mobs_drop_sand --expect-registered 2",
-		"test:mc:debug": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tag desert_mobs_drop_sand --expect-registered 2 --debug --keep-alive",
-		"test:mc:profile": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tag desert_mobs_drop_sand --expect-registered 2 --profile --profile-dir .bds/profiles/latest --json .bds/profiles/latest/result.json",
+		"test:mc": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tests-file bds-tests.json",
+		"test:mc:debug": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tests-file bds-tests.json --debug --keep-alive",
+		"test:mc:profile": "bc-builder build --profile build-test && yarn run -T bc-bds run --packs .cache/test --tests-file bds-tests.json --profile --profile-dir .bds/profiles/latest --json .bds/profiles/latest/result.json",
 		"build:optimized": "yarn package",
 		"package": "yarn build && yarn run -T bc-bds optimize --config ../../../../tools/addons/bds-runner.json --packs ./build --out ./dist --mode brpak"
 	},
